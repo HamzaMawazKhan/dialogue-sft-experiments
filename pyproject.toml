@@ -1,0 +1,30 @@
+[project]
+name = "dialogue-sft-lab"
+version = "0.1.0"
+description = "Reproducible dialogue summarization experiments on Apple Silicon, CUDA, or CPU"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "torch>=2.8,<2.10",
+  "transformers==4.57.6",
+  "trl==0.27.2",
+  "peft==0.18.1",
+  "datasets>=4,<5",
+  "accelerate>=1.10,<2",
+  "rouge-score==0.1.2",
+  "matplotlib>=3.9,<4",
+  "pandas>=2.2,<3",
+  "nbformat>=5.10,<6",
+  "nbclient>=0.10,<1",
+  "ipykernel>=6.29,<7",
+  "pytest>=8,<9",
+]
+
+[project.scripts]
+sft-lab = "sft_lab.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sft_lab"]

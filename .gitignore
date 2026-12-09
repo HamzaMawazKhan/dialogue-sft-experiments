@@ -1,0 +1,11 @@
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.safetensors
+*.bin
+.env*
+results/**/runs/
+results/**/checkpoints/
+results/**/final_adapter/

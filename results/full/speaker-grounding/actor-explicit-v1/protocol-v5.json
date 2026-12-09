@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-12-09T12:06:59.955084+00:00",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "reason": "v4 curated20 lowered speaker errors20 to16 but reduced primary39.9583% to39% and increased other errors43 to45; gate failed.",
+  "intervention": "Rewrite all200 original training targets from full sources to preserve actors, key facts, modality and outcomes. No arbitrary short word cap.400 paired speaker-label views in unchanged source order.",
+  "training": "Fresh1.5B base,50updates,save/eval5,lr5e-5,r16,alpha32,dropout.05,batch1,accum16,seed42,cosine,eager,completion-only,max2048. Identical to original-v4 control apart from targets.",
+  "control": "Reuse immutable original-v4 checkpoints and frozen scores; same model/settings/sources/views. Retain previous_best0.5B and curated-v4 results.",
+  "selection": "Screen10 v5 checkpoints on existing25; top3 by primary then coverage then fewer errors then earlier step then id evaluated on existing100. Compare best v5 to strongest original-v4 finalist or prior baseline by primary. Require >=5pp primary gain, fewer clear speaker errors, no more than2pp loss of coverage and no increase in other factual errors. Do not change gate after results.",
+  "holdout": "Open unused reserve only after successful frozen validation selection; source-overlap exclusion first; at most72 candidates, actual eligible size reported. No training after fresh test feedback.",
+  "limitations": "Single seed and same AI reviewer. Repeated adaptive validation risks overfitting. Equal updates not equal tokens; target length, content and explicit name mapping change together."
+}
