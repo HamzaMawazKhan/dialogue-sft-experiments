@@ -1,0 +1,1482 @@
+{
+  "train_2367": {
+    "case": 1,
+    "summary": "#Person2# asks about a two-year car loan. #Person1# quotes a current 5.29% interest rate and monthly direct-debit repayments, with a maximum repayment period of five years.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "55d8ef5265b2f965462dbad124b97acd27711babae667c6757bb31e3f8597604",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# asks about a two-year car loan. #Person1# quotes 5.29% interest and explains monthly repayments by direct debit.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_2087": {
+    "case": 2,
+    "summary": "#Person1# requests extra soap and shampoo as free souvenirs for friends, despite having supplies left. After #Person1# refuses paid souvenirs, #Person2# promises housekeeping will bring more amenities.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "acdde9173feea80df2b4e0d6a57984e2539ea89d9707243d2aecf2d995d1f231",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# wants free soap and shampoo as souvenirs for friends. #Person2# arranges for housekeeping to bring more supplies.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_407": {
+    "case": 3,
+    "summary": "#Person2# considers investing about 10,000 in insurance or savings. #Person1# compares the returns and explains that the savings deposit pays more after tax.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "4e10e929767b8f7b00e372a6dc9a3e920e4f5a4669e9b7237ac8345447f33f96",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# compares insurance with a savings deposit for an investment of about 10,000. #Person1# explains that the deposit pays more.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_5296": {
+    "case": 4,
+    "summary": "#Person2# wants to exchange travelers cheques. #Person1# requests signatures, an address, dates on each cheque and a passport; #Person2# provides them.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "72dd991aef82f60c10f0b658233495723be452b5ef7b81884342bee2d006f261",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# wants to exchange traveller’s cheques. #Person1# requests signatures, an address, dates on the cheques and a passport.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_3988": {
+    "case": 5,
+    "summary": "#Person2# praises the concert orchestra and conductor Menuhin. #Person1# mentions his violin playing; #Person2# describes the audience admiring his Mendelssohn concerto performance.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "9991181573047345e9d27330ba25d3f91c29226b8dea1ec46e30e742c9d09aca",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# enjoyed the concert and praises Menuhin’s conducting and violin performance. #Person1# notes that Menuhin is a legendary violinist.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_285": {
+    "case": 6,
+    "summary": "#Person1# proposes going to a bar and teaches pickup lines. #Person2# initially objects, then enjoys one line and invents another; #Person1# approves.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "92565580c74d2c6ffc62ccf56575eaf2fe71575f5d61c3a7adaf472b494383b2",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# teaches #Person2# humorous pick-up lines for meeting women at a bar. Initially skeptical, #Person2# invents a line that #Person1# likes.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_8174": {
+    "case": 7,
+    "summary": "#Person1# introduces the Intercultural Communication course, its schedule and assessment. #Person2# struggles with the fast speech and worries about passing.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "1d634f4fa7c4b25dc14d86b443eafd59906f6b6241e103910799655f99132843",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# introduces an intercultural communication course and explains its schedule and grading. #Person2# cannot follow the fast speech and worries about passing.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_6155": {
+    "case": 8,
+    "summary": "#Person2# tells #Person1# about a promotion, bigger office, raise and assistant, and praises the new boss. #Person1# invites #Person2# home for drinks; they agree on eight tonight.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "fb3578b50bcdb9903bc655ac34a5d49d4aacaec9b215abc91138d5797c0c2354",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# reports a promotion and likes the new boss. #Person1# invites #Person2# home to celebrate, and they agree on eight that evening.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_12280": {
+    "case": 9,
+    "summary": "#Person1# invites #Person2# to a weekly finals study group, proposing Wednesdays from seven to eight at the library. After questioning the early start, #Person2# agrees to join.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "3cb82677ee4d67df4c5c0fed1652ca83abb2dd6b80118150b3997ba7d4f5f03c",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# invites #Person2# to a weekly study group for finals, suggesting Wednesday evenings at the library. #Person2# agrees to join.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_8056": {
+    "case": 10,
+    "summary": "#Person1# orders a dark-blue wool suit. #Person2# recommends a single-breasted jacket, takes measurements and arranges a fitting in three days, with the suit ready two days afterward.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "6fe4a0ec4ea7af856c15232ccbc6e4a8a5cd8d7bf48983ca4a6b9ad192eee7ca",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# orders a dark-blue wool suit. #Person2# recommends a single-breasted jacket, takes measurements and schedules a fitting in three days.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_3975": {
+    "case": 11,
+    "summary": "#Person1# asks #Person2# to hold something while finishing a repair. #Person2# apologizes for not understanding and agrees to help.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "b3f08ff86ed5590b16202c445e29988d17ac2c3ae193a4a608890ee6e6b6d9b7",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# asks #Person2# to hold something while finishing a repair. #Person2# apologizes for hesitating and agrees to help.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_5097": {
+    "case": 12,
+    "summary": "#Person1# asks to visit #Person2# this weekend. #Person2# suggests dinner at seven instead of five, and #Person1# agrees to bring wine.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "d8971cb62bcbf687f19ebf3c5bbfd7fa48be60647a5de35b0afd63b7f42615a2",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# asks to visit #Person2# that weekend. #Person2# offers dinner at seven, and #Person1# agrees to bring wine.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_6335": {
+    "case": 13,
+    "summary": "#Person1# asks #Person2# to finish translations over the weekend for a Monday-afternoon conference and offers double pay. Despite other plans, #Person2# agrees to try.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "7f112f58467ec024e54e05a8fe344901bb5e1852082ff01c7457fad783783b3a",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# offers double pay for weekend translations needed Monday afternoon. Despite other commitments, #Person2# says that #Person2# will try to finish.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_7068": {
+    "case": 14,
+    "summary": "#Person1# and #Person2# share a golf handicap of sixteen and consider playing together. #Person1# values jobs for caddies; #Person2# misses carts and recounts a member carrying a fainted caddy.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "e0f92a67c751fa97e9da934172c699e7c851bf1c82c2b91bf0b8a021f15917e0",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# and #Person2# share a golf handicap of 16. #Person2# misses golf carts, while #Person1# values the jobs provided by caddies.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_2434": {
+    "case": 15,
+    "summary": "#Person2# explains that outlets sell cheap overstock and sometimes faulty products. #Person1# plans family clothing purchases and accepts #Person2#’s suggestion of a thirty-yuan sweater.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "2f651a9d581ab6e9ef18b3bfc35732dc0946d4a29c353164bf6fcb504a50dcaa",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# explains that outlets sell cheap overstock and sometimes faulty goods. #Person1# plans to buy clothes and other items for the family.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_4312": {
+    "case": 16,
+    "summary": "#Person1# selects a 1920s music box after asking about dancing figures. #Person2# explains that it has no warranty.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "159aa2e1af982e9e9510dc96ce72919496ef1493fcb21f66929b2940abbe33ad",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# chooses a 1920s music box after asking about dancing figures. #Person2# explains that the old music box has no warranty.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_7381": {
+    "case": 17,
+    "summary": "#Person2# prefers mild spring weather. #Person1# prefers summer evenings, walks and ice cream, while avoiding daytime heat in air-conditioned rooms.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "65614ea3e9250db72fe0a5385430dc7e5accf35880ba0ee6c831cd21a638a70d",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# prefers mild spring weather. #Person1# prefers summer evenings and stays in air-conditioned rooms during hot daytime hours.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_5355": {
+    "case": 18,
+    "summary": "#Person1# feels overwhelmed after missing a deadline and a customer email. #Person2# says this is the busiest season and advises relaxing rather than applying too much pressure.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "91deb2841e5b362dcea766652e82cd08fe793367844b94259cf7271333c2a3c8",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# feels overwhelmed after missing a deadline and a customer email. #Person2# urges #Person1# to relax and stop pushing so hard.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_5317": {
+    "case": 19,
+    "summary": "#Person2# has just started planning a company party for important guests and still needs information and invitations. #Person1# offers help, which #Person2# accepts.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "21dc88359bb582638f7051a5af1974e970976b3e63ac1817580b7b6ef608dfc8",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# is planning a company party and needs information and invitations. #Person1# offers help, which #Person2# welcomes.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_1512": {
+    "case": 20,
+    "summary": "#Person1# sends books to Shanghai and requests five-hundred-dollar insurance. #Person2# quotes a ten-dollar premium, which #Person1# pays by check.",
+    "source_check": "Full dialogue reread for v3; explicit actors and supported outcomes retained; requests/promises not converted into completed actions.",
+    "dialogue_sha256": "b22375e0fcdf1f83a7863b8383eb29af38f269b14c5791c416fdc21ab86e4350",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# wants to send books to Shanghai and insure them for $500. #Person2# recommends printed matter and charges $10 for insurance.",
+    "revision": "v3 coverage enrichment; fixed first20 sources"
+  },
+  "train_1382": {
+    "case": 21,
+    "summary": "#Person1# invites #Person2# to a picnic, but Jenny is busy preparing a dance performance. Because #Person2# lent a camera to Tom, they plan to invite Mary, who has one.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "a7e26692ac9c915ebf63c777f5b58d2c7a4092c3f42e82e5a421b4aae3d75e76",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# invites #Person2# on a picnic. Jenny is busy, and #Person2# has lent the camera to Tom, so they plan to invite Mary.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_1164": {
+    "case": 22,
+    "summary": "#Person1# admires the Olympics and believes they promote peace, while #Person2# criticizes national rivalry and lack of cooperation. Both admire Paralympic performances.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "48b1e1f75344bbb48aba27fddf1c0e7aad9c0252666ea7d54392db922121c0b4",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# believes the Olympics promote peace. #Person2# sees national rivalry rather than cooperation, but both admire Paralympic athletes.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_1945": {
+    "case": 23,
+    "summary": "Tired #Person1# rejects #Person2#’s dancing and movie suggestions, and they agree to play bridge. #Person1# plans to invite Janet and Tom and buy refreshments.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "32351608b4b2196388f7ed918434baa956a9956444478d06887c1d7aa447b166",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# feels too tired to dance and proposes bridge. #Person2# agrees, and #Person1# plans to invite Janet and Tom and buy supplies.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_7787": {
+    "case": 24,
+    "summary": "#Person1# cannot identify which Hilton Hotel to visit. Using #Person1#’s remembered bookstore and bank landmarks, #Person2# identifies the second branch and gives directions.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "53717f427b7ccd805b0aa23449b03cf1418513fc949e651e6f0ad3854b3cf4dd",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# asks for directions to a Hilton hotel. Using remembered landmarks, #Person2# identifies the branch and directs #Person1# straight ahead, then left.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_11967": {
+    "case": 25,
+    "summary": "#Person1# wants a used Lincoln MF 650 but considers the quoted 3,015 dollars expensive. #Person2# says the three-year-old car is in good condition and permits a test drive.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "aa86b9cc10997feefb004de9fa8fa334b278fe89174fc7eb5ff4135d3ad745a2",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# wants a used car but finds the $3,015 price high. #Person2# offers a three-year-old Lincoln and allows a test drive.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_11892": {
+    "case": 26,
+    "summary": "#Person2# suggests a free school film instead of the cinema, then declines #Person1#’s party invitation for English Corner. After hearing about its activities, #Person1# agrees to attend English Corner with #Person2#.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "d137071de08276b19bcefa285504c2895bdc090d3e2badd5f8ffa1763aec8fa9",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# declines a party invitation because of English Corner. After hearing about its activities, #Person1# agrees to join #Person2# there.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_956": {
+    "case": 27,
+    "summary": "#Person2# needs wine for a sushi dinner at the boss’s home. After considering Sauvignon Blanc, #Person2# accepts #Person1#’s recommendation of a chilled Rhone Valley white because there is no time to chill another bottle.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "147af4b99e5c2b54d2087cb74e2a30c107aa47ca9bb8a399ad523b16779967db",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# needs wine for dinner with the boss. #Person1# recommends a chilled Rhone Valley white to accompany sushi, and #Person2# buys it.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_9385": {
+    "case": 28,
+    "summary": "#Person2# recounts an American friend objecting to unsolicited advice about illness and contrasts this with Chinese views of helpfulness. #Person1# comes to understand the friend’s reaction.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "2128c874fdabad53500faafa73664b21ba11f4a3feee7b4c20404aa7d5e45fc4",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# tells #Person1# about an American friend who disliked unsolicited health advice, contrasting this with attitudes toward helping others in China.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_5995": {
+    "case": 29,
+    "summary": "#Person2# enjoys New York because there is always something exciting to do. #Person1# says a small, quiet home in New Zealand also offers fishing, hiking and gardening.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "77d0e2d6f324f89121667880f8e551cbceaa156532a5fc8b0ef001bb220bcb79",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# enjoys living in New York because it is exciting. #Person1# says a small, quiet home in New Zealand also offers enjoyable activities.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_2551": {
+    "case": 30,
+    "summary": "After learning that Bill lacks insurance for an injured son, #Person2# researches affordable health plans for the family. #Person1# supports the idea but questions eligibility; #Person2# says they have no pre-existing conditions.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "79d415bc03f9de82d6116b3dde08ac445f47bfc845fc512ed2fa3aae3a6f8793",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# researches health insurance after learning that uninsured Bill faces his son’s accident. #Person1# agrees they should consider coverage for their own family.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_3196": {
+    "case": 31,
+    "summary": "#Person1# decides to order a Honda Accord after #Person2# explains that cruise control need not be used. #Person2# confirms August availability and the preferred color, then prepares the paperwork.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "b3e5e0b28a904215cc106d9aa2f1397d8cef0ec631feae294e21e7d946e3f1c0",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# decides to order a Honda Accord after discussing features, color and August delivery. #Person2# reassures #Person1# that cruise control need not be used and prepares paperwork.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_8508": {
+    "case": 32,
+    "summary": "#Person2# praises the children’s sports performances, including Timmy’s running and Jimmy’s high jump, and describes swimming for fitness. #Person1# praises Kate’s ten-meter diving, which #Person2# would fear trying.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "82f5875cc259f71d05c34506fe1b289e7e98434a3860f6ebaba7a5e897af06fd",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# is pleased with the children’s sports performances, highlighting Timmy’s running and Jimmy’s high jump. #Person1# praises Kate’s diving.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_7424": {
+    "case": 33,
+    "summary": "#Person1# worries that parents expect marriage to a Chinese partner. #Person2# recounts breaking up with a Korean boyfriend over cultural and personal differences, while noting that mixed marriages can succeed.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "d2ea37876a515f4a01b09ec83b6bf87c4104c5a66de30b353c78bfb70090baea",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# worries about parental opposition to marrying a foreigner. #Person2# describes a breakup over cultural differences and work expectations but says mixed marriages can succeed.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_5475": {
+    "case": 34,
+    "summary": "#Person1# saw Avril Lavigne while working at her concert, found her sweeter in person, and likes some songs. #Person1# could not get a photograph with her because of the crowds.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "179b6a99cdded9a73917e72ff1f0d4fe02dd7cb943b53311414194aeadaf0eab",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# tells #Person2# about seeing Avril Lavigne while working at her concert. #Person1# liked her appearance but could not get a photo because of the crowd.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_4522": {
+    "case": 35,
+    "summary": "#Person2# wants to visit the White House during their Washington trip. #Person1# prefers museums and expects the White House to be boring, but agrees to go.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "2c74c77ccdf5c89db0ec8c06ca6cc1a51857baf1444b3b2d8b23e3405121427e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# wants to visit the White House. #Person1# prefers museums but agrees to go despite fearing it will be boring.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_1078": {
+    "case": 36,
+    "summary": "#Person2# reminds #Person1# about Chinese Valentine’s Day. #Person1# initially thinks Clive forgot, then receives his movie invitation and invites #Person2#, who declines to leave the couple alone.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "9b7c6524847ceb638eb53dc780d597b1499adf252c8cbccad8f4c812fc38fd4a",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# reminds #Person1# about Chinese Valentine’s Day. #Person1# initially thinks Clive forgot, but he invites #Person1# to a movie; #Person2# declines to join.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_2112": {
+    "case": 37,
+    "summary": "#Person1# proposes swimming, mountain biking or fishing for the weekend. #Person2# rejects those options and suggests popcorn and board games at home, while #Person1# continues urging an outdoor activity.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "977f094f38487c9636a267978bfa8372da2d1206d2c3877201317d68cd669207",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# suggests outdoor weekend activities. #Person2# rejects swimming, biking and fishing and proposes staying home, while #Person1# keeps urging something fun.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_900": {
+    "case": 38,
+    "summary": "#Person2# wants to move because of unreliable heating and needs quiet for a thesis. #Person1# warns about noisy university high-rises and suggests Windsor; #Person2# plans to compare apartments before deciding.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "9b906724094f159bdfe0bf26d4c0cf37ff5ea29bb679ac3b6e1d2b73d4bfdf60",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person2# wants a quiet apartment with reliable heating. #Person1# warns about noisy high-rises and suggests Windsor; #Person2# will inspect more places before deciding.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_1884": {
+    "case": 39,
+    "summary": "#Person1# studies Chinese online and finds characters easier than listening or speaking because of Japanese knowledge. #Person2# studies Spanish, finds some words familiar from English, and also needs speaking and listening practice.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "9407038849e03ea5ef1b1d769e3984a6cdda6531bf2262b0ebbee330736ec6dd",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# studies Chinese online and finds listening and speaking harder than writing. #Person2# studies Spanish and also needs listening and speaking practice.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_3879": {
+    "case": 40,
+    "summary": "#Person1# believes Susan will divorce Peter after their quarrel and Susan’s departure. #Person2# expects them to reconcile instead.",
+    "source_check": "Full source reread forv4; preserved speaker/third-party roles, agreements versus plans, negations and conditions.",
+    "dialogue_sha256": "85f4367f3947a222dc66156e5260a1e9ecb97f00c9a9f4cc948710c43875c844",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation",
+    "previous_summary": "#Person1# says Susan is getting divorced after leaving Peter following a quarrel. #Person2# thinks they will reconcile.",
+    "revision": "v4 fixed-order cases21–40 enriched"
+  },
+  "train_5131": {
+    "case": 41,
+    "summary": "#Person1# tells #Person2# the graduate application deadline has passed and explains next year’s application requirements. #Person2# takes an application packet.",
+    "source_check": "P1 staff supplies info; P2 prospective applicant not admitted.",
+    "dialogue_sha256": "bca0050e6eb45b35f14d637564c32482c1bfca19c96261de9849ff63b1784eba",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10228": {
+    "case": 42,
+    "summary": "#Person2# explains why an email promising easy money looks like a pyramid scheme. #Person1# realizes the risk and resolves to be more careful online.",
+    "source_check": "P1 received offer, P2 warns; no payment claimed.",
+    "dialogue_sha256": "a33fadde97ef4805ce5db4dfed8e6b9bf0c93c7fb758334d39d7c6f7fd4c96b5",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_11217": {
+    "case": 43,
+    "summary": "#Person1# enjoys an international class. #Person2# considers switching because classmates do not speak English, but #Person1# encourages staying to improve Chinese.",
+    "source_check": "P2 doubts improvement and considers change; not final switch.",
+    "dialogue_sha256": "462b43c192c8760cdeb9a512ad85d086a633321d5ddd2a1f9d580bd4d246e926",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7384": {
+    "case": 44,
+    "summary": "#Person1# needs an overcoat but distrusts a previously used tailor. #Person2# recommends another tailor and agrees to accompany #Person1# next Sunday morning.",
+    "source_check": "P1 faulty dress experience; P2 alternative and agreement.",
+    "dialogue_sha256": "24848988840261b2124cdc87bfb1e8d0d1493b2353c7ed274321311a7f09d2e4",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10491": {
+    "case": 45,
+    "summary": "#Person2# accepts a family suite when adjoining hotel rooms are unavailable. #Person1# explains the charges, deposit and half-hour wait, suggesting registration first.",
+    "source_check": "P1 hotel staff; P2 guest accepts suite, no false reservation.",
+    "dialogue_sha256": "60edaabfe0144204aef118be9705c1d24a861b56cfec8213611da70a28e42ecd",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6631": {
+    "case": 46,
+    "summary": "#Person2# tells #Person1# that campus housing is noisy but affordable, with utilities included. The contract ends in June, so #Person2# needs another apartment.",
+    "source_check": "Avoid internally inconsistent rent arithmetic; contract and benefits explicit.",
+    "dialogue_sha256": "1b4ecb33c316a4e72492350abcd779eae3ca0256f6ba1d2fec84bf8a2c57451a",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10406": {
+    "case": 47,
+    "summary": "#Person1# needs work to afford staying in America but cannot find a university job. #Person2# suggests Chinatown and offers to ask friends about vacancies.",
+    "source_check": "No job secured; off-campus suggestion attributed, not legal advice.",
+    "dialogue_sha256": "76c1c0dedf4544caafd0c50d63eed9126bd20a554cd9c86b1bb2d5c7912f064a",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4304": {
+    "case": 48,
+    "summary": "#Person1# compares two teaching offers: a longer Polytechnic contract versus better pay and varied work in Pistoia. #Person2# finds the Pistoia work more interesting.",
+    "source_check": "No final acceptance; comparative terms explicit.",
+    "dialogue_sha256": "f70249b978fa06494b2c3ce1f00771e3591802e90a5ea2f50bbb108248482c10",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2064": {
+    "case": 49,
+    "summary": "#Person1# cannot take a girlfriend out on April Fool’s Day because of an exam the next day. #Person2# suggests celebrating on the weekend, and #Person1# agrees.",
+    "source_check": "P1 exam; P2 suggestion accepted.",
+    "dialogue_sha256": "5cfb33c62bbdc838a23937b898e01825ca42b387fddde2c1d7217f4e91dc4d45",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5894": {
+    "case": 50,
+    "summary": "#Person1# and #Person2# enjoy cartoons. After describing Ice Age, #Person2# offers to bring the DVD tomorrow for #Person1#, who has not seen it.",
+    "source_check": "P2 owns DVD; P1 wants to watch, no reversed loan.",
+    "dialogue_sha256": "36f7af1ab498417e1da3f32d118209f513d436cf79cf3145aaf4ba98634d25c1",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8465": {
+    "case": 51,
+    "summary": "#Person2# describes a large traditional Korean family. #Person1# worries about a new stepfamily and prefers a smaller, equal household; #Person2# offers a visit to Korea.",
+    "source_check": "P2 Korean family; P1 parents separated and blended-family concerns.",
+    "dialogue_sha256": "59a0ff8c9f35bd23311853b47e6c8ae4172a3d594a49345aa304dfc8f6c74d07",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_12153": {
+    "case": 52,
+    "summary": "#Person1# wants to start learning Korean before the company expands into South Korea. #Person2# expects the company to provide training if needed.",
+    "source_check": "Training expectation, not confirmed provision; P1 early start.",
+    "dialogue_sha256": "0711cc093f121a7f9f50346103691c4a2cefc3eb23c9559e4f6f3cba410855cd",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8473": {
+    "case": 53,
+    "summary": "#Person1# proposes a walk and errands. #Person2# agrees if they buy drinks and avoid mall shopping, but #Person1# still wants to browse street vendors.",
+    "source_check": "P1 loophole market; P2 conditions; no completed purchases.",
+    "dialogue_sha256": "6d852a0c8c6a49b7008e3d75d8c95970ae871fb2e28bdddb91d9355ef1b3ea32",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7968": {
+    "case": 54,
+    "summary": "#Person1# and #Person2# plan a museum visit and Indian lunch. After disagreeing over the zoo and shopping, they agree to walk along the beach.",
+    "source_check": "Final beach plan mutually agreed; no zoo booking.",
+    "dialogue_sha256": "0ff4a710a078342ae6bf2e6ab087419b4d84e1e5d4b1ae16ec8b361678a6aeb6",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2815": {
+    "case": 55,
+    "summary": "#Person2# explains to #Person1# how synesthesia makes words appear colored. #Person2# and a brother experience it differently; the colors make reading enjoyable but slow.",
+    "source_check": "P2 guest condition; P1 interviewer, no invented talent.",
+    "dialogue_sha256": "edeeca82d05592194f55a2034524a540641d982ee6d39423772feebd9c77e6ca",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6703": {
+    "case": 56,
+    "summary": "#Person1# favors a more elaborate wedding and skiing honeymoon. #Person2# worries about allergies and cost, preferring museums and staying with a brother; #Person1# leaves upset.",
+    "source_check": "P2 proposes brother stay; P1 ski preference and departure; no agreement.",
+    "dialogue_sha256": "e28bae3ab49b11e1674a24ea19af40fb569be7426a4cdb161c1bd7415a7f268d",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9464": {
+    "case": 57,
+    "summary": "#Person1# enjoys Facebook and discusses its report on social connections. #Person2# avoids Facebook because of privacy concerns and prefers keeping up with close friends.",
+    "source_check": "Contrasting use and preferences, reported statistics not objective endorsement.",
+    "dialogue_sha256": "2a3a04066c4386e89092339c3c2ead2728af55414506cbce032a494887db285e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7652": {
+    "case": 58,
+    "summary": "#Person2# needs to withdraw a time deposit early for a family emergency. #Person1# warns about lost interest, but #Person2# still wants the money.",
+    "source_check": "P2 depositor accepts consequence; P1 explains, no completed withdrawal claimed.",
+    "dialogue_sha256": "a078e49a28c01f81530c8718e28839f8f525e619e04a2138cfa4192b6288d419",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10743": {
+    "case": 59,
+    "summary": "#Person1# likes a new job but objects to contributing thirty dollars for colleagues’ birthdays. #Person2# cautions against appearing selfish; #Person1# still seeks advice.",
+    "source_check": "P1 transfer and concern; P2 defines Grinch; no resolution.",
+    "dialogue_sha256": "30b6485c14350eb691817fbd3076036c179d0ca5f951960682ee719514236114",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3083": {
+    "case": 60,
+    "summary": "#Person1# explains Thanksgiving to #Person2# and invites #Person2# to dinner. #Person2#, who does not celebrate it back home, accepts.",
+    "source_check": "P1 host; P2 guest accepts; avoids asserting simplified history.",
+    "dialogue_sha256": "650e372dc4c1d0d44ecae3a28063e023f55fdc77fabf998e0059a2a80a4a6171",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_12298": {
+    "case": 61,
+    "summary": "#Person1# has searched unsuccessfully for work for two weeks. #Person2# suggests using a headhunter and recommends Cooke & Co.",
+    "source_check": "P1 unemployed searcher; P2 suggestion, no hiring outcome.",
+    "dialogue_sha256": "90f9e046e527246744d68ed54e23781f3e2d29c1a0f12a547a6897a4550d1b60",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5518": {
+    "case": 62,
+    "summary": "#Person1# and #Person2# discuss Keith and James’s ages. #Person1# says a recently retired father wants to travel; #Person2# would like a similarly active retirement.",
+    "source_check": "Retired father belongs to P1; P2 future preference.",
+    "dialogue_sha256": "855170cbad5ae66ddd662d70df026d0f03ed565eb180cefed0ebae795393cf5e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4555": {
+    "case": 63,
+    "summary": "#Person2# tells #Person1# about choosing Spanish for A levels, aspiring to journalism and hoping to travel in Italy during a gap year before university.",
+    "source_check": "All personal plans P2; Italy tentative dream.",
+    "dialogue_sha256": "0c7b0ad70c97fe4fbd48a2ea3969e331adea2ea585f8ce780d24c9696e2856b8",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7750": {
+    "case": 64,
+    "summary": "#Person1# passes #Person2# a letter confirming a contract meeting. #Person2# notices the promised agenda is missing, and #Person1# suggests calling the sender.",
+    "source_check": "P2 prior call; P1 received letter; missing enclosure not completed call.",
+    "dialogue_sha256": "ff021aefd860229f8e4c382be25fc159a42bd336c944f81d7f937dce8c3c251e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4080": {
+    "case": 65,
+    "summary": "#Person1# insists on watching Ally McNeal. #Person2# prefers Dark Angel and suggests football, but #Person1# refuses and tells #Person2# to watch elsewhere.",
+    "source_check": "Opposing preferences retained; no compromise.",
+    "dialogue_sha256": "f4bd0dea27b0b8138f5628b8b91c33ed230e341844956a4f376c9b0658808de4",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_420": {
+    "case": 66,
+    "summary": "#Person2# asks for an urgent return call from James Johnson and provides contact numbers. #Person1# promises to pass on the message when Johnson returns.",
+    "source_check": "P2 caller, P1 intermediary, Johnson absent third party.",
+    "dialogue_sha256": "bf0281d62a8c75c9f4e1f7a278bf0d9795956c1a298934a942619a6e38d9fcff",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3759": {
+    "case": 67,
+    "summary": "#Person1# apologizes for forgetting #Person2#’s birthday. #Person2# describes dinner with Jane, a forgotten cake and an iPad gift; #Person1# hints at wanting an iPad too.",
+    "source_check": "P2 birthday not P1; restaurant forgot cake, not Jane.",
+    "dialogue_sha256": "5a754a233e6aedd6bc37d18636986d67d9cce19c7c3a1085c97fe5aebbd72ee4",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_400": {
+    "case": 68,
+    "summary": "#Person2# disliked the boring movie and its jazz music, preferring action films. #Person1# also found it unexciting but enjoyed the jazz.",
+    "source_check": "Shared disappointment, opposing music preferences.",
+    "dialogue_sha256": "3de4c26c132b7d40ab1d8c81245a1a1f184ceb83297ecf41b3e9d007c191d835",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5402": {
+    "case": 69,
+    "summary": "#Person1# recommends the Euro Hotel to newly arrived #Person2# and answers questions about bank hours and the town. #Person2# plans to visit the hotel personally.",
+    "source_check": "P1 adviser; P2 declines phone offer, no reservation.",
+    "dialogue_sha256": "e9846f6de133080f7f83e92c65720ca813e7bec038458e5b86f50c6814af5be4",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5184": {
+    "case": 70,
+    "summary": "#Person2# tells #Person1# about a scenic train journey to New York via Seattle and Chicago. #Person2# recommends it for sightseeing but warns that it takes several days.",
+    "source_check": "Trip belongs to P2, not direct train.",
+    "dialogue_sha256": "e0d357b7d59d0ed2230b45fe4ff109e2081988dc5eefa51fc0cfa7327841b6a5",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9749": {
+    "case": 71,
+    "summary": "#Person1# and #Person2# reject several outing ideas and agree to play mahjong at #Person1#’s home. #Person1# will cook dinner, and #Person2# will take the bus.",
+    "source_check": "Host/cook P1; traveler P2.",
+    "dialogue_sha256": "df407a11cc3d8740cf1aeba4d105294ef0c16451deed7102ee84197b17bdc946",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10013": {
+    "case": 72,
+    "summary": "#Person2# buys Clinique perfume for a girlfriend on #Person1#’s recommendation, but declines the other cosmetics #Person1# suggests.",
+    "source_check": "P2 purchaser, P1 seller; girlfriend third party.",
+    "dialogue_sha256": "33b4f8a4ea70ee4ead501d3f0cf01f78c65c1377dbc48dfe5ba014a0398552f1",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_12168": {
+    "case": 73,
+    "summary": "#Person1# invites #Person2# to an arts festival. Interested in the painting exhibitions, #Person2# agrees; #Person1# offers a camera for taking pictures.",
+    "source_check": "P1 camera owner; P2 initially home/TV plan.",
+    "dialogue_sha256": "c8f1d141763dd0560e8d831421d1751fbb7e1322f23f3433d8961cc90d62e56b",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9165": {
+    "case": 74,
+    "summary": "#Person2# wants to break up with Camilla because of her controlling behavior but does not know how to tell her. #Person1# warns she will be hurt.",
+    "source_check": "Breakup intention not already communicated; Camilla third party.",
+    "dialogue_sha256": "bd4ae2b46848b3c734ed6dfafdf324d7469dc2fd86cb8954ddbaa285560ef6df",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6125": {
+    "case": 75,
+    "summary": "#Person1# invites #Person2# to the Workers Club for exercise tomorrow night. #Person2# agrees, and they plan to meet at the cinema at eight and catch a bus.",
+    "source_check": "Invitation P1; meeting suggestion P2; exercise agreement.",
+    "dialogue_sha256": "ed1e0e422bae2654e56398f291176997f95b644986464e8817ac6ab3570f7345",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9304": {
+    "case": 76,
+    "summary": "#Person2# struggled with crowds at the fireworks. #Person1# explains how arriving early and leaving late helped, and invites #Person2# along next year.",
+    "source_check": "P1 enjoyed good view; P2 crowded experience; future invite.",
+    "dialogue_sha256": "3fd6bce3a4ed800d38e9619fbf292326e8095d31607d0b08f4fb190b7fcbfe69",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10842": {
+    "case": 77,
+    "summary": "#Person2# defends Titanic as romantic and fun. #Person1# criticizes its effects but admits enjoying cheesy films too, especially Terminator.",
+    "source_check": "P2 repeated Titanic viewing; P1 Terminator preference.",
+    "dialogue_sha256": "6485e7f7da87747e94d6af93cd9a5d93d849c41f78646294c9d88bfb6501336c",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_815": {
+    "case": 78,
+    "summary": "#Person1# missed course registration after receiving incorrect advice. #Person2# explains the deadline and residency requirements, suggesting the director might help but offering little hope.",
+    "source_check": "P2 did not give original bad advice; director outcome unknown.",
+    "dialogue_sha256": "2528f81867935308c5a63c17f5d240f2971793dc9f2928d65a05e7d53578e868",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4836": {
+    "case": 79,
+    "summary": "#Person2# wants to travel around Europe with Bill and use savings for the trip. #Person1# questions finances, and #Person2# expects to borrow money for next term.",
+    "source_check": "P2 savings and loan need; no loan agreement from P1.",
+    "dialogue_sha256": "2f26f0c0fceff639cca35ce1c7a6f8b6b09087b5a7100d7cf54cd3d9f4926c37",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_11072": {
+    "case": 80,
+    "summary": "#Person1# complains about noisy, arrogant neighbors and cannot afford to move. #Person2# suggests getting to know them better, but #Person1# doubts it will help.",
+    "source_check": "Neighbors belong to P1; P2 adviser; no resolution.",
+    "dialogue_sha256": "51dd79ff3cbb50c41ec399c9afe7daea446c3fd7be502ab915409ead95d60e8d",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4523": {
+    "case": 81,
+    "summary": "#Person1# asks for directions to the Grand Hotel. #Person2# struggles to understand and asks #Person1# to repeat the question more slowly.",
+    "source_check": "No directions actually supplied.",
+    "dialogue_sha256": "fad6227b02fcec21cab3b86a59126f60ced597a1458079be938b1dff569f8069",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10306": {
+    "case": 82,
+    "summary": "#Person2# is buying Christmas presents before returning home. #Person1# suggests cash gifts, but #Person2# explains a preference for purchased presents among family and friends.",
+    "source_check": "P2 traveler and gift buyer; P1 suggestion rejected.",
+    "dialogue_sha256": "9e3a8eaf1edf6b4c6ef565dd7295aefe13bb12835c5c5058995fed44f21741ec",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2642": {
+    "case": 83,
+    "summary": "#Person2# gives #Person1# directions to the History Museum but warns that it is closed today and only opens on weekdays.",
+    "source_check": "P1 asks, P2 advises; no visit completed.",
+    "dialogue_sha256": "dd03c942b6faa3f5e70411ac0b473a0b54d1314345b5b4301fbde3034730156f",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5836": {
+    "case": 84,
+    "summary": "#Person1# and #Person2# compare fish cookbooks for Kate. #Person1# chooses Something Fishy for its combination of pictures and cooking instructions.",
+    "source_check": "P1 choice; Kate recipient, not speaker.",
+    "dialogue_sha256": "020f3e352900920174897a5a51c7f5c0d13859ee41074287c2e325fb564df23a",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7542": {
+    "case": 85,
+    "summary": "#Person1# reports major investment losses and proposes reinvesting using remaining bonds. #Person2# authorizes action but demands that other shareholders not be told.",
+    "source_check": "P1 report and proposal; P2 concealment instruction, no actual reinvestment yet.",
+    "dialogue_sha256": "c130069eeaecbe66b8a7e0fcd36501d99ea4cbb181e27fed886e64def50762c3",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8179": {
+    "case": 86,
+    "summary": "#Person1# explains a car-loan scheme, required documents and a twenty-percent down payment. #Person2# asks for the appointed dealer’s details to look at cars.",
+    "source_check": "P1 lender representative, P2 applicant; approval not established.",
+    "dialogue_sha256": "0d79b59c7c4dad638aff1a25b670e8ed8fca3972c92b2ee17e6eb07a91b10004",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5366": {
+    "case": 87,
+    "summary": "#Person2# suggests Las Vegas, but #Person1# dislikes noisy cities. #Person2# lends #Person1# a tourism magazine to look for other destinations.",
+    "source_check": "P1 New York interest, P2 magazine owner; no trip booked.",
+    "dialogue_sha256": "df9b5023c34f159d4e1203ebad897c602db91a548747748d50baed5759db6f4f",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6609": {
+    "case": 88,
+    "summary": "#Person2# texts while giving #Person1# a ride and crashes despite warnings. #Person1# refuses to switch seats and tells #Person2# to contact the police.",
+    "source_check": "Driver P2; passenger P1; police call only suggestion.",
+    "dialogue_sha256": "f4e4a435ce585fa97cb22d1aad7308401f22eaf6c97f0c69b378ff2b570248bb",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_12320": {
+    "case": 89,
+    "summary": "#Person2# enjoys cooking for friends and makes Italian, Indian and Chinese dishes. #Person1# dislikes the time and cleanup, so #Person2# suggests asking guests to help.",
+    "source_check": "Preferences distinct; P2 cooking experience.",
+    "dialogue_sha256": "309ca4761962277761bc1747aee66464a6dced1dad57c400436c3b64596bd880",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10184": {
+    "case": 90,
+    "summary": "#Person2# describes traveling before starting a shipping job. #Person1# invites #Person2# home for a Chinese meal and travel stories, and #Person2# accepts.",
+    "source_check": "P1 future trading job distinct from P2 shipping job; P1 host.",
+    "dialogue_sha256": "45314a0a7971eeb22ba54ffb39669ebf6f9bd499b4936fc21a5d9f23f291743a",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_11615": {
+    "case": 91,
+    "summary": "#Person2# collects a remittance from Mr. Chen. #Person1# checks identification, pays out 1,000 RMB in cash and deposits the remaining 9,000 RMB into #Person2#’s account.",
+    "source_check": "10000 total minus1000cash; P1 bank staff, P2 recipient.",
+    "dialogue_sha256": "6caf2437b211168a1b231d2d52d1c62d19d3b2da0cea18925d15ef95f42e3cb2",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1745": {
+    "case": 92,
+    "summary": "#Person2# tells waiting #Person1# that the No. 3 bus runs every twenty minutes and should arrive soon, and explains where to get a schedule.",
+    "source_check": "P1 waited15; P2 schedule owner; prediction not arrival.",
+    "dialogue_sha256": "77321b1f32ef08c565fdbfccb104eebad089d90bf18d774e7ffd28ce2b1330c1",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4815": {
+    "case": 93,
+    "summary": "#Person1# and #Person2# discuss their racial generalizations about sporting abilities, attributing technical skills, power and endurance to different groups.",
+    "source_check": "Attributes stereotyped opinions to speakers, does not endorse as fact.",
+    "dialogue_sha256": "04c38956422565dfd29d84d0bf0c9b447f37949c95b14ea55dd20a513a9e5b82",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1517": {
+    "case": 94,
+    "summary": "#Person2# wants to try more Chinese dishes but struggles with menus. #Person1# offers help and proposes treating #Person2# to Beijing duck.",
+    "source_check": "P1 offers meal; P2 unfamiliar dishes; not completed dinner.",
+    "dialogue_sha256": "a5f9c4a8a26aaf154c305053f7efb68e63e20b087e12b6a94ab6b3b6f44646d7",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_11704": {
+    "case": 95,
+    "summary": "#Person1# and #Person2# discuss Bill’s lateness and long commute. After #Person1# notes he takes the train, #Person2# suspects he overslept.",
+    "source_check": "Oversleep speculation, not confirmed cause; Bill third party.",
+    "dialogue_sha256": "8497fb0481f377bf5338ebdf294deaaec132fdabdf9adc670831d24db48ff9a2",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7900": {
+    "case": 96,
+    "summary": "#Person2# wants to tell an eight-year-old son that Santa is not real. #Person1# advises gentleness, recalling how classmates upset #Person1#’s daughter with the news.",
+    "source_check": "Two distinct children/parents; advice not announcement completed.",
+    "dialogue_sha256": "26bc8df02cd9fe3f82f14908c19b1ab11d1b805a79f8db5269290163e5b3ac05",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6471": {
+    "case": 97,
+    "summary": "#Person2# describes generous final grades despite Professor Johnson’s demanding teaching. Reassured by #Person2#’s experience, #Person1# decides to stay in the class.",
+    "source_check": "P2 prior A, P1 current student; grades not guaranteed fact.",
+    "dialogue_sha256": "d8c54ef0ada3db9d165f52536a80bfe054e3107e337cddd2eb3b40dcefd5e20c",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7580": {
+    "case": 98,
+    "summary": "#Person2# gives walking directions to Sun College. When #Person1# becomes confused, #Person2# suggests reaching the hospital first and asking again there.",
+    "source_check": "P1 seeker; P2 directions; no arrival.",
+    "dialogue_sha256": "5b2bb53e32bfcfc640c9bebb52b003bf7b2cc847bf7dbdc93d4951094133caea",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7859": {
+    "case": 99,
+    "summary": "#Person2# calls about an unpaid television assistant position for experience. #Person1# asks #Person2# to complete an application and speak with Ms. Black.",
+    "source_check": "P2 knows unpaid; P1 intermediary; Ms Black program lead.",
+    "dialogue_sha256": "252d50d9c834436e689f83d3040a96ecdfa2e7505aa9ee6e3864d39ec6160a23",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1574": {
+    "case": 100,
+    "summary": "#Person2# returns home still wanting to marry #Person4#. #Person4# unexpectedly arrives and proposes; they marry. #Person1# also announces expecting a baby with Nisha.",
+    "source_check": "P2 Steven, P4 Veronica, P1 sibling; wedding explicit P5 pronouncement.",
+    "dialogue_sha256": "b0ed9db2335f92f5b8f96a76fb259881a0845529e616b6183212c1fe3d804559",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2908": {
+    "case": 101,
+    "summary": "#Person2# tells #Person1# about planning detective novels, needing solitude to write and seeing creative writing as revelation. #Person2# also discusses writers’ emotional detachment.",
+    "source_check": "P2 author; P1 interviewer; no assumption loneliness.",
+    "dialogue_sha256": "df54a0dfec2378cd492bbf1b0c5e2ae41eb1959c9b536e24f344f25c164265f8",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2295": {
+    "case": 102,
+    "summary": "#Person2# relays the Browns’ Venezuela travel advice to #Person1#: bring warm clothes, expect good affordable hotels and language barriers, and avoid expensive clothing purchases.",
+    "source_check": "Browns visited; speakers receive advice, no own trip completed.",
+    "dialogue_sha256": "0513bf8feb07d190f709046b18a5a33538f8a6df0d325606fcd3a0cca759e5ee",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2821": {
+    "case": 103,
+    "summary": "#Person2# rejects flying and sailing because of a wife’s fear and personal seasickness. #Person1# suggests a European coach tour, which #Person2# likes.",
+    "source_check": "Wife fears flight, P2 seasick; no reversed conditions.",
+    "dialogue_sha256": "e9c232b40e82b04594d1ca071b302e78d70acfdb9d15178bc62a238c669253be",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4140": {
+    "case": 104,
+    "summary": "#Person1# wants to volunteer at the Beijing Olympics. #Person2# quizzes #Person1# about Olympic history and praises the answers.",
+    "source_check": "P1 answers/expert claim, P2 quizzer.",
+    "dialogue_sha256": "be45e637065586c6250cec97e96e079eb3fbecfecf1d1400b666ecf3e1d765d4",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3045": {
+    "case": 105,
+    "summary": "#Person1# links a breakup with Mike to astrological incompatibility and his career focus. #Person2# challenges judging people through astrology.",
+    "source_check": "Mike ex partner, P1 belief, P2 skeptical.",
+    "dialogue_sha256": "4a1f700d57334c203b032ca60c65c8c8dbd942744ccf7088d6163180bf739f11",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10363": {
+    "case": 106,
+    "summary": "#Person2# feels exhausted after class and recounts a friend’s exam-form mistake. #Person1# recommends rest and says they should familiarize themselves with the exam.",
+    "source_check": "Friend made error, not P2; P1 advice and lesson.",
+    "dialogue_sha256": "4a724a837636983fd7b6f0f77bfc880dea10bfb0a409080a1bd2b43b84c21c82",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4904": {
+    "case": 107,
+    "summary": "#Person1# wants a restaurant for a date outside the hotel. #Person2# recommends Gramercy Tavern, and #Person1# asks #Person2# to reserve a table.",
+    "source_check": "P1 dater, P2 adviser/booking request; not confirmed reservation.",
+    "dialogue_sha256": "5f4398af32bcffd6638a1cd43892d6b30d3177b4b0683720dc3c94b4530980c8",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9839": {
+    "case": 108,
+    "summary": "#Person2# wants an exciting but safer adventure tour. After several rejected options, #Person1# suggests Himalayan hiking and dog sledding, which appeals to #Person2#.",
+    "source_check": "Both components final package; no completed booking.",
+    "dialogue_sha256": "9305ab477fa3a8420fb21c0a58a61f1275d025880780a1ae26e17b1a55fbfe46",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2596": {
+    "case": 109,
+    "summary": "#Person2# requests Jessica Hanson’s phone number. #Person1# cannot provide it because the number is unlisted.",
+    "source_check": "P1 directory assistant; Jessica third party.",
+    "dialogue_sha256": "97e40f0793218ef5810709d4ebb12ceb7de1e50843bc67f701d11b9b452695ba",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3077": {
+    "case": 110,
+    "summary": "#Person1# arranges to view a vacant Main Street apartment with #Person2# at six today. #Person2# will bring an application form and may need identification.",
+    "source_check": "P2 manager; P1 prospective tenant; no lease.",
+    "dialogue_sha256": "73c299d9a3254c7cf0baf4c7dfe34f60a0b12c99a438d21d8e14fcdcdc5842b7",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10460": {
+    "case": 111,
+    "summary": "#Person2# wants spicy Chinese food. #Person1# recommends Sichuan dishes, and #Person2# orders Roasted Crispy Chicken and Spicy Beef.",
+    "source_check": "Customer P2, server P1; order explicit.",
+    "dialogue_sha256": "c25d41a39d3dd758129ad81de05b36a675faf860c2fd53d3daaa8ee1e6b1103d",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8953": {
+    "case": 112,
+    "summary": "#Person1# helps #Person2# remit 1,000 yuan to Magnolia Company, explains the ten-yuan fee and says the money usually arrives within a week.",
+    "source_check": "P2 sender, company recipient; arrival estimate.",
+    "dialogue_sha256": "4b27047d749df09751e1cb5667f9ada7f0e8c574e4ca76223ec7cc5feccc55cf",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4684": {
+    "case": 113,
+    "summary": "#Person1# wants an interesting overseas vacation with nightlife. #Person2# recommends Europe, and #Person1# considers spending the three weeks in Paris.",
+    "source_check": "Paris tentative plan, not booking.",
+    "dialogue_sha256": "ad2604d79737fa9d72edc4902e09aeb78ade3a95804258356ec063c3c6e3d23c",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6352": {
+    "case": 114,
+    "summary": "#Person1# wants French food but does not know where to go. #Person2# recommends the Paris restaurant, and #Person1# considers trying it.",
+    "source_check": "Paris restaurant not city journey; P2 recommendation.",
+    "dialogue_sha256": "d41202d9f40a8b6a59e0faf91c1924b531957bafda2df270e7e715f24eaadd39",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7720": {
+    "case": 115,
+    "summary": "#Person2# seeks housing for three students. After rejecting smaller and expensive options, #Person2# agrees to inspect a cheaper three-bedroom house #Person1# suggests near the airport.",
+    "source_check": "Viewing not rental; farther from university acknowledged by source.",
+    "dialogue_sha256": "6641d2246e5933c0b11eb0e65b094e93d316efd911e35747f1e25e072c728894",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4282": {
+    "case": 116,
+    "summary": "#Person1# reports that Mary left Jack after discovering his cheating. #Person2# thinks their incompatibility makes separation best and doubts they will reunite.",
+    "source_check": "Jack/Mary third parties; P1 report versus P2 forecast.",
+    "dialogue_sha256": "976bfe80871696d48bd12ab012219c165005cac86ae27f16e40cf7866866a6e0",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8394": {
+    "case": 117,
+    "summary": "#Person1# asks about health insurance. #Person2# recommends getting coverage, offers an agent’s card and discusses reliance on expensive private insurance in America.",
+    "source_check": "P2 describes system; no policy purchased or broad current factual claim.",
+    "dialogue_sha256": "0daf8e4a1cf684d8a0c734e235dc48a178d34cb3359f210c173df8e16735cc17",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7987": {
+    "case": 118,
+    "summary": "#Person2# discusses movies, computer games and other hobbies with #Person1#. #Person1# invites #Person2# to a Saturday party, and #Person2# agrees to come.",
+    "source_check": "Host P1; P2 hobbies; agreed attendance.",
+    "dialogue_sha256": "f6a4a9d7f6385c8c9056658b36308b52402a6e64beea85ef95dd25c0b3a8e1ac",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_182": {
+    "case": 119,
+    "summary": "#Person1# asks about flights to New York. #Person2# identifies a ten-o’clock departure and directs #Person1# to the booking office to buy a ticket.",
+    "source_check": "P1 no ticket; P2 info only.",
+    "dialogue_sha256": "a98989c4260532960c741fb4171783c2480519b49d47e1238cda28cdfcf4a1ed",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_543": {
+    "case": 120,
+    "summary": "#Person2# explains Mormon beliefs and church attendance to #Person1#, emphasizing shared beliefs and mutual encouragement.",
+    "source_check": "Religion and explanation belong P2; attributed beliefs.",
+    "dialogue_sha256": "df2bc9b3595f740ed1ce9ce910a6e4fec18e98e7bb02377ea6af3af8bb2df1e7",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3060": {
+    "case": 121,
+    "summary": "#Person2# helps first-time visitor #Person1# reach Tokyo Tower, explaining the ticket price, subway platform and exit at Kamiyacho Station.",
+    "source_check": "P1 traveler, P2 directions; no arrival.",
+    "dialogue_sha256": "fb12a5ac1cdcb7d49be34686585b38a8faf42e2427dc503c8e3f2235c48f2982",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5360": {
+    "case": 122,
+    "summary": "#Person1# wants to learn Chinese, while #Person2# needs English practice. They agree to a two-hour language exchange at the cafe on Monday mornings.",
+    "source_check": "Learning directions correct; reciprocal one hour each.",
+    "dialogue_sha256": "b6c58d2d4c227a5378a7708d773c91b76a77e6ed0b0e2206a1d1b32f85907b35",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2561": {
+    "case": 123,
+    "summary": "#Person2# says Danny has a bad cold and needs prescription medicine. #Person2# will take Danny home while #Person1# agrees to visit the pharmacy again.",
+    "source_check": "Danny patient, P2 accompanies home, P1 pharmacy.",
+    "dialogue_sha256": "f67703a9b2cf878a642f60f5fb7a9d5b3587c4a1bedce7a4ea917a2417f9d75f",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_12276": {
+    "case": 124,
+    "summary": "#Person2# questions impractical designer clothes and fashion shows. #Person1# explains their networking, advertising and expressive purposes, then says the discussion inspires wanting new clothes.",
+    "source_check": "P1 explanations and shopping desire; P2 skeptical.",
+    "dialogue_sha256": "eaf576586a56a102eeb70d726935cfaa07fcf292653b24e5faa2a6f046ef379b",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2076": {
+    "case": 125,
+    "summary": "#Person2# consults #Person1# about completing an English degree in four years. On #Person1#’s advice, #Person2# chooses Shakespeare next semester and explains ambitions to teach literature.",
+    "source_check": "P2 student; P1 adviser; graduate plans belong P2.",
+    "dialogue_sha256": "180e67705a024dcf05a53042017834641413deb52f8e77f996ab7fcff0bca47f",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9772": {
+    "case": 126,
+    "summary": "#Person2# doubts the Big Bang after a tiring physics class. #Person1# defends the theory by citing evidence and explaining that scientific theories undergo testing.",
+    "source_check": "P1 defense versus P2 skepticism; no endorsed scientific inaccuracies.",
+    "dialogue_sha256": "72f9e50e99b3d298b057ae51b5e7c97ea567ff0050cfb82b3390f93e6974be70",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1997": {
+    "case": 127,
+    "summary": "#Person1# wants a medium blue shirt, which is unavailable. #Person2# checks incoming stock; #Person1# plans to send an assistant next Thursday to collect one.",
+    "source_check": "P2 staff, P1 buyer; expected stock not already available.",
+    "dialogue_sha256": "fed54b692dec1965652f81c17cac6b4accb6bb364b57fdc63790d58caf5a7e07",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5040": {
+    "case": 128,
+    "summary": "#Person2# plans to buy a CD but cannot play downloaded music. #Person1# recommends installing RealPlayer, and #Person2# will try it tonight.",
+    "source_check": "Software recommendation P1; attempted download P2.",
+    "dialogue_sha256": "0ecd6f2a1acae748df90daae1668262e57417e127c3bf7f0367aed497653c1e1",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3747": {
+    "case": 129,
+    "summary": "#Person1# likes summer and invites #Person2# to Qingdao’s beach. #Person2# dislikes the heat and declines, preferring an active holiday such as climbing Mount Huang.",
+    "source_check": "Opposing holiday preferences; no mountain trip completed.",
+    "dialogue_sha256": "0902ba8db59f37a6c99ef19786b41c725a620c77d86deeef707b404c72c75a87",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9410": {
+    "case": 130,
+    "summary": "#Person1# tells #Person2# and #Person3# that ex-boyfriend Cann was arrested for shoplifting. #Person1# refuses to help because of his history of trouble.",
+    "source_check": "P1 ex relationship; Cann third party; P3 asks help question.",
+    "dialogue_sha256": "8b474e15478c9530f0cc03cbf14da13354e8524287a32f88dd3b682240524d30",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_995": {
+    "case": 131,
+    "summary": "#Person1# proposes planting trees and grass against sandstorms. #Person2# stresses stopping deforestation because new trees take years to grow.",
+    "source_check": "Two distinct remedies; P1 also raises wood need.",
+    "dialogue_sha256": "2d3e865364cce74dd5423b8c332fb331124a64b4231a25258165da471b3ea671",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5675": {
+    "case": 132,
+    "summary": "#Person1# weighs a new job’s advancement against boredom and lower pay. #Person2# thinks better benefits justify the tradeoff and encourages applying.",
+    "source_check": "P1 applicant undecided; P2 recommendation, no acceptance.",
+    "dialogue_sha256": "97df2631a6a1a7441e9da610691c4e931e081728c75a66efb371d85fc4e04a6c",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_260": {
+    "case": 133,
+    "summary": "#Person2# tells #Person1# about a business administration degree, English and computer training, current finance studies and Microsoft Office skills despite lacking a computer certificate.",
+    "source_check": "P2 interviewee; certificate absence limited computer.",
+    "dialogue_sha256": "b4d69962cdc726cc7b6700e4355d5c6d425d51652fd8e0930b480caf18ae2341",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7148": {
+    "case": 134,
+    "summary": "#Person2# blames traffic for being late. #Person1# suggests moving nearer work, but #Person2# worries that moving would reduce opportunities to see friends.",
+    "source_check": "P2 commute/reluctance; P1 suggestion.",
+    "dialogue_sha256": "707b13be2be76edca2ae0676ff4c3353f2b421d12f2d1ece9c4e98e06e800fa4",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5140": {
+    "case": 135,
+    "summary": "#Person1# applies for a sales role, describing trade studies, experience and willingness to travel and work extra hours. #Person2# offers a start next Monday.",
+    "source_check": "P1 applicant P2 manager, job start agreed.",
+    "dialogue_sha256": "3c1e236d15963910e9c04c240c27d152d00f3d2926bc72d6081137fb77b19cb6",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5730": {
+    "case": 136,
+    "summary": "#Person2# cannot get a May 1 flight to London. #Person1# books and confirms a one-way economy ticket for 9:30 a.m. on May 2, costing 2,300 yuan.",
+    "source_check": "Agent P1, traveler P2; final details explicit.",
+    "dialogue_sha256": "9ba39ac7f4de429d036b92353bc4c70a284ef3b89baf2984e5d5a61cc7a417ec",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5891": {
+    "case": 137,
+    "summary": "#Person2# describes spaceflight to #Person1#, expressing confidence in the space station and hope for renewed exploration. #Person2# supports public space travel but doubts it will happen soon.",
+    "source_check": "P2 astronaut, optimism distinguished from near-term prediction.",
+    "dialogue_sha256": "950bd37e4dd52dc51743934927b130922b1648b1f12ac931464c059563cfb436",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5908": {
+    "case": 138,
+    "summary": "#Person1# tells #Person2# that Tom will move to Canada to live with his son. Both will miss their neighbor but wish him happiness.",
+    "source_check": "Tom thirdparty mover; speakers shared wish.",
+    "dialogue_sha256": "f180c676daa152dd90998d03809c20a4bc5507afe5af9b883b0046863e396699",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7547": {
+    "case": 139,
+    "summary": "#Person2# volunteers to cook while visiting #Person1#. After taking over dinner preparations, #Person2# criticizes the cleaning, and #Person1# agrees to vacuum.",
+    "source_check": "P2 guest cooking, P1 vacuum; no broken vacuum asserted.",
+    "dialogue_sha256": "d410b5134e272e3e6ee738bcf8b4eab559b098b569aef135690bfc6de743d452",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4971": {
+    "case": 140,
+    "summary": "#Person2# asks #Person1# to move Mrs. Dick’s New York booking to a later flight. #Person1# confirms 11:40 p.m. and requires ticket collection by 11:10 with identification.",
+    "source_check": "Mrs Dick traveler, P2 caller proxy, P1 airline staff.",
+    "dialogue_sha256": "a3866f6aeeaecf01c730ce4e66998500a33960d9ac65e39cd8a550d24939d3e1",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5975": {
+    "case": 141,
+    "summary": "#Person2# describes British rail, road, air and sea transport to #Person1#, emphasizing rail and road services and discussing maritime traditions.",
+    "source_check": "P1 asks P2 explains; avoids outdated numerical claims.",
+    "dialogue_sha256": "325918d023806eef45f67d93cd73c9ab0412e615f3982fac9de8c1fef4432bc1",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9212": {
+    "case": 142,
+    "summary": "#Person2# wants an affordable first sailing holiday on an Italian mountain lake. #Person1# recommends the Aqua Center, and #Person2# asks to pay by credit card.",
+    "source_check": "P2 novice traveler, P1 adviser; avoids inconsistent currency.",
+    "dialogue_sha256": "9aa5b0a508193e3563b5c470fcace0d7765dc3d5a4491b44d6da9b79c2dbd64a",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2690": {
+    "case": 143,
+    "summary": "#Person2# says Megan misses school because of bullying encouraged by #Person1#’s comments. #Person1# offers to apologize to Megan and improve the situation.",
+    "source_check": "P2 parent, P1 teacher; Megan child; apology planned.",
+    "dialogue_sha256": "57bd546413006ee535b21977f37e282ca413bc5f943c90b6e25c73e03c8f5924",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8890": {
+    "case": 144,
+    "summary": "#Person2# reports headaches, weight loss and appetite problems despite medication. #Person1# asks about exercise and recommends a complete physical examination.",
+    "source_check": "P2 patient, P1 clinician; no diagnosis invented.",
+    "dialogue_sha256": "660a15d8477d2c9c53032230bbd78c1c3f0a2fff1b4a1a87d8eb13a4358fb758",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3953": {
+    "case": 145,
+    "summary": "#Person1# proposes replacing their old car. #Person2# agrees and suggests visiting Martin’s recommended garage on Saturday; #Person1# accepts the plan.",
+    "source_check": "P1 initial idea, P2 final venue/day, no purchase.",
+    "dialogue_sha256": "44b95e5a7dcaae3ee063ceb3a03e52b4be2e0d1bcdff260c98deaca2bcbea8e7",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10276": {
+    "case": 146,
+    "summary": "#Person2# declines #Person1#’s invitation because of driving practice for a competition. #Person1# mentions playing golf, which #Person2# considers too expensive.",
+    "source_check": "P2 driving commitment; P1 golf guests.",
+    "dialogue_sha256": "6cc1285be1947babb5bb6895e257d646d93143d60a6f0175ea7d3d4be2963527",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5313": {
+    "case": 147,
+    "summary": "#Person2# declines dinner with Jack after a previous meal embarrassed #Person2# because of his table manners. #Person1# agrees he should learn eating etiquette.",
+    "source_check": "Jack third party not P1; prior embarrassment P2.",
+    "dialogue_sha256": "5603f653699f3797ae246cba035594158071d9742d6018f06be0f3d560a726c8",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5736": {
+    "case": 148,
+    "summary": "#Person2# gives #Person1# subway directions to Wall Street, then tells #Person1# to let passengers off before boarding.",
+    "source_check": "P1 newcomer, P2 help and correction.",
+    "dialogue_sha256": "1cda4730f242fad928d34139664e98e064f24c1cb91b835192267d539ef83384",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9800": {
+    "case": 149,
+    "summary": "#Person2# praises The Power of One and agrees to lend it to #Person1# after finishing. #Person1# asks not to hear spoilers.",
+    "source_check": "P2 current reader/lender; P1 borrower.",
+    "dialogue_sha256": "63c1ac8ba81cd06c5535e1e106e6063eb5124e97f312d588882e1a863e160970",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10054": {
+    "case": 150,
+    "summary": "#Person2# advises #Person1# about moving in, utilities and cleaning before furniture arrives. When #Person1# asks for moving help, #Person2# claims illness to decline.",
+    "source_check": "P1 mover, P2 advice and refusal; no medical certainty.",
+    "dialogue_sha256": "82e63518b1b8e1d5e2fec724d2bd1365d8b98efa1494d4abc8cd0400f27151b8",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3788": {
+    "case": 151,
+    "summary": "#Person2# tells #Person1# that clothing and climate differ between their countries, but making friends is easy because people share similar worries.",
+    "source_check": "P2 observations, not country identities invented.",
+    "dialogue_sha256": "98a323edf89460acbccda7daeb8ccd7122d1d76be1c7af91da46f361251d768f",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_982": {
+    "case": 152,
+    "summary": "#Person1# must attend a meeting for the general manager and asks #Person2# to collect Mrs. David from the airport instead. #Person2# agrees.",
+    "source_check": "P1 meeting substitute, P2 pickup substitute, Mrs David passenger.",
+    "dialogue_sha256": "448e37453667f59f09b01a9c42d46c96b192b3e9c74450ec2eb9d2d9d0dfefe0",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8149": {
+    "case": 153,
+    "summary": "#Person1# talks with #Person2# about a zoo visit before bedtime. #Person2# recalls porcupines, giraffes, an elephant, feeding ducks, a bird show and butterflies.",
+    "source_check": "P2 child recalls; P1 prompts and bedtime.",
+    "dialogue_sha256": "3a3ffdbfa65751add76ab72ccb6e15135cf87e8757ec757a88c7875cfefc4f47",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5141": {
+    "case": 154,
+    "summary": "#Person1# tells #Person2# to queue and let older passengers board first, then explains how to change buses to reach the White House.",
+    "source_check": "P1 helper, P2 first-time bus rider.",
+    "dialogue_sha256": "101a54c6effd05bb8355fe4c268e0e08eacba5611420184bd3875c6bbdf88c68",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_11929": {
+    "case": 155,
+    "summary": "#Person2# tells #Person1# about studying at the Royal Dance School, describing academic subjects and a daily hour-long dance class.",
+    "source_check": "P2 student, P1 asks; no teacher role invented.",
+    "dialogue_sha256": "ec300212cf25bf126c42417edd25a3ebededc04f0512551ad98fa0e8de24085e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_782": {
+    "case": 156,
+    "summary": "#Person2# prefers remaining childless despite a mother-in-law’s wishes. #Person1# discusses children’s role in families but acknowledges #Person2#’s choice.",
+    "source_check": "Later repeated explicit preference resolves inconsistent opening reply.",
+    "dialogue_sha256": "c736e2844fdc3f5cce36b924c08367f6ef9b74008e544826ed26bd3e06e6e28a",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1972": {
+    "case": 157,
+    "summary": "#Person1# invites #Person2# to a party next Saturday. #Person2# may have another commitment but will come if possible; #Person1# says nothing needs bringing.",
+    "source_check": "Attendance conditional, not definite.",
+    "dialogue_sha256": "e5e5ff0225120ee22e810bfaa3abe008faefdf06c9056f320d6b39c4e5422522",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_11822": {
+    "case": 158,
+    "summary": "#Person1# asks #Person2# to remove trimmed branches from #Person1#’s yard. #Person2# refuses, and #Person1# threatens legal action.",
+    "source_check": "P2 tree trimmer, P1 affected neighbor; lawsuit threat not filing.",
+    "dialogue_sha256": "f277734089744fa234d092e143867dc6de9483bbb407e7bc2869ce936294f07b",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6386": {
+    "case": 159,
+    "summary": "#Person2#’s delayed arrival prevents using the church booking. #Person1# arranges a home wedding on the second and reassures #Person2# about Jack’s travel-booking mistake.",
+    "source_check": "P1 mother hosting, P2 bride/groom; Jack responsible flight omission.",
+    "dialogue_sha256": "0baa13322bc16c31a28bc848319410cc7d0b17f350d78a568357c00f033b7911",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9468": {
+    "case": 160,
+    "summary": "#Person2# declines ping-pong and skating, citing pain, and suggests watching basketball. #Person1# calls these excuses and decides to play with Helen instead.",
+    "source_check": "Pain attributed report; P1 alternate companion, P2 TV.",
+    "dialogue_sha256": "118c094ec2257101de96a18f06e40fb74ca5e36a326f49a04fb491c988b558c2",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_12060": {
+    "case": 161,
+    "summary": "#Person2# describes an exercise routine meant to impress Stephanie. #Person1# repeatedly challenges the claims and doubts she will believe the story.",
+    "source_check": "Treat regimen as disputed claims, not established actions.",
+    "dialogue_sha256": "bff4b35ec17810df2a60ed400999d83b15dd268fa5abbba3afecb7b696e0875c",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10442": {
+    "case": 162,
+    "summary": "#Person2# asks about a network settlement service for a corporation. #Person1# explains available banking functions and says eligibility requires signing an agreement.",
+    "source_check": "P2 seeks information, no signed deal.",
+    "dialogue_sha256": "1a43ef119e9d8fbdee900389e5b3fd35e59a25d5f02e4dc64caea64e3b8cec0c",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8057": {
+    "case": 163,
+    "summary": "#Person1# urges #Person2# to buy practical clothes, then impulsively wants a shirt associated with Britney and asks to use #Person2#’s credit card.",
+    "source_check": "P1 reversal and borrowing request; P2 initially shopper.",
+    "dialogue_sha256": "69bc8fbc3f8bb79b66c3575fa2e55e5306ad63fe4309a168b1ab0920d1f700c8",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1769": {
+    "case": 164,
+    "summary": "#Person2# defends drinking as enjoyable and socially relaxing, recounting meeting a woman at a bar. #Person1# questions the habit and challenges its appeal.",
+    "source_check": "P2 drinking history, P1 skepticism; daily intoxication only question.",
+    "dialogue_sha256": "0d5ea2069253eb9c6f9d7cf2d70bc502b95ac9c8efc6531afc15b16cb94e4c0e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6254": {
+    "case": 165,
+    "summary": "#Person1# and #Person2# discuss two injured drivers: one has left hospital, while the other remains seriously injured but reportedly stable.",
+    "source_check": "Thirdparty patients; reported condition preserved.",
+    "dialogue_sha256": "a48fb3a1177352f436027e10b3c80c3302c6f85b4df84826e4743db1eb105cd1",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4182": {
+    "case": 166,
+    "summary": "#Person2# tells #Person1# about George’s debts and business troubles. After discussing laptops, #Person1# goes to get drinks, including a cocktail for #Person2#.",
+    "source_check": "George thirdparty; P1 laptop crashed; P1 fetching drinks.",
+    "dialogue_sha256": "b5925acd8c4d9e5e5fdf969ad5478ba1d51ab4c20c28ce0fd4317f58f9c96f36",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9403": {
+    "case": 167,
+    "summary": "#Person2# explains how Dr. Seuss’s stories use controlled vocabulary in their children’s literature course. #Person1# becomes interested and plans to start the readings tonight.",
+    "source_check": "P2 already started, P1 not yet; author alias not new person.",
+    "dialogue_sha256": "6d03166770f0675a8c5a5cfdb48cde225dedf37d5b36a992154f306ab984a9b0",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8011": {
+    "case": 168,
+    "summary": "#Person1# seeks concert tickets for a son. After #Person2# explains availability, #Person1# prefers thirty-five-dollar tickets for March twentieth.",
+    "source_check": "P1 parent, P2 seller; preferred date and price final.",
+    "dialogue_sha256": "fd46efc349b9c3e413cab4d3500ed158d8b0343202e365ed61ed5ef401d95857",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1665": {
+    "case": 169,
+    "summary": "#Person2# asks to track a package sent to San Francisco. #Person1# confirms it arrived Tuesday morning and tells #Person2# where the recipient can collect it.",
+    "source_check": "P2 sender, friend recipient; arrival not pickup.",
+    "dialogue_sha256": "4644cb7291e88b5abbdf133dbbe08d86dc64b63ef218274be8b7155513ea4258",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_4039": {
+    "case": 170,
+    "summary": "#Person1# and #Person2# prepare food while discussing Donna and Paul. When #Person1# asks for pepper, #Person2# cannot find any in the specified cupboard.",
+    "source_check": "Shared cooking; P1 asks pepper, P2 searches.",
+    "dialogue_sha256": "a2b3352cf4c680612850fd6d261b2685ea4eead459169c097f4478afd1872653",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8978": {
+    "case": 171,
+    "summary": "#Person2# shows #Person1# a MacBook Air received from a grandfather for graduation. #Person2# enjoys using it for job applications in busy cafes.",
+    "source_check": "P2 owner/jobseeker; P1 doubts crowded cafe, grandfather giver.",
+    "dialogue_sha256": "a5fbf588300f165ced29bf218295c96ac593283dc66868f465e39ec563728a04",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7926": {
+    "case": 172,
+    "summary": "#Person1# checks #Person2# in for Barcelona, assigns an emergency-exit seat and suggests carrying on the small bag. #Person2# must check departure screens for the gate.",
+    "source_check": "P1 staff, P2 traveler; gate not yet known.",
+    "dialogue_sha256": "c296edad422d346ac87f9f1ef1b140eece36610dd094d0e4bf1cad8b03cdf2a1",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6946": {
+    "case": 173,
+    "summary": "#Person1# worries that Dyson looks dangerously thin. #Person2# considers his appearance normal for an older man, and #Person1# concedes the possibility.",
+    "source_check": "Dyson thirdparty; concern not confirmed illness.",
+    "dialogue_sha256": "1d18733d1615239f85f89425ecc44ae62fb4cbae1fa7243d872d09c85ad07d60",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6998": {
+    "case": 174,
+    "summary": "#Person2# requires #Person1# to finish household chores before playing, then suggests lunch out and ice cream. #Person2# will tend flowers while #Person1# works.",
+    "source_check": "P1 child chores, P2 parent gardening/reward.",
+    "dialogue_sha256": "1c26757e9db459b06371418da82f9cab13a0f687eeaf2abdea7aa60af713de63",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1642": {
+    "case": 175,
+    "summary": "#Person1# explains a tornado warning to #Person2# and distinguishes warnings from watches. #Person1# recalls alerting friends to a nearby tornado that missed their house.",
+    "source_check": "P1 past caller; friends safe; no present strike asserted.",
+    "dialogue_sha256": "01f0d053ebf26eb8fc8ae754e6879fc19dfdcda975c7f36cd5c15e6aa2e01e0b",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8777": {
+    "case": 176,
+    "summary": "#Person1# invites #Person2# to the International Center and explains its social activities. #Person2# agrees to tonight’s coffee hour; they will meet at the library.",
+    "source_check": "P1 invitation, P2 accepts; allstudents eligibility.",
+    "dialogue_sha256": "755d8b3f404517deee1ce0de8c7ab62573dd6c29feba383bbea22fd810f5b82d",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3339": {
+    "case": 177,
+    "summary": "#Person2# asks about a housing loan for a first apartment after marrying. #Person1# provides a brochure for first-time buyers.",
+    "source_check": "P2 applicant; P1 adviser; no loan approved.",
+    "dialogue_sha256": "a159baae57c52ad48e4fc8d2e04f63aad7347346fbeba4f8d74ad6ad7bf11353",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8553": {
+    "case": 178,
+    "summary": "#Person2# tells #Person1# to let passengers exit before boarding. Needing a restroom, #Person1# hopes to reach the station quickly because the subway has none.",
+    "source_check": "P1 child urgent need, P2 father instruction.",
+    "dialogue_sha256": "4b0754d10832ebf892d6d676dc718d45faccca95ac7b87ed8b15cd77b2082686",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1987": {
+    "case": 179,
+    "summary": "#Person1# requests extra halogen lighting for an exhibition booth and objects to the cost. #Person2# explains installation expenses and refuses to reduce the price.",
+    "source_check": "P1 purchaser request, P2 supplier quote; no agreement.",
+    "dialogue_sha256": "92d539566d1016cd3e1feab66abaf6d07a5bca2cae32a3a14dab28b9048e6a3e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7726": {
+    "case": 180,
+    "summary": "#Person2# wants a Ford but cannot pay the full price upfront. #Person1# explains installment payments, and #Person2# plans to return tomorrow.",
+    "source_check": "P1 seller, P2 customer; no completed purchase.",
+    "dialogue_sha256": "72191f873ebb7d5aa7f2e36f2f2a0dc25f17f6bc71aac0db8775c09db758b023",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_721": {
+    "case": 181,
+    "summary": "#Person1# tells #Person2# that Beijing won hosting rights for the 2022 Winter Olympics. #Person2# welcomes the news and wants to contribute.",
+    "source_check": "Historical dialogue report; no garbled vote numbers repeated.",
+    "dialogue_sha256": "7c8f719cb8e1c924da440fd2a11253c0748d772ebffce1ae5a9c2ebbf7435919",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_1653": {
+    "case": 182,
+    "summary": "#Person2# wants a majority venture share because of company size and experience. #Person1# emphasizes contribution value and objects to becoming subordinate under a seventy-five-percent share.",
+    "source_check": "P1 concern not agreement to surrender control.",
+    "dialogue_sha256": "f2c99a0c48b99d4c8e1be11c4a3f2deb022888ba55f5fb61f5e7acf345b6a869",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_10452": {
+    "case": 183,
+    "summary": "#Person2# enjoys watching soccer and supports Italy. #Person1# prefers Brazil.",
+    "source_check": "Different team preferences clear; P2 not player.",
+    "dialogue_sha256": "cc58f72a75eb6427300763aaa510aa9b33d83aa0eccb17b74dff7a29cfe5ce4e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_5941": {
+    "case": 184,
+    "summary": "#Person2# plans to work in Shanghai and values its business opportunities and English use. #Person1# encourages the plan.",
+    "source_check": "Plans not confirmed employment.",
+    "dialogue_sha256": "511edffe028c79178bebe5bf454427c17bda2a40cd26f2a2f88f442f94591032",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3194": {
+    "case": 185,
+    "summary": "#Person1# requests a one-way Beijing-to-Shanghai flight next Friday. #Person2# quotes 1,400 RMB and a roughly three-hour flight.",
+    "source_check": "Customer P1, agent P2; London onward not destination of this ticket.",
+    "dialogue_sha256": "621ce6e4a8d720b2a9f6e424ca9a4e8d06f7a65a4ed98f2728d4feff956fcbfc",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3057": {
+    "case": 186,
+    "summary": "#Person1# assigns #Person2# phone and file duties, then asks #Person2# to tell Mr. Green, if he calls, that their appointment moves to next week.",
+    "source_check": "P1 meeting owner, P2 messenger; conditional notification.",
+    "dialogue_sha256": "f6f430029b187b6ba13c3b76b93f441fd57e5c3f917f7f53bb6359c28e7f5ae9",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6596": {
+    "case": 187,
+    "summary": "#Person1# explains the bank’s Priority Service Room and round-the-clock wealth-management support. #Person2# appreciates the services and new premises.",
+    "source_check": "P1 banker, P2 customer; no product purchase.",
+    "dialogue_sha256": "66d9ddb9d2a70a3ebe40db2368472def2fa30663f0d176f4e68ee0e30f02974d",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3696": {
+    "case": 188,
+    "summary": "#Person1# seeks college-selection advice for a brother. #Person2# describes American choices and scholarships; #Person1# contrasts Chinese colleges and says the brother may study overseas.",
+    "source_check": "Brother applicant, P2 own publiccollege experience, tentative overseas.",
+    "dialogue_sha256": "db4ea7b0155508600ef070e4b91e06823d50dba4d3e3e7c86b894ede4ddc4417",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_11160": {
+    "case": 189,
+    "summary": "#Person2# attributes English progress to practicing with American neighbors and now helps a friend online. #Person1# agrees that practice matters.",
+    "source_check": "P2 learned one year, friend five; tutoring direction correct.",
+    "dialogue_sha256": "a04ff268c1633d62453a44d44d7892cca14d611e0d71d100320acd9ec2ffc376",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7229": {
+    "case": 190,
+    "summary": "#Person1# describes a film and prefers familiar food. #Person2# recounts a Greek meal with friends and enjoys trying new foods.",
+    "source_check": "P1 movie, P2 restaurant; no lunch agreement invented.",
+    "dialogue_sha256": "9dfb54d395245dc73ce5cfb5f4cd2cccb2f4818a2de35a147b59e3b00d5e73db",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3515": {
+    "case": 191,
+    "summary": "#Person2# calls for Mr. Green. #Person1# says he is out, and #Person2# declines to leave a message, planning to call later.",
+    "source_check": "P1 intermediary, Mr Green absent.",
+    "dialogue_sha256": "9878191278beb8c8c13fc2036a0d67a2b088f3613be3ccb8eccc5197040d5087",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3970": {
+    "case": 192,
+    "summary": "#Person1# is too ill for today’s presentation. #Person2# will cancel today’s appointments and inform Mr. Morley; tomorrow’s schedule awaits #Person1#’s afternoon update.",
+    "source_check": "P1 Kelly sick, P2 Ann cancellation; original target wrongly implied Ann would not tell Morley.",
+    "dialogue_sha256": "82656a84e421f01c1641fbaadc07fbc77fa90c531c734816d58d94333377ee4e",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_8173": {
+    "case": 193,
+    "summary": "#Person1# wants to swim, but #Person2# cannot and prefers sunbathing. #Person1# suggests a boat ride instead, which #Person2# enthusiastically accepts.",
+    "source_check": "P1 proposer, P2 swimmer limitation; final shared plan.",
+    "dialogue_sha256": "eeddc2c5faa1b3ed764ea9e3e891d987f75d02f5bb3b6065c3ad99c172b38b25",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2529": {
+    "case": 194,
+    "summary": "#Person1# asks #Person2# to help choose suit fabric. Rejecting another black suit, #Person1# selects brown fabric with a subtle pattern and plans to consult the tailor.",
+    "source_check": "P1 suit owner; P2 initially recommends black.",
+    "dialogue_sha256": "ec116f678e1a6056bf3694a856ac31dbcc684220655a0970e497b91d83ec4d54",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_12134": {
+    "case": 195,
+    "summary": "#Person1# asks about Markweed before an interview. #Person2# praises its pay, benefits and growth opportunities and recommends accepting if offered a job.",
+    "source_check": "No offer yet; conditional recommendation.",
+    "dialogue_sha256": "f68d26c3fc8b4447495dc2f9f52f6584bbd416691f6d6132501b5ac223978447",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_2264": {
+    "case": 196,
+    "summary": "#Person1# asks #Person2# about an office Halloween costume. Unfamiliar with celebrating Halloween, #Person2# explains Chinese Ghost Month customs instead.",
+    "source_check": "P1 Halloween invitation/context, P2 Chinese tradition explanation.",
+    "dialogue_sha256": "c8ab97f416dcf2eac30affd0f5ed3b90d06e54c6309206dc866bd6fc6cb3d042",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_9391": {
+    "case": 197,
+    "summary": "#Person2# worries about safety while visiting a sister in New York. #Person1# reassures #Person2# and discusses planned museum visits and shopping.",
+    "source_check": "P2 traveler sister, P1 reassuring; no definitive safety claim.",
+    "dialogue_sha256": "915d3f44ff6d9748fe925042cd6d7eeb6a8081fa315bfb0d4f357a99e8a9e27d",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_3867": {
+    "case": 198,
+    "summary": "#Person2# buys a dress from #Person1# for $199, using MasterCard after a Visa payment is rejected.",
+    "source_check": "P2 buyer, P1 cashier; successful alternative payment.",
+    "dialogue_sha256": "be7242ced0a409e7f41edfe828d37cb4a5fa243e39eb5aeb67fcedf5047b0eff",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_7418": {
+    "case": 199,
+    "summary": "#Person2# cuts branches overhanging a yard, citing damage and legal rights. #Person1# objects to the lack of notice and shakes #Person2#’s ladder as the dispute escalates.",
+    "source_check": "Tree belongs P1, affectedyard P2; legality claim attributed.",
+    "dialogue_sha256": "2abab2830855beaa6d3fc2a0b5864d43a72798f6fee9b2a513361f76b69799f0",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  },
+  "train_6584": {
+    "case": 200,
+    "summary": "#Person1# suggests watching Twilight and explains its appeal. #Person2# dismisses vampire movies as a fad and remains unconvinced.",
+    "source_check": "P1 fan/proposal; P2 refusal inferred repeated rejection despite transcript typo.",
+    "dialogue_sha256": "d580ed40126e9b598657d96b06981b1ac0a72728353bfd3ef0bc2737fea7a882",
+    "reviewer": "Source-checked assistant rewrite; not independent human annotation"
+  }
+}

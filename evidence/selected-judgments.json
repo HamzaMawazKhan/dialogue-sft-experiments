@@ -1,0 +1,2753 @@
+{
+  "00873d81aec76c70": {
+    "source_id": "dev_430",
+    "prediction": "#Person1# informs #Person2# that their delayed flight will arrive at 3:30 PM and suggests taking a nap in a quiet area of the terminal. #Person2# agrees and is tired.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Departure changed to arrival at 3:30. Nap proposal and agreement correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "01d8333c1ea4c26e": {
+    "source_id": "dev_272",
+    "prediction": "#Person1# asks for directions to the railway station. #Person2# suggests taking the No. 16 bus every fifteen minutes, then recommends the No. 2 bus as an alternative. They indicate the bus stop is nearby and suggest walking directly. #Person1# thanks them and says goodbye.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Directions and bus alternative correct but refusal to wait absent; goodbye invented beyond thanks.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "04e8ddd1057fcc20": {
+    "source_id": "dev_190",
+    "prediction": "#Person2#, who is a student in the Eastern Asian Language Department and majoring in Japanese, finds the literature course to be highly beneficial, allowing her access to rich literary works.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Japanese major/department and helpful literature with access to works accurately retained.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "068f1b10a2f7a1b5": {
+    "source_id": "dev_190",
+    "prediction": "#Person2# is studying in the Eastern Asian language department and majored in Japanese. #Person2# thinks that the literature course is very helpful.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Japanese major/department correct; helpful literature but enjoyment/readings omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "06a7ac0281622fe6": {
+    "source_id": "dev_177",
+    "prediction": "#Person1# wants #Person2#'s help to buy two tickets for Dark and Stormy Night on Saturday or Sunday. #Person2# tells #Person1# there are no seats left for the middle row of Saturday. But #Person2#'s can give #Person1# some seats together in the front or at the back. #Person1# prefers the front row and asks #Person2# what the price is. #Person2# says it costs $25.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Movie/two tickets/front-adjacent/25 retained partly; falsely no middle seats versus separated seats, Friday soldout and acceptance omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "09da91a675c9befb": {
+    "source_id": "dev_300",
+    "prediction": "#Person1# asks #Person2# to review their plan and #Person2# agrees. They discuss the route they will take from Vancouver to Winnipeg via the border, then across the lakes to Toronto and Quebec. #Person1# thinks it sounds too long.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Route endpoints/cities and length concern correct; cycling omitted. Shared route discussion retains Person2 description.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "0c0dc28090a935ef": {
+    "source_id": "dev_287",
+    "prediction": "#Person1# offers #Person2# a mixed drink and recommends the Cuervo Gold margarita as their favorite. #Person2# orders a non-salted margarita on the rocks.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Mixed drinks and exact margarita order correct; wine list omitted. Most popular changed to personal favorite.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "100cfb32c5c00f85": {
+    "source_id": "dev_38",
+    "prediction": "John wants to complain about his video recorder because it damages two valuable tapes. The administrative department tells him they'll try their best to solve the problem.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Correct damaged-tapes complaint and generic service response; no compensation/repair or specific consultant callback retained.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "124e3b9b8657508b": {
+    "source_id": "dev_112",
+    "prediction": "Mike tells #Person1# that he has to register for classes and #Person1# wants to know which classes are still available. #Person2# suggests Psychology 101 and Sociology but says Philosophy is hard to get into. #Person2# tells #Person1# how to get into Philosophy.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Person1 needs registration, available subjects and philosophy-entry advice correctly assigned; he naturally refers to advisee here. Full classes make entry difficulty plausible. Missed deadline and professor authorization/acceptance omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "12ddf1787e97c634": {
+    "source_id": "dev_372",
+    "prediction": "#Person2#, who speaks only English, has passed CET-6, translated professionally for years, and scored high on TOEFL (600) and GRE (2300). He began learning English at age 7 and believes his proficiency allows him to handle general office tasks but would struggle with specialized Korean language jobs.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Only English loses foreign-language qualifier; translation/exams retained without oral training. Office ability partial without Korean-firm confidence; years, age7 and predicted Korean-job struggle invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "1546bdb601d159db": {
+    "source_id": "dev_160",
+    "prediction": "#Person1# hears Ben wants to form a rock band and asks #Person2# if they can play an instrument. #Person2# says they can play drums but isn\u2019t sure they\u2019d be good enough. #Person1# wishes they could play too but loves music. #Person2# suggests being a DJ instead as DJs can mix music without needing instruments. #Person1# likes this idea and searches online for software to help them mix music.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Ben band and drummer uncertainty correct; music wish without cost concern, DJ idea without explicit computer suggestion partial. Online search completed beyond stated plan.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "15e2146af7f29e76": {
+    "source_id": "dev_130",
+    "prediction": "#Person2#, whose gold necklace was stolen from her hotel room, tells #Person1# that she remembers putting it on before going into the bathroom but forgetting to return it afterward. She says she locked the door before leaving but hurriedly this morning. The hotel staff will search the room thoroughly; if they don\u2019t find it, the hotel won\u2019t be responsible for its loss. #Person1# suggests contacting the hotel\u2019s general manager, who is out of town, but asking for an assistant manager instead. #Person2# refuses to accept this solution and demands to speak directly with the general manager. #Person1# informs her that the general manager is unavailable and asks if she wants to speak with the assistant manager, who also cannot be reached. #Person2# insists on speaking with the general manager immediately.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F4"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "General-manager suggestion initially assigned to staff rather than demanding guest. Putting necklace on instead of off, confirmed theft, unavailable assistant, repeated refusal invented. Search and responsibility partial without police/safe.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "16119242fc9bc249": {
+    "source_id": "dev_426",
+    "prediction": "#Person1# complains about slow service while #Person2# waits for their meal; they both attend classes early. #Person2# mentions liking the summer school and its teachers, who are described as kind and patient. #Person1# notes that #Person2# is from Boston and asks if #Person1# is from Washington D.C., which #Person1# confirms. #Person2# orders food and #Person1# says they're hungry.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Person1 made to ask own origin and confirm self; invented food order and early attendance. Waiting before classes partial, teacher praise partial.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "16eabf1f10635152": {
+    "source_id": "dev_332",
+    "prediction": "#Person1# greets #Person2#, who describes her trip to Milan as interesting but noisy and dirty. She mentions not going to Florence despite having visited before. #Person1# asks about luggage, which #Person2# confirms with heavy suitcases containing 20 pairs of shoes.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Milan visit and heavy suitcase twenty shoes correct but tiring omitted. Prior Florence visit invented; Rod Italy/Rome omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "17701484a94f67ba": {
+    "source_id": "dev_250",
+    "prediction": "#Person1# asks #Person2# for a price they consider workable. #Person2# says their price is too high and wants #Person1#'s price to be reduced by 5%. #Person1# agrees to reduce the price by 5% but #Person2# thinks the gap is still too wide. #Person1# suggests reducing the price further but #Person2# says there's no other choice but to cover their requirements elsewhere. #Person1# tells them to wait a day or two and meets #Person2# on Friday morning.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Initial five-percent initiative given to buyer and further-cut suggestion to seller incorrectly; buyer elsewhere threat and Friday plan partial, completed meeting assertion unsupported, office/9am omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "19798b6a2d8071cc": {
+    "source_id": "dev_54",
+    "prediction": "#Person2# cannot ship until mid-October because October is peak season and they need more workers. #Person1# suggests shipping on Sept. 15 or earlier but #Person2# says this would require extra workers. They agree to Sept. 20 instead. #Person1# thanks them for their cooperation.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Buyer selling-season need presented as supplier explanation for inability to ship; extra workers invented from shifts. Final Sept20 agreement correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "1b7e9ef22f807a09": {
+    "source_id": "dev_195",
+    "prediction": "#Person2#, who had been skateboarding in the park, fell into a pool while not paying attention and got dirty. The driver of his bus wouldn\u2019t let him board due to his condition and lack of fare, so he walked home instead.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Skateboard pool/dirty and bus refusal due condition correct. Lack of bus fare invented from lack of taxi money; walk retained but exact taxi cause absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "1bce9d84eaf0a769": {
+    "source_id": "dev_35",
+    "prediction": "#Person1# tells #Person2# that they have 2 hours hiking ahead but #Person2# says they're ready. They decide not to rush because they want to enjoy nature.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Two-hour hike/readiness and Person1 slow enjoyment partly retained; falsely mutual no-rush decision despite Person2 repeated racing intention. Route/yoga/snakes omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "1cf0b70208919260": {
+    "source_id": "dev_38",
+    "prediction": "John Cruise registers a complaint with Sound and Vision over his damaged video recorder. The company promises repairs but demands compensation for lost tapes. Legal consultant Mrs. Schroder cannot return the call due to an emergency. Cruise provides his contact information; he hopes they'll call him back.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Compensation demand transferred from John to company. Recorder damage instead of damaged tapes, promised repair and emergency invented; callback consultant partial.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "1f921682b9290c90": {
+    "source_id": "dev_134",
+    "prediction": "#Person2# wants to rent a car and #Person1# tells her how much the car costs. #Person2# chooses a compact car and asks for a driver's license.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Reverses license request: rental agent asks customer, not customer asking. Correct compact rental only partly, no duration/insurance/form.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "1fec8919fe3cb3f7": {
+    "source_id": "dev_23",
+    "prediction": "#Person2# orders a well-done steak with baked potatoes and ice tea with lemon. She also has cream onion soup as her starter. #Person1# asks if she wants dessert but #Person2# declines.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct well-done steak/baked potatoes but mushrooms omitted; soup, iced tea and dessert refusal correct. Meal wording remains in order context.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "2274aa724d54fc67": {
+    "source_id": "dev_5",
+    "prediction": "#Person1# tells #Person2# to stop smoking because smoking can cause lung cancer and #Person2# admits he knows smoking is harmful to his health. #Person1# asks #Person2# if he will quit smoking or not. #Person2# says yes.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct quit request, harm acknowledgment and agreement; difficulty omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "238964e8acfb0cc4": {
+    "source_id": "dev_182",
+    "prediction": "#Person2#, who has been given considerable freedom, including weekday curfews and weekend outings until 11:00, also receives weekly pocket money of \u00a32. However, she wishes to travel abroad with her boyfriend before reaching 17 years old, despite parental disapproval. #Person1# questions whether such an early age limit is fair.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Weekend curfew, allowance and holiday age restriction correct; weekday time absent. Abroad invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "24fe1a6e49bbe8f8": {
+    "source_id": "dev_63",
+    "prediction": "#Person1# asks #Person2# to deposit 100, 000 RMB for Agreement Savings. #Person2# wants to know how to withdraw money from the account. #Person1# tells #Person2# that with a Type B Account, it cannot be directly involved in any transaction and it cannot be applied to any external withdrawal service.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Deposit and Type B limitations correctly assigned; Type A comparison omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "253ce5d9acd78ce0": {
+    "source_id": "dev_71",
+    "prediction": "Mr. Wang expresses gratitude for his visit and positive impressions of China and its people. The speaker thanks him for promoting the deal and hopes for further business. Mr. Wang says he is happy with their relationship and looks forward to meeting again. #Person1# agrees they may meet up in the future. #Person2# wishes them good luck checking in and offers assistance if needed. They both bid farewell.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Visitor praise/trip gratitude transferred to MrWang and transaction promotion credited to host. Host future-business hope retained; check-in assistance/goodbye correct. Promoting deal rendered done rather than promised.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "25c6a836824bbc6a": {
+    "source_id": "dev_114",
+    "prediction": "Neal tells #Person1# he has studied natural language processing in Singapore recently. #Person1# is about to take his school exams but doesn't want to go out with #Person2#.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Neal Singapore NLP correct, exams and refusal partial; unwillingness invented rather than supervisor conflict, next-month/seminar omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "2688c2bf445a0056": {
+    "source_id": "dev_499",
+    "prediction": "#Person2#, who works as an assistant at a catering company preparing and serving food for parties, says she will be working tomorrow setting up tables and arranging food before a birthday party; during the party, she serves food and drinks while someone else cleans up afterwards. #Person1# asks about her cooking skills but learns she doesn\u2019t need them since she\u2019s just an assistant. #Person1# expresses dislike of dishwashing.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Cleanup assigned to someone else although assistant clears up and loads truck; only dishwashing is delegated. Setup and serving correct; no cooking correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "276e8818114680da": {
+    "source_id": "dev_426",
+    "prediction": "#Person1# complains that #Person2#'s service is slow. #Person2# hopes they can get their orders soon because she has a class at 2. #Person1# thinks the summer school is good and likes her teacher. #Person2# asks #Person1#'s origin and #Person1# tells her she is from Washington DC.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Turns Person2 into server and transfers teacher liking to Person1. Waiting/class and positive school reaction partly retained; Columbia omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "27800df32f86bd2a": {
+    "source_id": "dev_196",
+    "prediction": "Tommy reports his lost iPhone to his mother after being robbed while texting Jack outside a store. He doesn\u2019t recognize the thief but suspects he may have been caught on camera. His mother suggests turning to police immediately and contacting insurance for coverage.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Texting theft and camera uncertainty correct; borrowed phone omitted. Police urgency correct but insurance check less precise; iPhone invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "29bdddf6d0e6183a": {
+    "source_id": "dev_199",
+    "prediction": "#Person1# tells #Person2# why bicycles are successful inventions. #Person2# agrees on their simplicity but thinks it's hard to go up hills. #Person1# mentions safety and says modern bikes are made from new materials.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Successful-bike discussion, shared accepted simplicity/uphill qualification, safety and new materials partly retained. Source Person2 accepts Person1 uphill correction; summary thinks need not claim original speaker. Invitation/complete advantages/century age omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "2a2bfdafef0c1a50": {
+    "source_id": "dev_292",
+    "prediction": "#Person1#'s clothes don't fit her well because she thinks #Person2#'s clothes look better than hers. #Person2# tells #Person1# to go to a modern store instead.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Transfers modern-store proposal to companion, invents comparison to companion clothes; Person1 dissatisfied appearance partly retained.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "2b8fa7e4789ad2c5": {
+    "source_id": "dev_375",
+    "prediction": "#Person1# wants to go to China for vacation but she can't find a cheap plane ticket. #Person2# tells her how to search for a ticket online.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "China cheap-ticket difficulty correct; online help without Yahoo steps, plan/second ticket omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "2bec37b5d6c6364a": {
+    "source_id": "dev_297",
+    "prediction": "#Person1# tells #Person2# she is not feeling well and asks how her students are doing. #Person2# remembers giving #Person1#'s class a hard final exam when #Person1# was studying for college. #Person2# says she is glad to hear #Person1# has improved.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Transfers exam recollection from student to teacher, replaces job loss with feeling unwell. Correct teacher glad at student improvement only partly retained.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "2c6df6948f1aacdc": {
+    "source_id": "dev_134",
+    "prediction": "#Person2#, who wants a compact rental car for one day with full coverage insurance at $8/day, chooses a specific model and fills out a form after showing her driver\u2019s license.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Compact one day and full insurance correct. License generic; form completion asserted although only requested.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "2d11cee410d30efc": {
+    "source_id": "dev_320",
+    "prediction": "#Person1# asks #Person2# if they can do room service but #Person2#'s busy so it takes 15 minutes. #Person1# says there's no other option.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Busy service/fifteen minutes and reluctant acceptance correct; prior hour/apology omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "2ff74d9877c04ee2": {
+    "source_id": "dev_224",
+    "prediction": "#Person1# wants to pay the bill. #Person2# tells #Person1#'s bill includes the doctor's fee and the cost for a 3-day supply of medicine. #Person2# gives #Person1# a receipt and a certificate. #Person2# reminds #Person1# not to lose the receipt.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F3"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Doctor/medicine payment with receipt and certificate/warning correctly summarized; private insurance omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "305f2c0796deae3e": {
+    "source_id": "dev_339",
+    "prediction": "#Person1# tells #Person2# not to bring his cell phone to meetings because he thinks it is unreasonable. #Person2# says it is not compulsory.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Reverses Person1 objection into instruction banning phones; Person2 optional clarification retained without overlooked acknowledgment. No actual speaker transfer, but factual stance contradiction.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "308e253e477a4933": {
+    "source_id": "dev_449",
+    "prediction": "#Person1# asks for places to relax at the hotel. #Person2# suggests the garden (relaxing), recreation center (table tennis/bowling) and music teahouse (classical/modern music). #Person1# thanks and agrees.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Relaxation request and all three suggestions correct; explicit no-sports preference omitted. Thanks/agreement supported by great response.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "30e1671a397b1c8f": {
+    "source_id": "dev_36",
+    "prediction": "Gary tells Anne that he wants to propose to Caroline but #Person2# thinks it's too early because only one date isn't enough to know each other well.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Gary proposal and Anne too-early/get-to-know advice correct; thanks/introduction and explicit second date omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "3329e777358c591b": {
+    "source_id": "dev_195",
+    "prediction": "David tells #Person1# that he had an awful day skating in the park. He got wet and dirty while falling off his skateboard and couldn't get on the bus because he was wet and dirty.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct skateboard fall/wet-dirty and consequent bus refusal; pool and walk/taxi omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "38318d1e6d4b05a6": {
+    "source_id": "dev_451",
+    "prediction": "#Person1# asks for directions to the nearest cinema and is told to turn left after the second light; #Person2# confirms it\u2019s close but quick. #Person1# thanks and says goodbye.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Nearest cinema and nearby reassurance correct; left after versus at second light changes precise direction; goodbye invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "38bf36a10c5dfb66": {
+    "source_id": "dev_485",
+    "prediction": "Bradley has made a reservation at the hotel. The staff fills out his paperwork and gives him keys. He signs up for meals and drinks and shows them when collecting his key. The staff calls a bellboy to bring him to his room.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Reservation and staff paperwork/key help supported generally, but room type omitted. Instructions to show card changed to completed meal signup/key collection; bellboy action beyond offer.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "3932b03a0bccdc4e": {
+    "source_id": "dev_363",
+    "prediction": "#Person2#, after waking up to find a sandstorm instead of sunshine, plans to shop with Lucy for a new purse but cancels due to the storm. #Person1# expresses frustration about frequent sandstorms and asks if they could do anything to stop them. Both agree that stopping sandstorms requires long-term efforts from governments planting trees and using rain-generating techniques. #Person2# proposes waiting until the storm ends to clean their apartment as their new plan.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Core cancelled shopping, government methods and post-storm cleaning retained, but frequent-storm complaint/question transferred from Person2 to Person1. Waking to storm contradicts sunny morning.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "39842a1078475393": {
+    "source_id": "dev_201",
+    "prediction": "#Person2# tells #Person1# they've been doing business with China for about five years and says there aren't any problems with their Chinese partners because they follow contracts strictly. #Person2# thinks the Chinese government is trying to perfect its laws but hopes the US won't affect the Sino-US relations.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Five years and strict contracts correct; law improvement without protection, relations concern without explicit future business harm partial.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "39f9acf39c19b1e0": {
+    "source_id": "dev_329",
+    "prediction": "#Person1# agrees to #Person2#'s offer of making a trial order, but #Person1#'s company has to pay for both sending and returning the products. #Person2#'s repeat order won't be as good as the first one.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Trial/acceptance/shipping concern retained; repeat worse overstates different terms, two-month conditional and buyer promise omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "3b1c5336f7f25b5b": {
+    "source_id": "dev_437",
+    "prediction": "#Person1# compliments #Person2#'s wit and explains their watch design preference; #Person2# questions its convenience for left-handers, then accuses them of buying it to prevent borrowing. #Person1# counters with an easy-to-read display without needing to move arms.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Watch convenience/borrowing suspicion partial; left-wrist/right-handed mechanics absent. Confirmation recast as counterargument and chronology changed.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "3d495e65400df88e": {
+    "source_id": "dev_412",
+    "prediction": "#Person1# asks #Person2# if the basketball game has started and who is winning. #Person2# says the Bulls won and points out an apparent foul. #Person1# disagrees but accuses the referee of making a mistake. #Person2# defends the shooter and criticizes the referee for not spotting a travel. #Person1# ends the first quarter and leaves to buy beer.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Foul objection transferred to Person2, missed-free-throw prediction changed to defending shooter. Bulls winning changed to won. Beer departure at quarter end retained; Person1 ends quarter awkwardly implies control.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "4006c27b7200322b": {
+    "source_id": "dev_451",
+    "prediction": "#Person1# asks #Person2# for directions to the nearest cinema and tells her that she won't miss it because it is not far away. #Person2# thanks #Person1# and says that it will only take her a short time to get there.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Correct initial cinema request then reverses direction reassurance and thanks, left/second-light omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "4266f5344a4e6499": {
+    "source_id": "dev_223",
+    "prediction": "#Person1# hasn't received her Master Card bill and #Person2# tells #Person1# she has been sent the bill but #Person1#'s bill is not there yet. #Person2# suggests #Person1# can call the post office about it.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Missing mailed MasterCard bill and post-office advice correct; weeks and extension proof omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "42fccc66cb24d837": {
+    "source_id": "dev_110",
+    "prediction": "Jenny is worried because she didn't draw a blank on the test and thinks she should drop out. Sally tries to convince her to stay in school.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Jenny test upset/dropout and Sally discouragement correct; negates blanking explicitly, studying and talk-through omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "46b6765505b88ccf": {
+    "source_id": "dev_17",
+    "prediction": "Sara has packed herself for her trip with an ID card, necessary medications, and a raincoat/umbrella. Her father reminds her of other items she might have forgotten (travel map, cold medicine) before bidding her farewell.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "ID/packing and father suggestions/farewell partial; locating help and explicit safety concern omitted. Accepted medicines/rain gear contradict refusal and travel-light preference.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "472d1734ffefa081": {
+    "source_id": "dev_97",
+    "prediction": "#Person1# wants to start running for a marathon but asks #Person2# about starting slow and increasing distance. #Person2# suggests running indoors for comfort but recommends outdoor runs for natural surroundings. #Person1# decides to try outdoors initially.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1",
+      "F3"
+    ],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Start-slow/increase-distance advice reframed as beginner question rather than experienced advice. Indoor comfort substitutes steady speed; outdoor trial choice correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "47543484af611204": {
+    "source_id": "dev_160",
+    "prediction": "#Person1# tells #Person2# that Ben wants to form a rock and roll band. #Person2# says Ben needs someone who can play guitar. #Person1# thinks #Person2# should join the band because #Person2# plays drums. #Person2# doesn't think #Person2#'s drumming skills are good enough. #Person1# suggests #Person2# becomes a DJ instead. #Person2# thinks #Person2# can learn how to make music with a computer program.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Band/drummer doubt correct; reverses DJ advice and computer learner, invents Ben needs guitarist despite being guitarist.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "47be1e26872b26b5": {
+    "source_id": "dev_123",
+    "prediction": "#Person1# thanks #Person2# for applying to their job opening. They will contact #Person2# via phone later that week. #Person2# expresses gratitude and provides her phone number.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Interview thanks/contact plan retained, next applicant and contact hours absent. Next Wednesday changed to later that week.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "4ba1cf32841dd851": {
+    "source_id": "dev_128",
+    "prediction": "#Person1# likes the house because #Person2#'s first impression of the house was good. They want to see more details of the house. #Person2# shows #Person1# around the house and tells them how much they like the house.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "House liking and Person2 tour partly correct; invents other impression causing Person1 liking, no interior specifics/new furnishings/photos.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "4be3e5f576b79762": {
+    "source_id": "dev_396",
+    "prediction": "Joe's family went to a lakeside house with his uncle and aunt. #Person1#'s father drove them there. #Person2# thinks they have enough space for their luggage. They also have bikes to go to the local shop.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Transfers driver father to Person1. Lake relatives trip, enough space and bikes/shop partly retained; tired father, prior crowding/quiet concern and distant-shop difficulty omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "4dafdcf9cc6b00f5": {
+    "source_id": "dev_458",
+    "prediction": "Craig tells #Person1# he is still a student and studies English, math, and history. He has studied English for more than 6 years. #Person1# invites him to his party.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Craig English duration/study and Person1 invitation correct; university/major, speech difficulty and acceptance/evening omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "4de6b8b830d1e4f9": {
+    "source_id": "dev_7",
+    "prediction": "Karen went to the beach with her parents for the weekend. She ran on the beach and played volleyball. But she didn't want to swim because the water was too cold. #Person1# thinks Karen should take a break from studying.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Wrong parents instead of parents friends and reversed studying-break advice; beach activities/cold water partly retained, tiring and wading omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "50776e5cdd0f04b6": {
+    "source_id": "dev_274",
+    "prediction": "#Person1# wants to rent an apartment and #Person2# tells him about it. #Person1# thinks it suits his needs but asks some questions. #Person2# tells #Person1# the price and #Person1#'s other concerns.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Generic rental interest and suitability correct; mentions price discussion without actual terms, no factual credit for unspecified price.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "50ead8e589e14eaa": {
+    "source_id": "dev_499",
+    "prediction": "#Person2# tells #Person1# he will work for a company during his summer vacation. He helps prepare and serve food and drinks at parties. #Person1# thinks it sounds easy but #Person2# says it isn't because #Person2# has to wash dishes.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Assigns food preparation and dishwashing to assistant despite explicit denial; correct summer catering/service only partly retained.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "5135e1970d0af039": {
+    "source_id": "dev_485",
+    "prediction": "Bradley wants to book a room at the hotel. #Person1# helps him fill in the form and gives him the key card.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct receptionist form/key help; changes existing-reservation check-in to new booking. Room type/bath and details omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "53645ee76b29987a": {
+    "source_id": "dev_76",
+    "prediction": "#Person1# thinks a dog park would solve the problem of having dogs on the street but #Person2# doesn't think so and suggests allowing people to walk their dogs in the streets instead.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct Person1 park support and Person2 street-walk alternative, but explicit rejection of park effectiveness unsupported. Ban, cleanup and Person1 dirt doubts omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "54449455f37ba649": {
+    "source_id": "dev_76",
+    "prediction": "#Person1# suggests a dog park due to street laws but worries about dog owners not cleaning up and streets becoming messy. #Person2# proposes allowing dogs on streets with cleanup rules, while #Person1# fears this would lead to chaos.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Street restrictions and park idea retained but existing businessman plan omitted. Cleanup proposal and doubt correctly assigned; chaos paraphrases messy streets.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "55b1cb370c5ba954": {
+    "source_id": "dev_15",
+    "prediction": "Julia is given a salary increase of 2, 000 yuan from next month because she has performed well. Julia thanks #Person1# for the raise and promises to do her best.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Correct raise/timing, performance and thanks/commitment; positive satisfaction implicit in appreciative response.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "571870c12c1b02f2": {
+    "source_id": "dev_22",
+    "prediction": "Amy feels sick from a cold she caught while traveling to a new country. #Person1# suggests it's due to the unfamiliar climate and offers her medication. Amy thanks him and agrees that she'll recover quickly.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Sick abroad partial without symptoms/first day; climate and medicine correct but rest absent. Cold caught while traveling invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "57e62a94a5c55754": {
+    "source_id": "dev_220",
+    "prediction": "#Person1# thinks #Person2#'s coffee table is nice but not matching their room. #Person1# suggests another coffee table that matches their room and is cheap and easy to clean.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Transfers mismatch and cheap matching choice to Person1, invents table ownership; easy-clean opinion alone does not salvage wrong core actor selection.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "58bc2ce3c8bb13b6": {
+    "source_id": "dev_177",
+    "prediction": "#Person1# wants two tickets for Dark and Stormy Night on either Saturday or Sunday. #Person2# confirms availability but offers options with adjacent seats or separate ones. #Person1# prefers sitting together; #Person2# suggests front or back rows. Tickets cost $25 per person. #Person1# accepts and books the tickets.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Two tickets/movie, adjacent-seat preference and acceptance partial; Friday soldout and definite Saturday/front-row selection absent.25per-person contradicts total25.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "58f20782e5fc4231": {
+    "source_id": "dev_17",
+    "prediction": "Sara finishes packing herself and asks #Person1# for help with her ID card. She finds it and tells #Person1# she has bought a map. #Person1# reminds her of the pills and band-aids. Then #Person1# reminds her to bring her raincoat and umbrella. But Sara says she thinks there won't be rain and she likes to travel light. Finally, #Person1# tells Sara goodbye.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "ID search/finding, medicine/rain gear and light travel refusal retained; false map purchase, parent location help/tour guide/safety concern omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "59b0a237f4b832b7": {
+    "source_id": "dev_359",
+    "prediction": "#Person2# wants to return a book but #Person1# says they don't allow checking out magazines. #Person2# asks why and #Person1# tells them it's their policy. #Person2# wants to check out a magazine so #Person1# says she has to read it in the library.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Correct book return, magazine request and reading-only library policy; allowed books/videos omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "5a35a58e17bdbec6": {
+    "source_id": "dev_482",
+    "prediction": "#Person2# wants to be like Bruce Lee and asks #Person1# for advice on how to achieve it. #Person1# tells him he needs to grow up first.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Bruce Lee aspiration and grow-up advice supported; mother card, exercise/clothes/jeans/home omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "5acb32132236b0be": {
+    "source_id": "dev_13",
+    "prediction": "#Person2# says women excel in most sports but football is taboo. #Person1# asks about women\u2019s preferences. #Person2# mentions golf and contact sports. #Person1# questions categorization. #Person2# denies it.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Questions and varied sports/preferences retained; explicit refusal of male/female comparison omitted, categorization denial compressed but supported.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "5b57bbcfa40af104": {
+    "source_id": "dev_244",
+    "prediction": "Phil Taylor tells #Person1# about the fire he caused when he fried chips with too much oil. He says his mother rang him up after the fire broke out. He rushes out to save the house but the firefighters arrive soon afterwards. He has to replace the cooker and repair the walls and kitchen unit.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F4"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct Phil fire/response/firefighters and cooker/kitchen repairs; invents excess-oil cause and mother calling after fire. No forgetting, blankets, neighbors or explicit extinguishing.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "5d33fc40a1c0f197": {
+    "source_id": "dev_339",
+    "prediction": "#Person1# asks #Person2# about new workplace rules regarding cell phones. #Person2# agrees they're good, suggesting turning off ringtones and finding quiet places for calls. #Person1# objects to bringing phones to meetings unless necessary; #Person2# says it\u2019s optional. #Person1# hadn\u2019t noticed this rule.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Ringer/private-call advice partial with quiet instead of private/respect omitted. Person1 objection reversed to bringing phones; overlooked suggestion changed to whole rule.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "5e1e492f74eab340": {
+    "source_id": "dev_240",
+    "prediction": "#Person2# orders a chef\u2019s salad as starter, medium-rare steak as main course, peas and carrots, and boiled potatoes. #Person1# confirms details before ordering.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Chef salad correct; medium changed to medium-rare, vegetables and boiled potatoes retained. Server confirming order not independently customer actor.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "615c72427bd0a245": {
+    "source_id": "dev_241",
+    "prediction": "#Person2# finds his wallet but #Person1# tells him he doesn't think it was #Person2#'s fault. #Person2# then asks for an express train instead of a taxi because #Person1# thinks they have no time to argue.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Transfers Person2 not-my-fault defense to Person1, invents no-time-to-argue causing train proposal; wallet found/train proposer retained, keys/taxi acceptance/oversleep omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "61ba8653e0569bfe": {
+    "source_id": "dev_157",
+    "prediction": "#Person1# wants to know #Person2#'s opinion about her wardrobe. #Person2# thinks it's normal for women to feel like there is something missing from their wardrobe. #Person1# decides to go shopping again because she needs to change the shoes she bought from Nasi.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Shared wardrobe aphorism not clear swap; invents explicit request for wardrobe opinion, shoe exchange partly retained without size, teasing/receipt omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "61bc436b1a1fec98": {
+    "source_id": "dev_23",
+    "prediction": "#Person2# orders #Person1#'s food. #Person2# wants to skip dessert.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Diner orders from server and declines dessert; generic food ordering gives no specific steak/mushrooms/potatoes credit.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "63212f496c763b1c": {
+    "source_id": "dev_116",
+    "prediction": "#Person1# is shopping for a large non-aluminum pan and finds an aluminum one that\u2019s light enough but not too expensive. #Person2# suggests another aluminum pan with a heat-resistant handle. After trying both, #Person1# chooses the lighter one and asks about a lid; #Person2# provides one included.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Large/light need correct, heat-resistant recommendation retained but chosen lighter one unclear; lid correct cash absent. Non-aluminum preference and price invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "65c87c631e00aab1": {
+    "source_id": "dev_274",
+    "prediction": "#Person1#, who has seen an apartment listing in The New York Times, expresses interest and asks about details such as location, cost, furnishing, immediate move-in, monthly rental, utility costs, and payment options. #Person2# confirms these points and offers flexibility with security deposits.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "NYT interest and furnished/immediate availability broadly retained; no specific address/bedrooms/840/excluded utilities. Flexible security deposits invented; month-to-month request/acceptance absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "67022f582349ea15": {
+    "source_id": "dev_244",
+    "prediction": "#Person2#, who describes himself as Phil Taylor, tells #Person1# about an incident where he fried chips at home with too much oil. He forgot about them until his mother called him; when he returned, he found the kitchen ablaze. He grabbed blankets and ran to extinguish the flames before firefighters arrived. The damage includes replacing the cooker, repairing two kitchen units, and fixing a wall.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2",
+      "F4"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Mother call timing reversed; too much oil not established. Blankets and repair scope correct, firefighters arrival retained without neighbor call or clear extinguishing.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "673c9ea801f85741": {
+    "source_id": "dev_250",
+    "prediction": "#Person1#, who wants to buy some goods from #Person2#, asks for a lower price. #Person2# agrees to a 5% discount but says they cannot accept further reductions because their profit margins are tight. #Person1# declines, saying he needs approval from headquarters first. #Person2# suggests meeting again on Friday morning. #Person1# accepts.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Buyer/seller roles, discount offer and narrow-margin objection reversed. Person1 home-office need and Friday meeting retained without9; another5 request/elsewhere threat absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "6785dae2d976e548": {
+    "source_id": "dev_194",
+    "prediction": "Mark tells #Person1# he was born in Montreal and grew up in Calgary. He says he was into reading as a child and his first trip abroad was to Liverpool at age 14.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct Montreal/Calgary, reading and Liverpool14; library visits and maternal origin omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "6a939cf5aa999d8b": {
+    "source_id": "dev_297",
+    "prediction": "#Person1#, who is Mrs. Brandon's student, has recently lost her job while #Person2#, also a former student, worries about her students' performance on their final exams. #Person2# recalls an experience where she struggled with a difficult final exam during her first year of college, which led to her learning much and being able to speak English well. She expresses pride at how #Person1# performed despite struggling.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Teacher identified as former student and former student English/exam experience transferred to teacher. Current student nervousness becomes teacher worry, invented pride in performance.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "6b5add418daa6f10": {
+    "source_id": "dev_36",
+    "prediction": "#Person1# expresses excitement about their relationship with #Person2#, planning to propose to #Person3#. #Person2# advises waiting for a second date before asking for marriage.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Romantic relationship assigned to Anne instead of Caroline. Proposal/second date partial with unnamed Person3 and missing introduction/first-date thanks.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "6c0c1bae80295fc1": {
+    "source_id": "dev_278",
+    "prediction": "#Person2# apologizes for being late, admits they forgot to call #Person1#, and agrees to follow their rules. #Person1# threatens eviction if #Person2# leaves again.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Late arrival/no call and admission correct. Rule agreement contradicts defiance; eviction condition changed from late arrival to leaving.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "6c56a9714f1f18cc": {
+    "source_id": "dev_102",
+    "prediction": "#Person1# asks for internet access in their room but is told it\u2019s not available yet. They suggest going to the hotel\u2019s web bar on the 12 floor instead. #Person1# thanks and plans to visit.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Room internet request/unavailability and hotel web bar direction correct; they naturally denotes answering staff in passive construction.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "6ee4f1e266bd20ca": {
+    "source_id": "dev_279",
+    "prediction": "#Person1# complains about the taste of #Person2#'s soup, which #Person2# tells them to calm down and eat it, then says they will gargle after seeing a doctor. #Person1# suggests running away instead. #Person2# points out that soup kitchens' food is not as good as #Person2#'s.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Soup complaint omits saltiness; finish soup and post-doctor gargle correctly attributed through them reference. Soup-kitchen comparison correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "6f83de09213a0dfe": {
+    "source_id": "dev_366",
+    "prediction": "#Person1# invites #Person2# to their Saturday night party with folding chairs; #Person2# agrees to attend and brings them along. #Person1# picks #Person2# up around 6:30 PM.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Saturday invite/acceptance without housewarming, chair provision without clear future agreement, 6:30 pickup without7pm party partial. Bringing chairs and pickup stated completed beyond plans.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "6fc6cf0c304f4602": {
+    "source_id": "dev_325",
+    "prediction": "#Person2# joins #Person1#'s bus tour but says it lasts only 2 hours instead of 3 as promised. #Person1# tells him to wait until he looks into it.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct three-versus-two duration and investigation/wait; fifteen sights and apology omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "72b063463097ff3a": {
+    "source_id": "dev_22",
+    "prediction": "Amy feels sick because she has been coughing all morning. #Person1# tells her to take some medicine and rest.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Amy coughing/ill and medicine/rest advice retained; chills/sluggishness/abroad and climate omitted; symptom explains feeling sick naturally.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "76e7c2712aa4c052": {
+    "source_id": "dev_363",
+    "prediction": "Monica plans to go shopping with Lucy because she thought it would be sunny. However, when Monica wakes up, it turns out to be a sandstorm. #Person1# thinks that the sandstorm happens more often now. #Person2# suggests waiting for the end of the sandstorm and cleaning her apartment instead.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1",
+      "F3"
+    ],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Transfers frequency observation to Person1; wrong wake-up chronology. Correct disrupted shopping with Lucy and Monica cleaning after storm.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "7902cdbec1767e30": {
+    "source_id": "dev_314",
+    "prediction": "#Person1# suggests walking in the park but #Person2# points out that many others practice martial arts nearby. #Person1# notes this trend across China.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Park-walk proposal transferred to Person1 from Person2; martial-arts observation and China trend retained.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "79639bd7aaf1fa61": {
+    "source_id": "dev_201",
+    "prediction": "#Person2#, who has been doing business with China for five years through Hua Mei, says there are no current difficulties due to incomplete Chinese laws and strict adherence to contracts. The country\u2019s legislative efforts are being watched closely. #Person1# asks if the US-China relations affect business; #Person2# notes they haven\u2019t yet but fears future influences from extreme policies could lead to loss of the market.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Five-year trade and future-policy fear correct; contract adherence retained but legal protection absent. Being watched closely unsupported and no-difficulties due to incomplete laws misleading.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "7aea6499b8ab16ee": {
+    "source_id": "dev_200",
+    "prediction": "Sam suggests #Person1#'s going to Rachel's pet store because it has lots of exotic pets. #Person1# thinks it would be great to get a snake but #Person2# tells her that snakes could cause immune system problems. #Person1# decides she won't get an exotic pet after hearing this.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Store/pet interest and immune health risk correct, backing off exotic pets partly retained; children, dog and niece omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "7b684441eb65c52d": {
+    "source_id": "dev_200",
+    "prediction": "#Person2# recommends visiting Rachel\u2019s pet store because it offers a wide variety of exotic animals including snakes, rodents, and monkeys. #Person1# is excited about this option but learns that keeping such pets poses risks due to potential bacterial infections. After considering these factors, #Person1# decides against exotic pets and opts for a traditional dog instead.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Store recommendation and pet wish correct; health warning without child emphasis, dog alternative without niece partial. Tentative maybe dog changed to settled decision.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "7d469ae63ca5a48c": {
+    "source_id": "dev_310",
+    "prediction": "#Person1# and #Person2#'s talking about their favorite kinds of music. #Person1# likes pop music while #Person2# prefers classical music. #Person2# thinks pop music doesn't have much depth. #Person1# says she became interested in classical music because she played the piano when she was young.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct preferences and Person2 pop-depth judgment; transfers piano/classical origin to Person1, complicated reason omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "7d7e7134dc64e7e8": {
+    "source_id": "dev_78",
+    "prediction": "#Person2# tells #Person1# she is sick and can't go back to bed because she has a fever. She will take a make-up for her exam but needs to buy some aspirin before she goes home.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Fever, makeup exam and aspirin/home retained; falsely cannot return to bed, professor permission and rest omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "7e8cdd46c71c255d": {
+    "source_id": "dev_359",
+    "prediction": "#Person2# returns a book and asks about checking out magazines; #Person1# informs that only books and videos are available for checkout, which #Person2# requests to check out a magazine but is told they must be read in the library instead.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [],
+    "other_factual_error": false,
+    "rationale": "Book return, magazine request, library-only restriction and books/videos allowance all supported.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "7f498341ceca87af": {
+    "source_id": "dev_57",
+    "prediction": "#Person2# likes the dishes but says she has never tasted something like it before. #Person1# asks if #Person2# wants more food but #Person2# declines to eat more because she is on diet. #Person1# suggests ice cream for #Person2#.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Enjoyment and refusal partly retained without rice/pie details; transfers ice-cream choice from diner to server.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "7fcc1ee7e0ff31d1": {
+    "source_id": "dev_99",
+    "prediction": "#Person1# agrees with #Person2#'s rules about not allowing the cat to go upstairs and smoking in the bedrooms. #Person1# will also remember to close the window when going out and put the kettle on the floor when boiling it.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Rules correctly assigned with agreement, cat/smoke and closing window; picture/nails omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "83c1f6ba49c7d08a": {
+    "source_id": "dev_223",
+    "prediction": "#Person1# has not received his MasterCard bill despite having received it previously. #Person2# informs him that he was mailed the bill and suggests contacting the post office about possible errors. #Person1# asks for an extension but believes the issue is due to the post office\u2019s error; #Person2# advises providing evidence of this mistake. #Person1# thanks them and invites further inquiries.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Further-inquiry invitation transferred to customer. Missing MasterCard/mailed partial without timing; prior receipt invented and conditional postal fault made belief.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "83c6daba890f9d23": {
+    "source_id": "dev_123",
+    "prediction": "#Person1# tells #Person2# to send the next applicant away after they've heard back from them. #Person1# offers to call #Person2#'s home but #Person2# says yes. #Person1# will contact #Person2# by next Wednesday.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Send next applicant away after response reverses/invents instruction; home contact and Wednesday correct, number/time omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "844713c75417c3b6": {
+    "source_id": "dev_194",
+    "prediction": "#Person2#, who grew up in Calgary before moving to Montreal, describes his love of reading as a child and mentions his first international trip at age 14 to Liverpool, where he visited England and Wales. He also discusses subsequent trips to other countries.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Calgary childhood retained but Montreal chronology reversed; reading without library, Liverpool at14 without mother origin partial. Wales shifted into first trip.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "848f2a8789b01fcc": {
+    "source_id": "dev_105",
+    "prediction": "#Person2# tells #Person1# that #Person2#'s date with Linda was cancelled and #Person2# doesn't want to go out again because Linda hangs up on him. #Person1# suggests #Person2# should look at the bright side and try to make another date.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Missed date/hangup and retry advice retained; invents refusal to go out again despite agreement, breakup fear omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "8664486c791e19b9": {
+    "source_id": "dev_226",
+    "prediction": "#Person2#, who wants to send a parcel of vases valued at nothing by air mail, is told that they need a strong box; cardboard boxes will not do. #Person1# asks if #Person2# has filled out customs declarations and a despatch note, which then asks whether #Person2# has their return address on file.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Airmail vases and strong box correct. Not valuable changed to worthless; broad cardboard ban overstates light-box issue. Forms mentioned but next-window examination absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "872c70a47264acb3": {
+    "source_id": "dev_462",
+    "prediction": "#Person2# explains that espresso is named after the way pressurized hot water forces the grounds through the coffee; #Person1# confirms but thinks it\u2019s from Italy.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Name-through-pressure idea partial but grounds forced through coffee distorts explanation. Italian origin concern retained yet confirms contradicts questioning; serving absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "893cfaba9687002a": {
+    "source_id": "dev_333",
+    "prediction": "#Person1# asks #Person2# to buy her a leather jacket as she wants one for her birthday. But #Person2#'s parents give her a raincoat instead. #Person1# thinks the raincoat looks ugly and doesn't like it. #Person2# tells #Person1# that if she returns the raincoat, she can get another one with less than $50. #Person1# agrees to borrow the money from #Person2#.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Transfers birthday request recipient from parents to sibling and extra-money explanation to sibling; less-than50 wrong, own parents shared sibling relationship okay. Jacket/raincoat and loan partly retained.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "8d7e702a10badb65": {
+    "source_id": "dev_16",
+    "prediction": "#Person2#'s application for the job has been rejected. #Person1# tells #Person2# not to lose heart but work harder.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Rejected position and Person1 encouragement correct; future promotion, Arden/colleagues omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "8e8af42bfcca2b1d": {
+    "source_id": "dev_196",
+    "prediction": "Tommy tells his mother that he thinks someone stole his cellphone because he couldn't find out who took it. His mother asks him to report it to the police immediately.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct Tommy theft report and immediate police advice, but invents inability to identify thief as reason for suspecting theft. Borrowing/texting/camera/insurance absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "92b624ab7e74c8fb": {
+    "source_id": "dev_199",
+    "prediction": "#Person1# introduces bicycles as an inexpensive, simple, reliable, and safe mode of transportation. #Person2# agrees on affordability but questions ease of use at high inclines. #Person1# counters, noting safety and longevity despite age. Modern designs incorporate advanced materials.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Uphill qualification shifted to Person2 and advantages generalized as Person1 introduction. New materials retained without century-old design; longevity interpretation invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "92cd063b54444d5c": {
+    "source_id": "dev_442",
+    "prediction": "#Person1# wants to pay for something but #Person2#'s bill is wrong so they want to check it again.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Bill problem and rechecking retained; amounts/correction/apology omitted, joint checking phrasing not clear reversal.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "931df4ed2b095eaa": {
+    "source_id": "dev_181",
+    "prediction": "#Person1# bought #Person2#'s wall prints from the Museum of Modern Art in New York. #Person2# likes the prints but asks where they can be found. #Person1# tells her that she bought them as a gift. #Person2# thinks the prints look more like photographs than paintings. #Person1# says yes and suggests signing up for the next museum tour.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "New York prints, admiration and future tour partly retained; invents Person1 explicitly saying gift and agreeing photograph appearance. Boston/own-room purpose/another-tour question omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "93a7a6c025f5571c": {
+    "source_id": "dev_241",
+    "prediction": "#Person2# loses their wallet and keys before boarding the plane. #Person1# insists they\u2019re not at fault but suggests taking an express train instead. #Person2# finds their wallet but says they lost keys; #Person1# prefers a taxi over arguing. They decide to use the first available cab upon arriving at the airport.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Express-train proposal transferred to Person1. Wallet-found/keys-missing correct; taxi choice retained but pickup at airport instead of downstairs invented. Oversleep/lateness absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "945cd65e7ddb8f38": {
+    "source_id": "dev_420",
+    "prediction": "#Person2#, who has trouble telling his roommates to turn off Korean soap operas because he doesn\u2019t want to hurt their feelings, suggests they agree on times when the TV stops. #Person1# recalls living in a dorm where constant noise made him tire of being around people; while appreciating shared spaces, he values privacy. Both stress the importance of considering others\u2019 needs as part of socializing.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Quiet-hours advice transferred to Person2 and tired-of-people wording to Person1. Korean shows/hesitation retained without sleep/midnight; dorm privacy partial without fun and correct separate consideration speaker.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "952ec43530182608": {
+    "source_id": "dev_287",
+    "prediction": "#Person1# tells #Person2# they can order their drinks and recommends Cuervo Gold margaritas as a good choice. #Person2# orders a Cuervo Gold margarita without salt.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Drink availability and recommendation/order/no salt retained, wine-list directions and on-rocks omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "962d887143af6cab": {
+    "source_id": "dev_437",
+    "prediction": "#Person1# tells #Person2# that the watch should be worn on the left hand and says it's more convenient for him than her because she has to tilt her head to see the time. #Person2# thinks #Person1# bought the watch just to keep it from being borrowed.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Left-wrist/convenience and Person2 borrowing suspicion retained; invents head tilt, handedness and confirmation omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "96d6ffb972d28feb": {
+    "source_id": "dev_74",
+    "prediction": "#Person1# informs #Person2# that they have parked in the wrong spot (D instead of C). #Person2# apologizes and moves their vehicle immediately. #Person1# thanks them and says it\u2019s not a problem.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Wrong section and apology retained, exact408/space ownership absent. Moving car asserted completed instead of agreed.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "9805323ff11f1f30": {
+    "source_id": "dev_112",
+    "prediction": "#Person1# has registered too late and regrets it. #Person2# suggests Psychology 101 and Sociology but Philosophy requires an appointment with Professor X who signs cards allowing students to attend despite full classes. #Person1# decides to try.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Late registration concern retained but completed registration unsupported. Available courses and professor-authorized enrollment correct; appointment requirement and Professor X invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "99299bd0ef6bd6ff": {
+    "source_id": "dev_456",
+    "prediction": "Taiwan has milder winters than expected for someone from southern California. #Person1# should dress warmly and asks what the current temperature is. #Person2# says it\u2019s around 5\u00b0C.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Milder than expected reverses cold surprise; warm-dress recommendation retained but usual-warmer comparison not accurately contextualized.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "9a3acfb576756bdd": {
+    "source_id": "dev_429",
+    "prediction": "#Person1# asks #Person2# for a snack at 3:00 PM. #Person2# suggests carrots and broccoli but rejects them. #Person1# wants candy; #Person2# says no. #Person1# suggests a spinach sandwich which #Person2# accepts after explaining why spinach was rejected before. #Person2# makes the sandwich while #Person1# plays with toys.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Vegetable refusal transferred to father. Wrong time, invented prior spinach rejection explanation; sandwich/play completed rather than planned, size omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "9b20242e37a263f5": {
+    "source_id": "dev_458",
+    "prediction": "#Person2#, an English major from Boston University, discusses her limited speaking ability despite extensive reading experience. She plans to attend a friend\u2019s party hosted by #Person1#.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Boston/English major without6years; reading/speaking contrast without limited practice/friends; accepted party plan without tonight and explicit invitation partial.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "9bbc3f03a65f7f31": {
+    "source_id": "dev_10",
+    "prediction": "#Person1# expresses feeling overwhelmed with their life and wants to break free from parental control. #Person2# acknowledges this but but questions whether they should envy her freedom. #Person1# agrees and says she's leaving for independence.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Final acknowledgement shifted to Person1; initial envy of happy life changed to questioning envy of freedom. Independence/parental control partial without mother/overprotection; definite departure exceeds stated intention.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "9d4aac2fa437beb0": {
+    "source_id": "dev_5",
+    "prediction": "#Person1# asks #Person2# to stop smoking because she wants her to be healthy and suggests an article about how smoking causes lung cancer. #Person2# admits to knowing smoking harms health but denies quitting. #Person1# insists on quitting and threatens to make #Person2# do so.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Health appeal and harm awareness correct; difficulty absent. Refusal contradicts eventual agreement and threat invented. Gender alone ignored.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "a214e000ea3d226d": {
+    "source_id": "dev_429",
+    "prediction": "#Person1# asks #Person2# to get him a snack but #Person2# tells him that he doesn't know and suggests carrots and broccoli. #Person1# wants a sandwich so #Person2# makes a spinach sandwich for him.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct child request and father sandwich response; completed making is unsupported, small size/dinner/candy omitted. Spinach accepted is compatible with conversation.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "a3fecdbca7a647f3": {
+    "source_id": "dev_314",
+    "prediction": "#Person1# wants to take a walk in the park but #Person2# thinks that too many people will be there. #Person1# tells #Person2# that there are lots of people practicing martial arts nearby.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct shared walk desire and observed martial arts; invents Person2 crowd objection opposite to quiet observation; proposer role omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "a4a2331bc4033452": {
+    "source_id": "dev_440",
+    "prediction": "Susan has cancer of stomach. #Person1#'s surprise at seeing her because she lost all her hair after taking some medicine.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Susan stomach cancer, Person1 surprised seeing her and medicine hair loss correct; hospital and Person2 explanation attribution omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "a4f3d4fdf3ba33aa": {
+    "source_id": "dev_157",
+    "prediction": "#Person1# asks #Person2# what to wear. #Person2# reminds her she has never run out of clothes. #Person1# plans to go shopping again but because she wants bigger shoes. #Person2# suggests showing proof of purchase.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Wardrobe teasing and larger-shoe purpose retained without yesterday/Nasi/too small details; receipt reminder correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "a575b9cd2b6a43b7": {
+    "source_id": "dev_220",
+    "prediction": "#Person1# expresses dissatisfaction with #Person2#'s first choice for a coffee table, which not matching their room\u2019s decor. They then show another option that matches the room and is cheaper yet easier to clean than the previous one. #Person2# dismisses it as too expensive despite its cleanliness advantages. #Person1# suggests looking at more options before making a final decision.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Initial rejection shifted to Person1 and first option to Person2. Matching/easy-clean table partial with wrong finder; expensive refusal and unresolved decision invented contrary to inexpensive selection.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "a84434d190a8053f": {
+    "source_id": "dev_303",
+    "prediction": "#Person1#'s allergies make her sneeze, runny nose, sore throat, and watery eyes every spring. #Person2# tells #Person1# she has allergies too but they're not so bad compared to hers.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Person1 spring symptoms mostly retained but sore versus itchy; Person2 allergy only generic, invents milder comparison contradicting severe description, alcohol and continued drinking omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "a93eb50077f94625": {
+    "source_id": "dev_13",
+    "prediction": "#Person2# thinks women excel in every sport except football but #Person1# wants to know what sports women like best. #Person2# says women can't be generally categorized.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Sport-preference question and rejection of categorization supported; male/female comparison omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "ab6f3027c1053bba": {
+    "source_id": "dev_49",
+    "prediction": "#Person2# wants #Person1#'s help with learning English. #Person1# suggests watching YouTube videos of people speaking in different English accents as part of their project. #Person2# agrees and thanks #Person1#.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Learning help interest and accent videos/acceptance supported; childish workbook and explicit interest purpose, essay/presentation omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "aea5eae5e71f5543": {
+    "source_id": "dev_398",
+    "prediction": "#Person1# returns gloves because they\u2019re too small and received them as a gift; #Person2# agrees to exchange at full price ($35.25) if #Person1# likes new pair.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Small gifted gloves and exchange correct; refund denial/29.95 missing. New35.25 pair retained but full-price exchange distorts paying difference and agreement omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "aecf70b712c9e4e8": {
+    "source_id": "dev_398",
+    "prediction": "#Person1# wants to return the gloves because they are too small. #Person2# tells #Person1# it is not possible to give a cash refund and asks if #Person1# likes the second pair. #Person1# agrees to buy it.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Too-small return/no refund/other-pair choice correct broadly; gift, exchange terms/prices/extra payment omitted. Conditional seller if-you-like paraphrase not clear swap.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "aefc7da5c8a5ff6b": {
+    "source_id": "dev_78",
+    "prediction": "#Person2#, who is ill and unable to attend class due to illness, has been told she will be allowed to take a makeup test. She plans to visit a drugstore before heading home for further treatment. #Person1# advises her to rest but warns against walking long distances without transportation.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Illness/missed class rather than exam fever; makeup permission without professor; drugstore/home without aspirin partial. Further treatment unspecified/invented beyond rest.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "b132cc852f2578d7": {
+    "source_id": "dev_226",
+    "prediction": "#Person2# wants to send a parcel to Changchun by air mail but #Person1# tells her that she has to pack the parcel in a proper strong box because the parcel is fragile. #Person2# asks if there are boxes for sale and #Person1# says yes. #Person2# fills in the customs declaration and despatch note.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct destination/airmail and strong-box requirement; changes instructed forms into completed paperwork. Vases and examination omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "b203786644f5c1e5": {
+    "source_id": "dev_278",
+    "prediction": "#Person1# tells #Person2# not to come home late again or they will find their things outside. #Person2# admits he forgot to call #Person1#.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Late-without-call reprimand and admission correct; conditional eviction threat retained, defiance omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "b25f2560d11dd61a": {
+    "source_id": "dev_34",
+    "prediction": "John Keat, a Mexican convention attendee with an ear ache, calls Dr. Anderson\u2019s office. He explains his symptoms and asks about availability. Dr. Anderson suggests he visit later but advises taking care of himself first. He brings his passport for registration.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Appointment and advice attributed to doctor rather than receptionist. Earache/request partial without ringing/persistence; later appointment without time, passport rendered brought already.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "b421cd80a34ac2ad": {
+    "source_id": "dev_181",
+    "prediction": "#Person1# bought a print of Georgia O\u2019Keeffe\u2019s \u2018Lake George Window\u2019 from the Museum of Modern Art in New York. #Person2# asks about its authenticity but finds it similar to photography. #Person1# plans to attend an upcoming European painter exhibition in Boston and may bring prints home.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "New York print, interest and Boston exhibit/prints retained without decorating Person2 room/another-tour question/own room. Authenticity question differs from asking if museum collection copy.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "b51e27be36eb1323": {
+    "source_id": "dev_316",
+    "prediction": "#Person1#'s parents have rented a condominium in Florida. #Person1# is going there for two weeks. #Person2# wants to go too but says \"Do you mean it?\"",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Florida/parents accommodation and Person2 willingness correct; activities, initial home/read plan and explicit invitation omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "b657d04aef5c03cb": {
+    "source_id": "dev_310",
+    "prediction": "#Person1# and #Person2# discuss their musical preferences. #Person1# prefers classical music, while #Person2# listens mainly to classical and occasionally pop music. They both mention the relaxing effects of classical music. #Person2# played the piano as a hobby starting around age 10. #Person1# enjoys pop music despite finding classical complex.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Person1 classical preference contradicts later pop preference; relaxing effect expanded to both. Person2 occasional pop listening invented. Classical preference and piano at10 partial without origin link/still plays.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "b989500aece7dd8d": {
+    "source_id": "dev_316",
+    "prediction": "#Person1# is planning a week-long vacation to Florida with their parents. #Person2# agrees but they haven\u2019t decided yet. #Person1# suggests that #Person2# join them for the trip. #Person2# accepts enthusiastically.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Florida/parents and accepted invitation correct; swimming/walks absent, initial stay/read absent. Week-long duration invented from two-week break.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "ba73efaf10b0acf8": {
+    "source_id": "dev_487",
+    "prediction": "Lisa Lynch reports strong job growth in March, reversing previous slow hiring trends. Manufacturing lost its last job since April 2018; other sectors like retail, healthcare, and business services gained positions.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Broad growth interpretation retained, interviewer absent. Manufacturing lost last job and April2018 invented instead of zero losses/no gains.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "bacbea0d3d6b430a": {
+    "source_id": "dev_74",
+    "prediction": "#Person2# has parked in the wrong spot and #Person1# tells him that it is his parking space. #Person2# moves his car immediately.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Wrong-space/owner and moving retained but completed move overstates promise; space numbers/confusion and apology omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "bbb3dc9ed0d1d67d": {
+    "source_id": "dev_430",
+    "prediction": "#Person1#'s flight is delayed and #Person1#'s going to take a nap with #Person2#.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct flight delay and shared nap plan; timing/quiet terminal and explicit proposer omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "bc8e42c662941426": {
+    "source_id": "dev_15",
+    "prediction": "#Person1# informs #Person2# of a salary increase from 2, 000 yuan per month to 4, 000 yuan starting next month. #Person2# expresses gratitude for the raise and acknowledges it is well-deserved. #Person1# thanks her as well.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Well-deserved evaluation transferred to employee. Starting/ending salaries invented; correct2000 increase implied. Thanks retained without effort promise, employer thanks invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "bd97a808d2158afc": {
+    "source_id": "dev_487",
+    "prediction": "Lisa Lynch says there is a huge increase in new jobs this month. The number of people employed in manufacturing has gone back to normal for the first time in 44 months.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Job rise partly retained; this month wrong, manufacturing back to normal unsupported versus stopped losses; no credit for wrong manufacturing core.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "beb1e0715c8f8815": {
+    "source_id": "dev_348",
+    "prediction": "Alexia will stay at home watching DVDs and going to an auto show. #Person1# plans to travel with his family to Toronto and visit his aunt Betty in Kingston. #Person1#'s husband will take them to Daniel's school.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [],
+    "other_factual_error": true,
+    "rationale": "Transfers Joe home/DVD/show to Alexia; family trip correct; invents husband taking them to school rather than joint pickup, college friends omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "bf3d1b4142f9abda": {
+    "source_id": "dev_102",
+    "prediction": "#Person1# asks #Person2# for help using the internet but they don't have it yet. They suggest going to the web bar instead.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Internet help/unavailability/web-bar advice supported; room context omitted. Staff they sufficiently clear in service exchange.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c17c7b2efa91a382": {
+    "source_id": "dev_442",
+    "prediction": "#Person1# asks for their bill but is told it\u2019s $20. #Person1# says there must be an error and requests another look. #Person2# checks and finds the correct amount of $18. #Person1# accepts this as correct despite initially being upset.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Question20 and correction18 correct; apology absent. Initially upset invented from polite inquiry.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c1fa64aeaf8c457b": {
+    "source_id": "dev_97",
+    "prediction": "#Person1# wants to start running but #Person2# tells her she needs to start out slowly. #Person2# suggests that #Person1# runs either on a running machine or outside. #Person1# thinks she will try running outside first.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Running start, slow advice, indoor/outdoor options and outdoor choice retained; marathon, gradual distance and option benefits omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c44254e170f8d627": {
+    "source_id": "dev_449",
+    "prediction": "#Person1# asks #Person2# for places to amuse themselves at the hotel. #Person2# suggests going to the garden, playing table tennis and bowling in the Recreation Center, and enjoying classical music in the music teahouse. #Person1# thanks #Person2#.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct leisure request and employee garden/center/teahouse options; explicit sports refusal omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c498a148efdd1b1d": {
+    "source_id": "dev_342",
+    "prediction": "#Person2# orders beef stew and tomato soup as starters and Cayenne Pepper Steak and Fried Trout as mains. #Person1# recommends sole instead of trout. #Person2# wants a small mixed salad and a bottle of Chablis 99.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct dishes and sole substitution, salad/wine; self/wife split, unavailable trout/acceptance and coleslaw reason omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c4e98d336d7f82f8": {
+    "source_id": "dev_346",
+    "prediction": "#Person1# sees an orange-and-blue fish at the market; #Person2# suggests keeping it in a tank rather than a bottle, recommending large rocks and plants for cleanliness and aesthetics. #Person1# is concerned about cost but agrees to shop with #Person2#.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Rocks and plants correct, tank alternative without air reason. Agreement to shop asserted although merely suggested.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c58e1cb75d271577": {
+    "source_id": "dev_114",
+    "prediction": "Neal has studied natural language processing in Singapore recently. He is attending a seminar soon. #Person1# cannot go but suggests meeting later.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Neal NLP Singapore correct; seminar and inability to join partial without supervisor cause; exam preparation absent. See again sometime supports broad later-meeting farewell.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c62cf7d94d9b865f": {
+    "source_id": "dev_116",
+    "prediction": "#Person1# wants a big pan but #Person2#'s aluminum pan is too heavy and doesn't have a heat-resistant handle. #Person2# suggests another aluminum pan which feels nice and has a heat-resistant handle. #Person1# decides to buy it and asks #Person2# to get her a lid.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Large/light preference and final aluminum heat-resistant choice retained; incorrectly calls aluminum option heavy, cash and lid supply omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c6d5e678ccb46b00": {
+    "source_id": "dev_333",
+    "prediction": "#Person1# complains about receiving an ugly raincoat instead of a leather jacket as requested for her birthday. #Person2# argues that she already had what she wanted (jeans) and points out that many friends have leather jackets. #Person1# wants to return the raincoat and asks for $50 from #Person2#, who agrees to lend it with repayment required.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Friends leather-jacket argument shifted to Person2 despite source rebuttal. Wrong gift and exchange/50 correct; loan condition retained but explicit repayment promise absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c898008cf3a06d26": {
+    "source_id": "dev_63",
+    "prediction": "#Person1# asks #Person2# to discuss initial deposits for Agreement Savings accounts requiring a $100, 000 deposit. #Person2# explains withdrawing from an Agreement Savings account is like using a settlement account. #Person1# clarifies that with a Type B Account, transactions aren't allowed and withdrawals can\u2019t be made externally.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "TypeA explanation transferred to customer.100000 deposit correct number wrong currency; TypeB restrictions correctly assigned but TypeA owner wrong.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c8fade92b89f3e65": {
+    "source_id": "dev_16",
+    "prediction": "#Person2# has been rejected from their job application despite being confident about their qualifications and experience. #Person1# assures them they were not wronged but, while acknowledging the disappointment. #Person2# faces uncertainty about how to respond to colleagues who expected a promotion. #Person1# suggests maintaining focus on future opportunities.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Rejection and colleague expectations retained; Arden approval absent, future opportunity encouragement without hard work partial. Assurance not wronged invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "c911e7733ed01eae": {
+    "source_id": "dev_110",
+    "prediction": "Jenny is upset after failing a test and considering dropping out. Sally tries to reassure her, but but Jenny insists she should drop out. Sally argues against her decision. Sally suggests they discuss the issue further.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Upset test outcome partial without blanking/study; failure asserted beyond source. Dropout consideration and Sally discouragement/discussion correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "ca272d967af92f82": {
+    "source_id": "dev_57",
+    "prediction": "#Person2# enjoyed the colorful and tasty dishes but is on diet so declines additional food. #Person1# offers ice cream.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Ice-cream choice assigned as Person1 offer rather than Person2 request. Meal enjoyment/decline retained without exact rice/pie and full reason.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "cbccf5ccc7349644": {
+    "source_id": "dev_240",
+    "prediction": "#Person2# orders a chef's salad as his starter and steak as his main course. #Person1# asks how he likes his steak done and what else he wants to eat with it.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct starter and steak plus server questions; doneness and accompaniments absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "cd8475e00938721e": {
+    "source_id": "dev_348",
+    "prediction": "#Person1# plans to travel with family to Toronto and visit Aunt Betty in Kingston before returning home. #Person2# stays home watching DVDs and attending an auto show. #Person1# will host a friend gathering in Toronto. #Person2# thanks them both and says goodbye.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Family Toronto/Kingston aunt visit correct; home/DVDs/car show partial without Thanksgiving and possibility. Hosting instead of meeting college friends and thanking both invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "cdf9c2d7e8f40f11": {
+    "source_id": "dev_182",
+    "prediction": "#Person2#'s parents allow her to stay out until 11:00 on weekends but not on weekdays. #Person2# wants to go on holiday with her boyfriend but her parents say she has to wait till she is 17 years old.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct weekend11 and holiday-until17 restriction; not-on-weekdays can mean not until11 rather than total ban. Weekday9:30 and allowance omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "ceebeab197bbe55a": {
+    "source_id": "dev_366",
+    "prediction": "#Person1# invites #Person2# to her party on Saturday night. #Person2# says she'll go. #Person1# asks #Person2# to bring some fold-up chairs because not everyone can sit down. #Person2# agrees to bring them.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Saturday accepted party and chair request/agreement correct; housewarming/pickup omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "d46fae227662cb7e": {
+    "source_id": "dev_332",
+    "prediction": "Barbara tells #Person1# that she has just returned from her trip to Milan and Florence. She says she hasn't gone to Rome yet because the cars are in the car park. #Person1# asks if Barbara has any luggage and Barbara shows #Person1# some shoes.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct Barbara trip and shoes topic partly; invents Florence, Rome/car-park causation and showing shoes. Missing tiredness, heavy suitcase/twenty and Rod history.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "d5901cbedf63c494": {
+    "source_id": "dev_35",
+    "prediction": "#Person1# invites #Person2# on a 2-hour hike starting from sea level with stops to observe nature. #Person2# agrees but energized after yoga, while #Person1# emphasizes enjoying the journey and avoiding danger like snakes.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Two-hour sea-level hike without hills, yoga energy without one-hour/racing and nature intention partial. Snake caution retained but replaces reassuring inclusive message with danger avoidance; Person2 alarm absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "d64afca4a470ee37": {
+    "source_id": "dev_54",
+    "prediction": "#Person2#'ll ship the goods before October and #Person1#'ll accept this plan.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct pre-October shipment and buyer acceptance broadly; omits season, initial delay and September20 date.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "d78e795282673a59": {
+    "source_id": "dev_300",
+    "prediction": "#Person2# and #Person1# discuss their planned route across Canada, starting with biking from Vancouver to Winnipeg via Alberta and Ontario before stopping in Quebec. Despite its length, they find the journey exciting rather than daunting.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Vancouver\u2013Quebec cycling plan correct; Winnipeg but Toronto omitted. Length noted without Person1 attribution; Ontario before Winnipeg and shared emotional assessment unsupported.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "d7c687a66ebc1729": {
+    "source_id": "dev_440",
+    "prediction": "Susan has been diagnosed with stomach cancer. #Person2# expresses shock at this news. #Person1# describes seeing her hospitalized after receiving chemotherapy that caused extensive hair loss.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Hair-loss treatment explanation assigned to Person1 rather than Person2. Cancer retained; visit without Person1 surprise partial, hair-loss cause with wrong speaker partial.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "daf405e6c2da9fb2": {
+    "source_id": "dev_128",
+    "prediction": "#Person1# expresses enthusiasm for the house\u2019s exterior and interior features, including new window treatments, flooring, and a wine storage area. #Person2# highlights the bedrooms and bathrooms as particularly appealing. They agree on the overall aesthetic appeal of the home and decide to document their impressions with photos.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "House enthusiasm, new furnishings and room highlighting retained; shared photo plan lacks specific Person2 suggestion attribution but compatible with inclusive let us proposal.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "def49433f7768f02": {
+    "source_id": "dev_462",
+    "prediction": "#Person2# tells #Person1# that \"Espresso\" is not an Italian word but means \"pressed\".",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Person2 pressing explanation broadly retained; invents explicit denial of Italian origin. Espresso gift and Person1 questioning omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "df7b0658428bd895": {
+    "source_id": "dev_346",
+    "prediction": "#Person1# wants to buy an orange and blue fish but #Person2# suggests getting a tank instead because fish can't get enough air in a small round bottle. #Person2# thinks keeping fish needs a lot of money so they check the price first. #Person2# tells #Person1# to put some rocks and underwater plants in the tank.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Transfers expense concern from buyer to adviser and turns price-check advice into completed joint check. Correct tank-air and rocks/plants advice, fish purchase plan partly.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "df8af78024d97f8d": {
+    "source_id": "dev_7",
+    "prediction": "Karen mentions spending the weekend at the beach with her parents' friends after being sunburned. She ran on sand, played volleyball, and swam only to be chilled by the cold water. #Person1# wishes she could take a break from studying.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Beach with parents friends correct. Jog/volleyball retained but swimming contradicts knee-deep wading; sunburn invented. Similar-break wish partial without library exchange.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e28aa676b829947c": {
+    "source_id": "dev_279",
+    "prediction": "#Person1# thinks #Person2#'s soup tastes terrible but #Person2# tells her to stop being dramatic. #Person1# says she might run away after getting back from the doctor's.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct soup complainant and admonition; changes running away before doctor/gargling into after doctor. Finish-soup and gargle instructions omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e2cb2d76b40eec88": {
+    "source_id": "dev_130",
+    "prediction": "#Person2# tells #Person1# someone stole her gold necklace. #Person1# asks #Person2# to come to his office and ask her to describe the theft. #Person2# says she remembers locking the door but thinks it was one of the maid's fault. #Person1# suggests sending another maid to check the room. #Person2# wants to talk to the general manager directly. #Person1# tells #Person2# they don't know the general manager and suggest asking the assistant manager instead.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2",
+      "F4"
+    ],
+    "other_factual_error": true,
+    "rationale": "Correct guest loss/maid suspicion, proposed search and manager escalation; falsely says employee does not know general manager rather than out of town. Police/liability omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e3c4986f08fbe693": {
+    "source_id": "dev_99",
+    "prediction": "#Person1# agrees with #Person2# about not allowing smoking or cats upstairs, but allows nail-sized decorations, closes windows when going out, puts kettles on floors instead of tables, and says they will follow instructions.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Permission for nails assigned to Person1 rather than Person2. Cat/smoking rules partial without wall prohibition; nail-size decorations inaccurate and completed compliance/table alternative invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e57061ffb11d8141": {
+    "source_id": "dev_375",
+    "prediction": "#Person1# wants to travel to China but cannot find a cheap flight. #Person2# suggests using the internet, which #Person1# does not know how to use. #Person2# recommends Yahoo! Travel with over a billion options. #Person1# agrees to ask #Person2# for help finding a ticket. #Person2# asks if #Person1# has ever used the internet before. #Person1# says no and that she lives in the \"Stone Age.\" #Person2# tells her she doesn\u2019t need to be rude. #Person1# thanks #Person2# and promises to check out the site. #Person2# thanks her and gives permission for #Person1# to also search for a ticket.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F1",
+      "F2"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "StoneAge remark and rudeness objection reversed; child permission/thanks invented and internet ignorance overstated. China price problem/Yahoo advice correct, own search retained but offering child ticket distorted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e5a38024c6fb5eee": {
+    "source_id": "dev_292",
+    "prediction": "#Person1# complains about her appearance in an old-fashioned style shirt, which #Person2# thinks is too big for her. They decide to leave together because she wants clothes that don\u2019t make her look silly.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Bad shirt appearance/style and leaving preference retained without modern store. Person2 too-big opinion invented, actual teasing absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e6b1f6c246a18bf1": {
+    "source_id": "dev_10",
+    "prediction": "#Person1# tells #Person2# she wants to leave her family but #Person2# thinks it's good for her.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Leaving-family wish and listener agreement partly retained; overprotection/mother/dissatisfaction and initial envy omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e96b834e60337fa2": {
+    "source_id": "dev_303",
+    "prediction": "#Person1# has seasonal allergies causing frequent sneezing, runny nose, sore throat, and watery eyes. #Person2# suffers from an allergy to alcohol which causes facial flushing, eye irritation, and itching. Both describe their reactions vividly.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Spring symptoms largely retained but sore substitutes itchy throat. Alcohol redness/itching retained without no seasonal allergies; continued drinking omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e9bfb6b773e9ba9d": {
+    "source_id": "dev_11",
+    "prediction": "#Person1# appreciates Hong Kong's vibrant nightlife and colorful ads but finds excessive spending on advertising wasteful. #Person2# agrees, noting that without advertising, businesses wouldn\u2019t reach consumers, while annoyance from leaflets and store broadcasts bothers both. Both prefer humor over aggressive marketing tactics.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Colorful-ad appreciation transferred to Person1; shared broadcasts correctly stated. Price alternative omitted and teacher-style product-awareness role retained.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "e9f7262a84529092": {
+    "source_id": "dev_372",
+    "prediction": "#Person2#'s English is fluent but she has taken TOEFL and GRE. #Person2# thinks her English is good enough for office work.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct fluency/exams/office confidence; only-language, translation/training and Korean firm omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "eab7cc5152482fbe": {
+    "source_id": "dev_456",
+    "prediction": "Taiwan is colder than #Person1#'s home. #Person1# should buy some warm clothes for winter. The temperature is around 5 degrees Celsius today.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct cold climate and warm-clothes advice; first real winter, usual warmth and explicit adviser omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "ebb5d7b3c91835c9": {
+    "source_id": "dev_396",
+    "prediction": "#Person2#, who traveled with his family for a weekend getaway, describes their journey via car, noting they needed extra space due to luggage and occasional solitude. They arrived at a spacious lakehouse where accommodations were plentiful, though getting groceries required cycling over 30 miles.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Space concern and plentiful rooms correct; family lakeside/car and distant-shop cycling partial without roles. Weekend and30mile distance invented.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f0db874f7bb208a2": {
+    "source_id": "dev_224",
+    "prediction": "#Person1# pays #Person2#, who hands back a receipt and a certificate for reimbursement. #Person1# has private insurance; #Person2# warns against missing paperwork.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Payment without doctor/medicine details, private insurance without work distinction partial. Reimbursement documents and keep-paperwork warning correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f18c1c9f45566925": {
+    "source_id": "dev_474",
+    "prediction": "#Person1# asks #Person2# to look at their laptop. #Person2# confirms it\u2019s the correct model. #Person1# expresses surprise about its specifications. #Person2# explains it\u2019s a high-end machine with many features including a large display, powerful components, and multiple ports. #Person1# asks how much it costs; #Person2# reveals it\u2019s currently discounted from $2, 980 to $2, 699.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Inspection request reversed into asking salesperson to look; model confirmation also assigned to salesperson instead of customer. Impressed specs and exact prices retained without deadline.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f198fda2e70a8dc1": {
+    "source_id": "dev_34",
+    "prediction": "John Keat calls #Person1#'s office because he wants to see the doctor but he doesn't know how to get to the hospital. He tells #Person1# about his problem - ringing in his ears. #Person1# suggests he should go to the hospital tomorrow morning.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "John ear-ringing visit and tomorrow morning advice partly correct; invents inability to find hospital, omits pain/persistence, ten/reason and precautions/passport.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f2c4a02a5cacf4c6": {
+    "source_id": "dev_71",
+    "prediction": "Mr. Wang is grateful for #Person1#'s visit to China. #Person1# thinks they can make progress with Mr. Wang. They both wish to meet again in the future.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct Wang grateful host, Person1 business progress and shared future meetings; actual transaction promise/reply partial, departing visitor praise/check-in assistance omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f2cacede67da2c86": {
+    "source_id": "dev_11",
+    "prediction": "#Person1# thinks Hong Kong's advertisements make the city feel lively while #Person2# likes the colorful ads. #Person1# thinks companies shouldn't spend so much money on advertising because it annoys her. #Person2# agrees with #Person1# but she doesn't like it when people try to give her leaflets. #Person2# likes the way that advertising agencies use comedy in their campaigns.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Transfers lively-city appraisal from Person2 to Person1. Correct expense criticism, colorful ads, leaflet dislike and comedy; essential lower-price/product-awareness/broadcast details omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f303b07b7387648c": {
+    "source_id": "dev_105",
+    "prediction": "#Person2# was supposed to go on a date with #Person1#, but but #Person1#\u2019s friend #Linda# cancelled it and #Person2# couldn\u2019t contact #Linda#. #Person2# tried calling #Linda# this morning but she hung up. #Person2# thinks #Linda# might be walking away from them. #Person1# encourages #Person2# to look on the bright side and try to arrange another date. #Person2# thanks #Person1# for their help.",
+    "attribution": "clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Date partner falsely Person1 and Linda made Person1 friend. Missed date changed cancellation, hangup retained; advice correct but agreement only thanks. Failed contact claim conflicts with actual answered hangup.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f3341e4e3a9747dc": {
+    "source_id": "dev_325",
+    "prediction": "#Person2#, who has just joined #Person1#'s bus tour group, complains about an extra hour's delay and fewer sights than promised. #Person1# apologizes but promises to investigate.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Tour complaint retained but shortened trip reversed into delay, fewer sights not stated. Apology/investigation correct without waiting request.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f3ab8ade08e354e6": {
+    "source_id": "dev_320",
+    "prediction": "#Person1# asks if #RoomService#, who says they\u2019re busy and will need another 15 minutes. #Person1# agrees but has no other option.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Busy service/15min and reluctant acceptance correct; apology and prior one-hour complaint absent. RoomService label understandable as staff role, not format failure.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f48c5847cc7a34ec": {
+    "source_id": "dev_420",
+    "prediction": "#Person2# tells #Person1# that she wants to sleep because her roommates keep watching Korean soap operas until midnight. #Person1# suggests telling her roommate(s) directly or making an agreement about turning off the TV. #Person2# thinks living in a dorm requires learning to be considerate of others.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2"
+    ],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": false,
+    "rationale": "Late TV/sleep and direct discussion/quiet agreement correct, consideration; hesitation/private-room history omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f5653a0a6beda102": {
+    "source_id": "dev_412",
+    "prediction": "#Person1# asks #Person2# if the game has started but #Person2# says yes. #Person1# thinks #Person2#'s ref is wrong because #Person2#'s team lost. #Person1# tells #Person2# to stop calling fouls for #Person2#'s teammate. #Person2# thinks #Person2#'s ref should have seen the travel. #Person1# wants to go out for a beer.",
+    "attribution": "clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Invented team loss, teammate and Person2 calling fouls; started game, shared ref objection and Person1 beer partly retained, Bulls/free throw/quarter timing omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f587eef308f1e7ab": {
+    "source_id": "dev_474",
+    "prediction": "#Person1# wants to borrow #Person2#'s laptop. #Person2# tells #Person1# about its features and says it's on sale.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Laptop/features/sale only partly retained; borrow misstates inspection purchase context, specifics/prices/deadline/impressed response omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f599868bfe46f9a5": {
+    "source_id": "dev_482",
+    "prediction": "#Person2#, a new member at the gym, expresses his desire to emulate Bruce Lee and asks for advice on fitness. #Person1#, an older employee, advises him to start by exercising regularly and changing into proper attire before using the facilities. When asked if he has any other items, #Person2# reveals he doesn\u2019t own jeans, which surprises #Person1#. After leaving, #Person2# decides to return home instead.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "BruceLee goal, clothing advice and home decision partial. New member instead of mother card, older employee, regular exercise and lacking jeans contradict/extend source; treadmill/rope and jeans ban absent.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f6bdb53f2f650b3e": {
+    "source_id": "dev_329",
+    "prediction": "#Person1# agrees to the trial order but insists on separate payment terms; #Person2# counters with immediate repeat orders if products run out.",
+    "attribution": "no_clear_error",
+    "full_facts": [],
+    "partial_facts": [
+      "F1",
+      "F3"
+    ],
+    "other_factual_error": true,
+    "rationale": "Trial order and repeat-order promise partial; two-month pay/return and shipping objection absent. Changed terms attached to initial order and promise follows acceptance rather than prompting it.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "f91489e3d016c86c": {
+    "source_id": "dev_49",
+    "prediction": "#Person2#, who struggles with learning English due to boredom and dislike of workbook lessons, agrees to watch YouTube videos featuring various English accents as part of a special project. #Person1# explains that while it may seem challenging, the activity aims to increase interest and prepare a detailed essay and presentation. #Person2# eagerly accepts, looking forward to the opportunity.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F2",
+      "F3"
+    ],
+    "partial_facts": [
+      "F1"
+    ],
+    "other_factual_error": false,
+    "rationale": "Boring workbook without childish detail partial; assigned accents videos, essay/presentation and enthusiasm correct.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "fc11a783e1eed150": {
+    "source_id": "dev_272",
+    "prediction": "#Person1# asks #Person2# for help with taking the bus to the railway station. #Person2# tells #Person1# to take the No. 16 bus but says the No. 2 bus also goes to the railway station. #Person2# tells #Person1# where to find the bus stop.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F1",
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": false,
+    "rationale": "Correct traveler, two bus options and stop directions; wait objection omitted.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  },
+  "fc2b69cb5e457c57": {
+    "source_id": "dev_342",
+    "prediction": "#Person2#, who orders at a restaurant, asks about the menu and selects a steak and fish dish. #Person1# recommends the sole but offers no coleslaw. #Person2# requests a mixed salad and drinks, which #Person1# provides. #Person2# chooses a Chablis 99 from the wine list.",
+    "attribution": "no_clear_error",
+    "full_facts": [
+      "F3"
+    ],
+    "partial_facts": [
+      "F2"
+    ],
+    "other_factual_error": true,
+    "rationale": "Steak/fish and sole recommendation retained without unavailable-trout substitution; starters absent. Salad after no coleslaw/Chablis correct; provided drinks/food asserted beyond order.",
+    "reviewer": "Source-grounded assistant, candidate labels omitted from review packet"
+  }
+}

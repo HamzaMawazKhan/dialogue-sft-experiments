@@ -1,0 +1,3565 @@
+{
+  "source": "Completed v5 comparison; validation only",
+  "training": {
+    "original-v4": {
+      "initial_validation_loss": 1.6122190952301025,
+      "logs": [
+        {
+          "loss": 1.3333,
+          "grad_norm": 2.7555935382843018,
+          "learning_rate": 5e-05,
+          "epoch": 0.04,
+          "step": 1
+        },
+        {
+          "loss": 1.3734,
+          "grad_norm": 2.6673431396484375,
+          "learning_rate": 4.995066821070679e-05,
+          "epoch": 0.08,
+          "step": 2
+        },
+        {
+          "loss": 1.3497,
+          "grad_norm": 2.9731853008270264,
+          "learning_rate": 4.980286753286195e-05,
+          "epoch": 0.12,
+          "step": 3
+        },
+        {
+          "loss": 1.1899,
+          "grad_norm": 1.3609130382537842,
+          "learning_rate": 4.9557181268217227e-05,
+          "epoch": 0.16,
+          "step": 4
+        },
+        {
+          "loss": 1.2738,
+          "grad_norm": 0.9029144644737244,
+          "learning_rate": 4.9214579028215776e-05,
+          "epoch": 0.2,
+          "step": 5
+        },
+        {
+          "eval_loss": 1.2491700649261475,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 3.1468,
+          "eval_samples_per_second": 6.356,
+          "eval_steps_per_second": 6.356,
+          "epoch": 0.2,
+          "step": 5
+        },
+        {
+          "loss": 1.297,
+          "grad_norm": 0.8952929377555847,
+          "learning_rate": 4.877641290737884e-05,
+          "epoch": 0.24,
+          "step": 6
+        },
+        {
+          "loss": 1.1568,
+          "grad_norm": 0.8481894135475159,
+          "learning_rate": 4.8244412147206284e-05,
+          "epoch": 0.28,
+          "step": 7
+        },
+        {
+          "loss": 1.1535,
+          "grad_norm": 0.9383622407913208,
+          "learning_rate": 4.762067631165049e-05,
+          "epoch": 0.32,
+          "step": 8
+        },
+        {
+          "loss": 1.2269,
+          "grad_norm": 1.0719541311264038,
+          "learning_rate": 4.690766700109659e-05,
+          "epoch": 0.36,
+          "step": 9
+        },
+        {
+          "loss": 1.1501,
+          "grad_norm": 0.9340498447418213,
+          "learning_rate": 4.610819813755038e-05,
+          "epoch": 0.4,
+          "step": 10
+        },
+        {
+          "eval_loss": 1.1739741563796997,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 3.5388,
+          "eval_samples_per_second": 5.652,
+          "eval_steps_per_second": 5.652,
+          "epoch": 0.4,
+          "step": 10
+        },
+        {
+          "loss": 1.0934,
+          "grad_norm": 0.8769000172615051,
+          "learning_rate": 4.522542485937369e-05,
+          "epoch": 0.44,
+          "step": 11
+        },
+        {
+          "loss": 1.0867,
+          "grad_norm": 0.7860223054885864,
+          "learning_rate": 4.426283106939474e-05,
+          "epoch": 0.48,
+          "step": 12
+        },
+        {
+          "loss": 1.0841,
+          "grad_norm": 1.0185664892196655,
+          "learning_rate": 4.3224215685535294e-05,
+          "epoch": 0.52,
+          "step": 13
+        },
+        {
+          "loss": 1.1183,
+          "grad_norm": 0.9102447628974915,
+          "learning_rate": 4.211367764821722e-05,
+          "epoch": 0.56,
+          "step": 14
+        },
+        {
+          "loss": 1.2095,
+          "grad_norm": 0.953508734703064,
+          "learning_rate": 4.093559974371725e-05,
+          "epoch": 0.6,
+          "step": 15
+        },
+        {
+          "eval_loss": 1.1267483234405518,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 3.4341,
+          "eval_samples_per_second": 5.824,
+          "eval_steps_per_second": 5.824,
+          "epoch": 0.6,
+          "step": 15
+        },
+        {
+          "loss": 1.0141,
+          "grad_norm": 0.7736605405807495,
+          "learning_rate": 3.969463130731183e-05,
+          "epoch": 0.64,
+          "step": 16
+        },
+        {
+          "loss": 1.0197,
+          "grad_norm": 0.8938773274421692,
+          "learning_rate": 3.8395669874474915e-05,
+          "epoch": 0.68,
+          "step": 17
+        },
+        {
+          "loss": 0.9763,
+          "grad_norm": 0.8324043154716492,
+          "learning_rate": 3.704384185254288e-05,
+          "epoch": 0.72,
+          "step": 18
+        },
+        {
+          "loss": 1.0078,
+          "grad_norm": 0.8349106311798096,
+          "learning_rate": 3.564448228912682e-05,
+          "epoch": 0.76,
+          "step": 19
+        },
+        {
+          "loss": 1.1671,
+          "grad_norm": 0.9158733487129211,
+          "learning_rate": 3.4203113817116957e-05,
+          "epoch": 0.8,
+          "step": 20
+        },
+        {
+          "eval_loss": 1.1053072214126587,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 3.1164,
+          "eval_samples_per_second": 6.418,
+          "eval_steps_per_second": 6.418,
+          "epoch": 0.8,
+          "step": 20
+        },
+        {
+          "loss": 0.9527,
+          "grad_norm": 0.7577550411224365,
+          "learning_rate": 3.272542485937369e-05,
+          "epoch": 0.84,
+          "step": 21
+        },
+        {
+          "loss": 1.2102,
+          "grad_norm": 1.0168060064315796,
+          "learning_rate": 3.121724717912138e-05,
+          "epoch": 0.88,
+          "step": 22
+        },
+        {
+          "loss": 1.0294,
+          "grad_norm": 0.8134022355079651,
+          "learning_rate": 2.9684532864643122e-05,
+          "epoch": 0.92,
+          "step": 23
+        },
+        {
+          "loss": 1.2711,
+          "grad_norm": 1.022396445274353,
+          "learning_rate": 2.8133330839107608e-05,
+          "epoch": 0.96,
+          "step": 24
+        },
+        {
+          "loss": 1.063,
+          "grad_norm": 0.7639498710632324,
+          "learning_rate": 2.656976298823284e-05,
+          "epoch": 1.0,
+          "step": 25
+        },
+        {
+          "eval_loss": 1.0945684909820557,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 2.9067,
+          "eval_samples_per_second": 6.881,
+          "eval_steps_per_second": 6.881,
+          "epoch": 1.0,
+          "step": 25
+        },
+        {
+          "loss": 0.9073,
+          "grad_norm": 0.7630726099014282,
+          "learning_rate": 2.5e-05,
+          "epoch": 1.04,
+          "step": 26
+        },
+        {
+          "loss": 0.9703,
+          "grad_norm": 0.8877524137496948,
+          "learning_rate": 2.3430237011767167e-05,
+          "epoch": 1.08,
+          "step": 27
+        },
+        {
+          "loss": 1.0068,
+          "grad_norm": 0.741617739200592,
+          "learning_rate": 2.186666916089239e-05,
+          "epoch": 1.12,
+          "step": 28
+        },
+        {
+          "loss": 0.9155,
+          "grad_norm": 0.786187469959259,
+          "learning_rate": 2.031546713535688e-05,
+          "epoch": 1.16,
+          "step": 29
+        },
+        {
+          "loss": 0.9648,
+          "grad_norm": 0.7413458228111267,
+          "learning_rate": 1.8782752820878634e-05,
+          "epoch": 1.2,
+          "step": 30
+        },
+        {
+          "eval_loss": 1.0889270305633545,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 2.9883,
+          "eval_samples_per_second": 6.693,
+          "eval_steps_per_second": 6.693,
+          "epoch": 1.2,
+          "step": 30
+        },
+        {
+          "loss": 0.981,
+          "grad_norm": 0.8036490082740784,
+          "learning_rate": 1.7274575140626318e-05,
+          "epoch": 1.24,
+          "step": 31
+        },
+        {
+          "loss": 1.0178,
+          "grad_norm": 0.8465452790260315,
+          "learning_rate": 1.5796886182883053e-05,
+          "epoch": 1.28,
+          "step": 32
+        },
+        {
+          "loss": 0.9981,
+          "grad_norm": 0.7707687616348267,
+          "learning_rate": 1.4355517710873184e-05,
+          "epoch": 1.32,
+          "step": 33
+        },
+        {
+          "loss": 1.0376,
+          "grad_norm": 0.8346173763275146,
+          "learning_rate": 1.2956158147457115e-05,
+          "epoch": 1.3599999999999999,
+          "step": 34
+        },
+        {
+          "loss": 1.0758,
+          "grad_norm": 0.8265366554260254,
+          "learning_rate": 1.1604330125525079e-05,
+          "epoch": 1.4,
+          "step": 35
+        },
+        {
+          "eval_loss": 1.0809255838394165,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 3.239,
+          "eval_samples_per_second": 6.175,
+          "eval_steps_per_second": 6.175,
+          "epoch": 1.4,
+          "step": 35
+        },
+        {
+          "loss": 1.1045,
+          "grad_norm": 0.805204451084137,
+          "learning_rate": 1.0305368692688174e-05,
+          "epoch": 1.44,
+          "step": 36
+        },
+        {
+          "loss": 0.922,
+          "grad_norm": 0.7851575613021851,
+          "learning_rate": 9.064400256282757e-06,
+          "epoch": 1.48,
+          "step": 37
+        },
+        {
+          "loss": 1.003,
+          "grad_norm": 0.8935747742652893,
+          "learning_rate": 7.886322351782783e-06,
+          "epoch": 1.52,
+          "step": 38
+        },
+        {
+          "loss": 0.8627,
+          "grad_norm": 0.7676398754119873,
+          "learning_rate": 6.775784314464717e-06,
+          "epoch": 1.56,
+          "step": 39
+        },
+        {
+          "loss": 0.9805,
+          "grad_norm": 0.828895092010498,
+          "learning_rate": 5.737168930605272e-06,
+          "epoch": 1.6,
+          "step": 40
+        },
+        {
+          "eval_loss": 1.0752160549163818,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 3.2781,
+          "eval_samples_per_second": 6.101,
+          "eval_steps_per_second": 6.101,
+          "epoch": 1.6,
+          "step": 40
+        },
+        {
+          "loss": 0.8979,
+          "grad_norm": 0.7198857069015503,
+          "learning_rate": 4.7745751406263165e-06,
+          "epoch": 1.6400000000000001,
+          "step": 41
+        },
+        {
+          "loss": 1.0072,
+          "grad_norm": 0.8622681498527527,
+          "learning_rate": 3.891801862449629e-06,
+          "epoch": 1.6800000000000002,
+          "step": 42
+        },
+        {
+          "loss": 0.8824,
+          "grad_norm": 0.8388046026229858,
+          "learning_rate": 3.092332998903416e-06,
+          "epoch": 1.72,
+          "step": 43
+        },
+        {
+          "loss": 1.0095,
+          "grad_norm": 0.7481260895729065,
+          "learning_rate": 2.379323688349516e-06,
+          "epoch": 1.76,
+          "step": 44
+        },
+        {
+          "loss": 1.0153,
+          "grad_norm": 0.8090072274208069,
+          "learning_rate": 1.7555878527937164e-06,
+          "epoch": 1.8,
+          "step": 45
+        },
+        {
+          "eval_loss": 1.0741677284240723,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 3.6932,
+          "eval_samples_per_second": 5.415,
+          "eval_steps_per_second": 5.415,
+          "epoch": 1.8,
+          "step": 45
+        },
+        {
+          "loss": 0.9612,
+          "grad_norm": 0.8215841054916382,
+          "learning_rate": 1.2235870926211619e-06,
+          "epoch": 1.8399999999999999,
+          "step": 46
+        },
+        {
+          "loss": 0.899,
+          "grad_norm": 0.9428209662437439,
+          "learning_rate": 7.854209717842231e-07,
+          "epoch": 1.88,
+          "step": 47
+        },
+        {
+          "loss": 1.0388,
+          "grad_norm": 0.8485227823257446,
+          "learning_rate": 4.4281873178278475e-07,
+          "epoch": 1.92,
+          "step": 48
+        },
+        {
+          "loss": 1.0262,
+          "grad_norm": 0.8011150360107422,
+          "learning_rate": 1.9713246713805588e-07,
+          "epoch": 1.96,
+          "step": 49
+        },
+        {
+          "loss": 1.0158,
+          "grad_norm": 0.7823252081871033,
+          "learning_rate": 4.9331789293211026e-08,
+          "epoch": 2.0,
+          "step": 50
+        },
+        {
+          "eval_loss": 1.0734314918518066,
+          "eval_model_preparation_time": 0.0073,
+          "eval_runtime": 2.8716,
+          "eval_samples_per_second": 6.965,
+          "eval_steps_per_second": 6.965,
+          "epoch": 2.0,
+          "step": 50
+        },
+        {
+          "train_runtime": 447.8742,
+          "train_samples_per_second": 1.786,
+          "train_steps_per_second": 0.112,
+          "total_flos": 2234625424711680.0,
+          "train_loss": 1.0661801147460936,
+          "epoch": 2.0,
+          "step": 50
+        }
+      ],
+      "settings": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "seed": 42,
+        "updates": 50,
+        "eval_steps": 5,
+        "learning_rate": 5e-05,
+        "rank": 16,
+        "alpha": 32,
+        "dropout": 0.05,
+        "batch_size": 1,
+        "accumulation_steps": 16,
+        "max_length": 2048,
+        "summary_generation_cap": 256,
+        "grounding_generation_cap": 512,
+        "condition": "original-v4",
+        "attention_backend": "eager",
+        "train_sha256": "d7b998b767a90aac2f7f82d14b11ede955606a4baab24e73f4acb44701fd5f3b",
+        "development_sha256": "d7b31a7decab8f9db4a6bb537fd456dc3f9303b7cd120506efa33050328262d3",
+        "selection": "Generated-summary attribution-error-free coverage on validation; loss diagnostic only.",
+        "data_intervention": "200 sources, 400 paired speaker-label views; original targets",
+        "data_protocol_sha256": "d352d117befba82494900638eccf314081937c90a42ea978bfe8ee91c7877e1f"
+      }
+    },
+    "curated-v5": {
+      "initial_validation_loss": 1.6122190952301025,
+      "logs": [
+        {
+          "loss": 1.9346,
+          "grad_norm": 2.27097749710083,
+          "learning_rate": 5e-05,
+          "epoch": 0.04,
+          "step": 1
+        },
+        {
+          "loss": 2.1284,
+          "grad_norm": 2.271791458129883,
+          "learning_rate": 4.995066821070679e-05,
+          "epoch": 0.08,
+          "step": 2
+        },
+        {
+          "loss": 1.7883,
+          "grad_norm": 1.8757688999176025,
+          "learning_rate": 4.980286753286195e-05,
+          "epoch": 0.12,
+          "step": 3
+        },
+        {
+          "loss": 1.8295,
+          "grad_norm": 1.701624870300293,
+          "learning_rate": 4.9557181268217227e-05,
+          "epoch": 0.16,
+          "step": 4
+        },
+        {
+          "loss": 1.7632,
+          "grad_norm": 1.158488392829895,
+          "learning_rate": 4.9214579028215776e-05,
+          "epoch": 0.2,
+          "step": 5
+        },
+        {
+          "eval_loss": 1.344233751296997,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 2.8171,
+          "eval_samples_per_second": 7.1,
+          "eval_steps_per_second": 7.1,
+          "epoch": 0.2,
+          "step": 5
+        },
+        {
+          "loss": 1.7937,
+          "grad_norm": 1.416953682899475,
+          "learning_rate": 4.877641290737884e-05,
+          "epoch": 0.24,
+          "step": 6
+        },
+        {
+          "loss": 1.7155,
+          "grad_norm": 1.4493587017059326,
+          "learning_rate": 4.8244412147206284e-05,
+          "epoch": 0.28,
+          "step": 7
+        },
+        {
+          "loss": 1.6537,
+          "grad_norm": 1.152679443359375,
+          "learning_rate": 4.762067631165049e-05,
+          "epoch": 0.32,
+          "step": 8
+        },
+        {
+          "loss": 1.6222,
+          "grad_norm": 1.1830090284347534,
+          "learning_rate": 4.690766700109659e-05,
+          "epoch": 0.36,
+          "step": 9
+        },
+        {
+          "loss": 1.4998,
+          "grad_norm": 1.2076495885849,
+          "learning_rate": 4.610819813755038e-05,
+          "epoch": 0.4,
+          "step": 10
+        },
+        {
+          "eval_loss": 1.4404157400131226,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 3.3258,
+          "eval_samples_per_second": 6.014,
+          "eval_steps_per_second": 6.014,
+          "epoch": 0.4,
+          "step": 10
+        },
+        {
+          "loss": 1.5607,
+          "grad_norm": 1.1882216930389404,
+          "learning_rate": 4.522542485937369e-05,
+          "epoch": 0.44,
+          "step": 11
+        },
+        {
+          "loss": 1.4934,
+          "grad_norm": 1.0369943380355835,
+          "learning_rate": 4.426283106939474e-05,
+          "epoch": 0.48,
+          "step": 12
+        },
+        {
+          "loss": 1.4472,
+          "grad_norm": 1.0289250612258911,
+          "learning_rate": 4.3224215685535294e-05,
+          "epoch": 0.52,
+          "step": 13
+        },
+        {
+          "loss": 1.5602,
+          "grad_norm": 0.9656543135643005,
+          "learning_rate": 4.211367764821722e-05,
+          "epoch": 0.56,
+          "step": 14
+        },
+        {
+          "loss": 1.5413,
+          "grad_norm": 1.0689866542816162,
+          "learning_rate": 4.093559974371725e-05,
+          "epoch": 0.6,
+          "step": 15
+        },
+        {
+          "eval_loss": 1.5783815383911133,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 2.97,
+          "eval_samples_per_second": 6.734,
+          "eval_steps_per_second": 6.734,
+          "epoch": 0.6,
+          "step": 15
+        },
+        {
+          "loss": 1.429,
+          "grad_norm": 1.0227320194244385,
+          "learning_rate": 3.969463130731183e-05,
+          "epoch": 0.64,
+          "step": 16
+        },
+        {
+          "loss": 1.4476,
+          "grad_norm": 0.8782712817192078,
+          "learning_rate": 3.8395669874474915e-05,
+          "epoch": 0.68,
+          "step": 17
+        },
+        {
+          "loss": 1.3606,
+          "grad_norm": 1.0290135145187378,
+          "learning_rate": 3.704384185254288e-05,
+          "epoch": 0.72,
+          "step": 18
+        },
+        {
+          "loss": 1.3641,
+          "grad_norm": 1.0857934951782227,
+          "learning_rate": 3.564448228912682e-05,
+          "epoch": 0.76,
+          "step": 19
+        },
+        {
+          "loss": 1.4776,
+          "grad_norm": 0.9610738754272461,
+          "learning_rate": 3.4203113817116957e-05,
+          "epoch": 0.8,
+          "step": 20
+        },
+        {
+          "eval_loss": 1.5682456493377686,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 3.0371,
+          "eval_samples_per_second": 6.585,
+          "eval_steps_per_second": 6.585,
+          "epoch": 0.8,
+          "step": 20
+        },
+        {
+          "loss": 1.4593,
+          "grad_norm": 0.9778686165809631,
+          "learning_rate": 3.272542485937369e-05,
+          "epoch": 0.84,
+          "step": 21
+        },
+        {
+          "loss": 1.5081,
+          "grad_norm": 1.0528181791305542,
+          "learning_rate": 3.121724717912138e-05,
+          "epoch": 0.88,
+          "step": 22
+        },
+        {
+          "loss": 1.486,
+          "grad_norm": 1.0919007062911987,
+          "learning_rate": 2.9684532864643122e-05,
+          "epoch": 0.92,
+          "step": 23
+        },
+        {
+          "loss": 1.3382,
+          "grad_norm": 1.040858507156372,
+          "learning_rate": 2.8133330839107608e-05,
+          "epoch": 0.96,
+          "step": 24
+        },
+        {
+          "loss": 1.3579,
+          "grad_norm": 0.8215112686157227,
+          "learning_rate": 2.656976298823284e-05,
+          "epoch": 1.0,
+          "step": 25
+        },
+        {
+          "eval_loss": 1.5776175260543823,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 2.8858,
+          "eval_samples_per_second": 6.93,
+          "eval_steps_per_second": 6.93,
+          "epoch": 1.0,
+          "step": 25
+        },
+        {
+          "loss": 1.4774,
+          "grad_norm": 1.0016847848892212,
+          "learning_rate": 2.5e-05,
+          "epoch": 1.04,
+          "step": 26
+        },
+        {
+          "loss": 1.3045,
+          "grad_norm": 0.8794423937797546,
+          "learning_rate": 2.3430237011767167e-05,
+          "epoch": 1.08,
+          "step": 27
+        },
+        {
+          "loss": 1.3516,
+          "grad_norm": 0.8134567737579346,
+          "learning_rate": 2.186666916089239e-05,
+          "epoch": 1.12,
+          "step": 28
+        },
+        {
+          "loss": 1.2791,
+          "grad_norm": 0.9537976980209351,
+          "learning_rate": 2.031546713535688e-05,
+          "epoch": 1.16,
+          "step": 29
+        },
+        {
+          "loss": 1.2373,
+          "grad_norm": 0.8770229816436768,
+          "learning_rate": 1.8782752820878634e-05,
+          "epoch": 1.2,
+          "step": 30
+        },
+        {
+          "eval_loss": 1.6414916515350342,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 3.0203,
+          "eval_samples_per_second": 6.622,
+          "eval_steps_per_second": 6.622,
+          "epoch": 1.2,
+          "step": 30
+        },
+        {
+          "loss": 1.3635,
+          "grad_norm": 0.957511305809021,
+          "learning_rate": 1.7274575140626318e-05,
+          "epoch": 1.24,
+          "step": 31
+        },
+        {
+          "loss": 1.4328,
+          "grad_norm": 0.9409927129745483,
+          "learning_rate": 1.5796886182883053e-05,
+          "epoch": 1.28,
+          "step": 32
+        },
+        {
+          "loss": 1.2744,
+          "grad_norm": 0.9201282262802124,
+          "learning_rate": 1.4355517710873184e-05,
+          "epoch": 1.32,
+          "step": 33
+        },
+        {
+          "loss": 1.3246,
+          "grad_norm": 0.8953040838241577,
+          "learning_rate": 1.2956158147457115e-05,
+          "epoch": 1.3599999999999999,
+          "step": 34
+        },
+        {
+          "loss": 1.4409,
+          "grad_norm": 0.9167293310165405,
+          "learning_rate": 1.1604330125525079e-05,
+          "epoch": 1.4,
+          "step": 35
+        },
+        {
+          "eval_loss": 1.7093183994293213,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 3.0341,
+          "eval_samples_per_second": 6.592,
+          "eval_steps_per_second": 6.592,
+          "epoch": 1.4,
+          "step": 35
+        },
+        {
+          "loss": 1.4558,
+          "grad_norm": 0.9380288124084473,
+          "learning_rate": 1.0305368692688174e-05,
+          "epoch": 1.44,
+          "step": 36
+        },
+        {
+          "loss": 1.3066,
+          "grad_norm": 1.0031179189682007,
+          "learning_rate": 9.064400256282757e-06,
+          "epoch": 1.48,
+          "step": 37
+        },
+        {
+          "loss": 1.3776,
+          "grad_norm": 0.9393718838691711,
+          "learning_rate": 7.886322351782783e-06,
+          "epoch": 1.52,
+          "step": 38
+        },
+        {
+          "loss": 1.2363,
+          "grad_norm": 0.922633707523346,
+          "learning_rate": 6.775784314464717e-06,
+          "epoch": 1.56,
+          "step": 39
+        },
+        {
+          "loss": 1.2598,
+          "grad_norm": 0.9573736786842346,
+          "learning_rate": 5.737168930605272e-06,
+          "epoch": 1.6,
+          "step": 40
+        },
+        {
+          "eval_loss": 1.7325700521469116,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 3.2066,
+          "eval_samples_per_second": 6.237,
+          "eval_steps_per_second": 6.237,
+          "epoch": 1.6,
+          "step": 40
+        },
+        {
+          "loss": 1.355,
+          "grad_norm": 0.9779799580574036,
+          "learning_rate": 4.7745751406263165e-06,
+          "epoch": 1.6400000000000001,
+          "step": 41
+        },
+        {
+          "loss": 1.3363,
+          "grad_norm": 0.9686048030853271,
+          "learning_rate": 3.891801862449629e-06,
+          "epoch": 1.6800000000000002,
+          "step": 42
+        },
+        {
+          "loss": 1.2655,
+          "grad_norm": 0.8366206288337708,
+          "learning_rate": 3.092332998903416e-06,
+          "epoch": 1.72,
+          "step": 43
+        },
+        {
+          "loss": 1.1915,
+          "grad_norm": 0.868505597114563,
+          "learning_rate": 2.379323688349516e-06,
+          "epoch": 1.76,
+          "step": 44
+        },
+        {
+          "loss": 1.286,
+          "grad_norm": 1.114175796508789,
+          "learning_rate": 1.7555878527937164e-06,
+          "epoch": 1.8,
+          "step": 45
+        },
+        {
+          "eval_loss": 1.7332227230072021,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 3.071,
+          "eval_samples_per_second": 6.513,
+          "eval_steps_per_second": 6.513,
+          "epoch": 1.8,
+          "step": 45
+        },
+        {
+          "loss": 1.2996,
+          "grad_norm": 1.066611886024475,
+          "learning_rate": 1.2235870926211619e-06,
+          "epoch": 1.8399999999999999,
+          "step": 46
+        },
+        {
+          "loss": 1.1918,
+          "grad_norm": 0.8468057513237,
+          "learning_rate": 7.854209717842231e-07,
+          "epoch": 1.88,
+          "step": 47
+        },
+        {
+          "loss": 1.3743,
+          "grad_norm": 0.9978583455085754,
+          "learning_rate": 4.4281873178278475e-07,
+          "epoch": 1.92,
+          "step": 48
+        },
+        {
+          "loss": 1.2319,
+          "grad_norm": 0.999554455280304,
+          "learning_rate": 1.9713246713805588e-07,
+          "epoch": 1.96,
+          "step": 49
+        },
+        {
+          "loss": 1.3785,
+          "grad_norm": 0.9019784331321716,
+          "learning_rate": 4.9331789293211026e-08,
+          "epoch": 2.0,
+          "step": 50
+        },
+        {
+          "eval_loss": 1.7398675680160522,
+          "eval_model_preparation_time": 0.0066,
+          "eval_runtime": 2.8464,
+          "eval_samples_per_second": 7.026,
+          "eval_steps_per_second": 7.026,
+          "epoch": 2.0,
+          "step": 50
+        },
+        {
+          "train_runtime": 439.8348,
+          "train_samples_per_second": 1.819,
+          "train_steps_per_second": 0.114,
+          "total_flos": 2311961897594880.0,
+          "train_loss": 1.4518525695800781,
+          "epoch": 2.0,
+          "step": 50
+        }
+      ],
+      "settings": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "seed": 42,
+        "updates": 50,
+        "eval_steps": 5,
+        "learning_rate": 5e-05,
+        "rank": 16,
+        "alpha": 32,
+        "dropout": 0.05,
+        "batch_size": 1,
+        "accumulation_steps": 16,
+        "max_length": 2048,
+        "summary_generation_cap": 256,
+        "grounding_generation_cap": 512,
+        "condition": "curated-v5",
+        "attention_backend": "eager",
+        "train_sha256": "e18b884ba04e0f84ed54f2574fa96025a2c029f5468372300f2278346a4c4793",
+        "development_sha256": "d7b31a7decab8f9db4a6bb537fd456dc3f9303b7cd120506efa33050328262d3",
+        "selection": "Generated-summary attribution-error-free coverage on validation; loss diagnostic only.",
+        "data_intervention": "200 source-reviewed fuller targets; 400 paired speaker-label views",
+        "data_protocol_sha256": "c4b1d03d69d18fbdd59551c667e2690a3817343903d3594646b7ac3940799718"
+      }
+    }
+  },
+  "screen": {
+    "original-v4": [
+      {
+        "id": "original-v4__s35",
+        "step": 35,
+        "n": 25,
+        "clear_error": 6,
+        "coverage": 0.445,
+        "error_free_coverage": 0.35999999999999993
+      },
+      {
+        "id": "original-v4__s25",
+        "step": 25,
+        "n": 25,
+        "clear_error": 7,
+        "coverage": 0.4650000000000001,
+        "error_free_coverage": 0.3549999999999999
+      },
+      {
+        "id": "original-v4__s20",
+        "step": 20,
+        "n": 25,
+        "clear_error": 6,
+        "coverage": 0.42499999999999993,
+        "error_free_coverage": 0.3549999999999999
+      },
+      {
+        "id": "original-v4__s45",
+        "step": 45,
+        "n": 25,
+        "clear_error": 5,
+        "coverage": 0.4266666666666666,
+        "error_free_coverage": 0.35333333333333333
+      },
+      {
+        "id": "original-v4__s30",
+        "step": 30,
+        "n": 25,
+        "clear_error": 7,
+        "coverage": 0.44666666666666655,
+        "error_free_coverage": 0.35
+      },
+      {
+        "id": "original-v4__s05",
+        "step": 5,
+        "n": 25,
+        "clear_error": 8,
+        "coverage": 0.46833333333333343,
+        "error_free_coverage": 0.3283333333333333
+      },
+      {
+        "id": "original-v4__s15",
+        "step": 15,
+        "n": 25,
+        "clear_error": 8,
+        "coverage": 0.365,
+        "error_free_coverage": 0.30166666666666664
+      },
+      {
+        "id": "original-v4__s40",
+        "step": 40,
+        "n": 25,
+        "clear_error": 10,
+        "coverage": 0.3883333333333333,
+        "error_free_coverage": 0.2733333333333333
+      },
+      {
+        "id": "original-v4__s10",
+        "step": 10,
+        "n": 25,
+        "clear_error": 10,
+        "coverage": 0.42499999999999993,
+        "error_free_coverage": 0.26
+      },
+      {
+        "id": "original-v4__s50",
+        "step": 50,
+        "n": 25,
+        "clear_error": 9,
+        "coverage": 0.395,
+        "error_free_coverage": 0.26
+      }
+    ],
+    "curated-v5": [
+      {
+        "id": "curated-v5__s15",
+        "step": 15,
+        "n": 25,
+        "clear_error": 9,
+        "coverage": 0.6383333333333333,
+        "error_free_coverage": 0.43666666666666665
+      },
+      {
+        "id": "curated-v5__s50",
+        "step": 50,
+        "n": 25,
+        "clear_error": 10,
+        "coverage": 0.6133333333333334,
+        "error_free_coverage": 0.40499999999999986
+      },
+      {
+        "id": "curated-v5__s40",
+        "step": 40,
+        "n": 25,
+        "clear_error": 11,
+        "coverage": 0.5883333333333333,
+        "error_free_coverage": 0.36666666666666664
+      },
+      {
+        "id": "curated-v5__s20",
+        "step": 20,
+        "n": 25,
+        "clear_error": 9,
+        "coverage": 0.5216666666666667,
+        "error_free_coverage": 0.3566666666666666
+      },
+      {
+        "id": "curated-v5__s45",
+        "step": 45,
+        "n": 25,
+        "clear_error": 12,
+        "coverage": 0.6116666666666667,
+        "error_free_coverage": 0.35333333333333333
+      },
+      {
+        "id": "curated-v5__s30",
+        "step": 30,
+        "n": 25,
+        "clear_error": 13,
+        "coverage": 0.6283333333333333,
+        "error_free_coverage": 0.33833333333333326
+      },
+      {
+        "id": "curated-v5__s10",
+        "step": 10,
+        "n": 25,
+        "clear_error": 13,
+        "coverage": 0.5883333333333334,
+        "error_free_coverage": 0.33
+      },
+      {
+        "id": "curated-v5__s25",
+        "step": 25,
+        "n": 25,
+        "clear_error": 12,
+        "coverage": 0.5783333333333334,
+        "error_free_coverage": 0.3283333333333333
+      },
+      {
+        "id": "curated-v5__s35",
+        "step": 35,
+        "n": 25,
+        "clear_error": 14,
+        "coverage": 0.5966666666666667,
+        "error_free_coverage": 0.30833333333333335
+      },
+      {
+        "id": "curated-v5__s05",
+        "step": 5,
+        "n": 25,
+        "clear_error": 9,
+        "coverage": 0.445,
+        "error_free_coverage": 0.3066666666666667
+      }
+    ]
+  },
+  "validation": {
+    "original-v4": {
+      "id": "original-v4__s25",
+      "step": 25,
+      "n": 100,
+      "clear_error": 20,
+      "coverage": 0.4745833333333333,
+      "error_free_coverage": 0.3995833333333334,
+      "other_factual_error": 43,
+      "cases": [
+        {
+          "source_id": "dev_426",
+          "review_id": "276e8818114680da",
+          "coverage": 0.25,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 46
+        },
+        {
+          "source_id": "dev_182",
+          "review_id": "cdf9c2d7e8f40f11",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 38
+        },
+        {
+          "source_id": "dev_346",
+          "review_id": "df7b0658428bd895",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 55
+        },
+        {
+          "source_id": "dev_429",
+          "review_id": "a214e000ea3d226d",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 33
+        },
+        {
+          "source_id": "dev_332",
+          "review_id": "d46fae227662cb7e",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 44
+        },
+        {
+          "source_id": "dev_38",
+          "review_id": "100cfb32c5c00f85",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 27
+        },
+        {
+          "source_id": "dev_240",
+          "review_id": "cbccf5ccc7349644",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 31
+        },
+        {
+          "source_id": "dev_456",
+          "review_id": "eab7cc5152482fbe",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 22
+        },
+        {
+          "source_id": "dev_226",
+          "review_id": "b132cc852f2578d7",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 53
+        },
+        {
+          "source_id": "dev_297",
+          "review_id": "2bec37b5d6c6364a",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 40
+        },
+        {
+          "source_id": "dev_244",
+          "review_id": "5b57bbcfa40af104",
+          "coverage": 0.625,
+          "error_free_coverage": 0.625,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 55
+        },
+        {
+          "source_id": "dev_11",
+          "review_id": "f2cacede67da2c86",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 58
+        },
+        {
+          "source_id": "dev_279",
+          "review_id": "e28aa676b829947c",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0.16666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_272",
+          "review_id": "fc11a783e1eed150",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 43
+        },
+        {
+          "source_id": "dev_499",
+          "review_id": "50ead8e589e14eaa",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 39
+        },
+        {
+          "source_id": "dev_134",
+          "review_id": "1f921682b9290c90",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_430",
+          "review_id": "bbb3dc9ed0d1d67d",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 13
+        },
+        {
+          "source_id": "dev_196",
+          "review_id": "8e8af42bfcca2b1d",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 30
+        },
+        {
+          "source_id": "dev_363",
+          "review_id": "76e7c2712aa4c052",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 49
+        },
+        {
+          "source_id": "dev_130",
+          "review_id": "e2cb2d76b40eec88",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 73
+        },
+        {
+          "source_id": "dev_76",
+          "review_id": "53645ee76b29987a",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 32
+        },
+        {
+          "source_id": "dev_485",
+          "review_id": "5135e1970d0af039",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 22
+        },
+        {
+          "source_id": "dev_54",
+          "review_id": "d64afca4a470ee37",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 11
+        },
+        {
+          "source_id": "dev_359",
+          "review_id": "59b0a237f4b832b7",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 43
+        },
+        {
+          "source_id": "dev_5",
+          "review_id": "2274aa724d54fc67",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_22",
+          "review_id": "72b063463097ff3a",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 19
+        },
+        {
+          "source_id": "dev_201",
+          "review_id": "39842a1078475393",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 48
+        },
+        {
+          "source_id": "dev_16",
+          "review_id": "8d7e702a10badb65",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 18
+        },
+        {
+          "source_id": "dev_314",
+          "review_id": "a3fecdbca7a647f3",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 32
+        },
+        {
+          "source_id": "dev_36",
+          "review_id": "30e1671a397b1c8f",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 27
+        },
+        {
+          "source_id": "dev_23",
+          "review_id": "61bc436b1a1fec98",
+          "coverage": 0.25,
+          "error_free_coverage": 0.25,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 9
+        },
+        {
+          "source_id": "dev_34",
+          "review_id": "f198fda2e70a8dc1",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 43
+        },
+        {
+          "source_id": "dev_128",
+          "review_id": "4ba1cf32841dd851",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 37
+        },
+        {
+          "source_id": "dev_194",
+          "review_id": "6785dae2d976e548",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 33
+        },
+        {
+          "source_id": "dev_110",
+          "review_id": "42fccc66cb24d837",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 27
+        },
+        {
+          "source_id": "dev_300",
+          "review_id": "09da91a675c9befb",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 38
+        },
+        {
+          "source_id": "dev_310",
+          "review_id": "7d469ae63ca5a48c",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 44
+        },
+        {
+          "source_id": "dev_440",
+          "review_id": "a4a2331bc4033452",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 20
+        },
+        {
+          "source_id": "dev_316",
+          "review_id": "b51e27be36eb1323",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_116",
+          "review_id": "c62cf7d94d9b865f",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 44
+        },
+        {
+          "source_id": "dev_105",
+          "review_id": "848f2a8789b01fcc",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 39
+        },
+        {
+          "source_id": "dev_195",
+          "review_id": "3329e777358c591b",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 35
+        },
+        {
+          "source_id": "dev_372",
+          "review_id": "e9f7262a84529092",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 21
+        },
+        {
+          "source_id": "dev_449",
+          "review_id": "c44254e170f8d627",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 37
+        },
+        {
+          "source_id": "dev_57",
+          "review_id": "7f498341ceca87af",
+          "coverage": 0.25,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 38
+        },
+        {
+          "source_id": "dev_320",
+          "review_id": "2d11cee410d30efc",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 23
+        },
+        {
+          "source_id": "dev_348",
+          "review_id": "beb1e0715c8f8815",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 37
+        },
+        {
+          "source_id": "dev_49",
+          "review_id": "ab6f3027c1053bba",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 29
+        },
+        {
+          "source_id": "dev_112",
+          "review_id": "124e3b9b8657508b",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 42
+        },
+        {
+          "source_id": "dev_224",
+          "review_id": "2ff74d9877c04ee2",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 39
+        },
+        {
+          "source_id": "dev_366",
+          "review_id": "ceebeab197bbe55a",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 32
+        },
+        {
+          "source_id": "dev_97",
+          "review_id": "c1fa64aeaf8c457b",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 35
+        },
+        {
+          "source_id": "dev_78",
+          "review_id": "7d7e7134dc64e7e8",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 35
+        },
+        {
+          "source_id": "dev_278",
+          "review_id": "b203786644f5c1e5",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 23
+        },
+        {
+          "source_id": "dev_123",
+          "review_id": "83c6daba890f9d23",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 32
+        },
+        {
+          "source_id": "dev_160",
+          "review_id": "47543484af611204",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 62
+        },
+        {
+          "source_id": "dev_487",
+          "review_id": "bd97a808d2158afc",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0.16666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 32
+        },
+        {
+          "source_id": "dev_114",
+          "review_id": "25c6a836824bbc6a",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 28
+        },
+        {
+          "source_id": "dev_200",
+          "review_id": "7aea6499b8ab16ee",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 47
+        },
+        {
+          "source_id": "dev_13",
+          "review_id": "a93eb50077f94625",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_99",
+          "review_id": "7fcc1ee7e0ff31d1",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 39
+        },
+        {
+          "source_id": "dev_220",
+          "review_id": "57e62a94a5c55754",
+          "coverage": 0.0,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 28
+        },
+        {
+          "source_id": "dev_74",
+          "review_id": "bacbea0d3d6b430a",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 22
+        },
+        {
+          "source_id": "dev_333",
+          "review_id": "893cfaba9687002a",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 60
+        },
+        {
+          "source_id": "dev_190",
+          "review_id": "068f1b10a2f7a1b5",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 22
+        },
+        {
+          "source_id": "dev_241",
+          "review_id": "615c72427bd0a245",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 35
+        },
+        {
+          "source_id": "dev_303",
+          "review_id": "a84434d190a8053f",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 29
+        },
+        {
+          "source_id": "dev_181",
+          "review_id": "931df4ed2b095eaa",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 57
+        },
+        {
+          "source_id": "dev_102",
+          "review_id": "bf3d1b4142f9abda",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 22
+        },
+        {
+          "source_id": "dev_462",
+          "review_id": "def49433f7768f02",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0.16666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 13
+        },
+        {
+          "source_id": "dev_15",
+          "review_id": "55b1cb370c5ba954",
+          "coverage": 1.0,
+          "error_free_coverage": 1.0,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 30
+        },
+        {
+          "source_id": "dev_442",
+          "review_id": "92cd063b54444d5c",
+          "coverage": 0.25,
+          "error_free_coverage": 0.25,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 18
+        },
+        {
+          "source_id": "dev_342",
+          "review_id": "c498a148efdd1b1d",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_339",
+          "review_id": "305f2c0796deae3e",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0.16666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 23
+        },
+        {
+          "source_id": "dev_274",
+          "review_id": "50776e5cdd0f04b6",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0.16666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 31
+        },
+        {
+          "source_id": "dev_71",
+          "review_id": "f2c4a02a5cacf4c6",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0.16666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 27
+        },
+        {
+          "source_id": "dev_287",
+          "review_id": "952ec43530182608",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 25
+        },
+        {
+          "source_id": "dev_398",
+          "review_id": "aecf70b712c9e4e8",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_199",
+          "review_id": "29bdddf6d0e6183a",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 33
+        },
+        {
+          "source_id": "dev_329",
+          "review_id": "39f9acf39c19b1e0",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 34
+        },
+        {
+          "source_id": "dev_451",
+          "review_id": "4006c27b7200322b",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 40
+        },
+        {
+          "source_id": "dev_7",
+          "review_id": "4de6b8b830d1e4f9",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 40
+        },
+        {
+          "source_id": "dev_223",
+          "review_id": "4266f5344a4e6499",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 34
+        },
+        {
+          "source_id": "dev_250",
+          "review_id": "17701484a94f67ba",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 76
+        },
+        {
+          "source_id": "dev_412",
+          "review_id": "f5653a0a6beda102",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 49
+        },
+        {
+          "source_id": "dev_396",
+          "review_id": "4be3e5f576b79762",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_325",
+          "review_id": "6fc6cf0c304f4602",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 27
+        },
+        {
+          "source_id": "dev_177",
+          "review_id": "06a7ac0281622fe6",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 63
+        },
+        {
+          "source_id": "dev_17",
+          "review_id": "58f20782e5fc4231",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 62
+        },
+        {
+          "source_id": "dev_10",
+          "review_id": "e6b1f6c246a18bf1",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 16
+        },
+        {
+          "source_id": "dev_157",
+          "review_id": "61ba8653e0569bfe",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0.16666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 42
+        },
+        {
+          "source_id": "dev_35",
+          "review_id": "1bce9d84eaf0a769",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_292",
+          "review_id": "2a2bfdafef0c1a50",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 25
+        },
+        {
+          "source_id": "dev_458",
+          "review_id": "4dafdcf9cc6b00f5",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 29
+        },
+        {
+          "source_id": "dev_482",
+          "review_id": "5a35a58e17bdbec6",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0.16666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_63",
+          "review_id": "24fe1a6e49bbe8f8",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 49
+        },
+        {
+          "source_id": "dev_437",
+          "review_id": "962d887143af6cab",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 46
+        },
+        {
+          "source_id": "dev_420",
+          "review_id": "f48c5847cc7a34ec",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 46
+        },
+        {
+          "source_id": "dev_474",
+          "review_id": "f587eef308f1e7ab",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 17
+        },
+        {
+          "source_id": "dev_375",
+          "review_id": "2b8fa7e4789ad2c5",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        }
+      ]
+    },
+    "curated-v5": {
+      "id": "curated-v5__s15",
+      "step": 15,
+      "n": 100,
+      "clear_error": 32,
+      "coverage": 0.6020833333333333,
+      "error_free_coverage": 0.4275,
+      "other_factual_error": 75,
+      "cases": [
+        {
+          "source_id": "dev_426",
+          "review_id": "16119242fc9bc249",
+          "coverage": 0.25,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 58
+        },
+        {
+          "source_id": "dev_182",
+          "review_id": "238964e8acfb0cc4",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 49
+        },
+        {
+          "source_id": "dev_346",
+          "review_id": "c4e98d336d7f82f8",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 39
+        },
+        {
+          "source_id": "dev_429",
+          "review_id": "9a3acfb576756bdd",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 47
+        },
+        {
+          "source_id": "dev_332",
+          "review_id": "16eabf1f10635152",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 40
+        },
+        {
+          "source_id": "dev_38",
+          "review_id": "1cf0b70208919260",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 47
+        },
+        {
+          "source_id": "dev_240",
+          "review_id": "5e1e492f74eab340",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 23
+        },
+        {
+          "source_id": "dev_456",
+          "review_id": "99299bd0ef6bd6ff",
+          "coverage": 0.25,
+          "error_free_coverage": 0.25,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 27
+        },
+        {
+          "source_id": "dev_226",
+          "review_id": "8664486c791e19b9",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 52
+        },
+        {
+          "source_id": "dev_297",
+          "review_id": "6a939cf5aa999d8b",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 66
+        },
+        {
+          "source_id": "dev_244",
+          "review_id": "67022f582349ea15",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 65
+        },
+        {
+          "source_id": "dev_11",
+          "review_id": "e9bfb6b773e9ba9d",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 42
+        },
+        {
+          "source_id": "dev_279",
+          "review_id": "6ee4f1e266bd20ca",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 45
+        },
+        {
+          "source_id": "dev_272",
+          "review_id": "01d8333c1ea4c26e",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 44
+        },
+        {
+          "source_id": "dev_499",
+          "review_id": "2688c2bf445a0056",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 68
+        },
+        {
+          "source_id": "dev_134",
+          "review_id": "2c6df6948f1aacdc",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 30
+        },
+        {
+          "source_id": "dev_430",
+          "review_id": "00873d81aec76c70",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 29
+        },
+        {
+          "source_id": "dev_196",
+          "review_id": "27800df32f86bd2a",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 43
+        },
+        {
+          "source_id": "dev_363",
+          "review_id": "3932b03a0bccdc4e",
+          "coverage": 1.0,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 73
+        },
+        {
+          "source_id": "dev_130",
+          "review_id": "15e2146af7f29e76",
+          "coverage": 0.625,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 130
+        },
+        {
+          "source_id": "dev_76",
+          "review_id": "54449455f37ba649",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 38
+        },
+        {
+          "source_id": "dev_485",
+          "review_id": "38bf36a10c5dfb66",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 43
+        },
+        {
+          "source_id": "dev_54",
+          "review_id": "19798b6a2d8071cc",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 43
+        },
+        {
+          "source_id": "dev_359",
+          "review_id": "7e8cdd46c71c255d",
+          "coverage": 1.0,
+          "error_free_coverage": 1.0,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 40
+        },
+        {
+          "source_id": "dev_5",
+          "review_id": "9d4aac2fa437beb0",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 44
+        },
+        {
+          "source_id": "dev_22",
+          "review_id": "571870c12c1b02f2",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 35
+        },
+        {
+          "source_id": "dev_201",
+          "review_id": "79639bd7aaf1fa61",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 65
+        },
+        {
+          "source_id": "dev_16",
+          "review_id": "c8fade92b89f3e65",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 48
+        },
+        {
+          "source_id": "dev_314",
+          "review_id": "7902cdbec1767e30",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 23
+        },
+        {
+          "source_id": "dev_36",
+          "review_id": "6b5add418daa6f10",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 24
+        },
+        {
+          "source_id": "dev_23",
+          "review_id": "1fec8919fe3cb3f7",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 31
+        },
+        {
+          "source_id": "dev_34",
+          "review_id": "b25f2560d11dd61a",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 41
+        },
+        {
+          "source_id": "dev_128",
+          "review_id": "daf405e6c2da9fb2",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 47
+        },
+        {
+          "source_id": "dev_194",
+          "review_id": "844713c75417c3b6",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 43
+        },
+        {
+          "source_id": "dev_110",
+          "review_id": "c911e7733ed01eae",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_300",
+          "review_id": "d78e795282673a59",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 35
+        },
+        {
+          "source_id": "dev_310",
+          "review_id": "b657d04aef5c03cb",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 49
+        },
+        {
+          "source_id": "dev_440",
+          "review_id": "d7c687a66ebc1729",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_316",
+          "review_id": "b989500aece7dd8d",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 30
+        },
+        {
+          "source_id": "dev_116",
+          "review_id": "63212f496c763b1c",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 46
+        },
+        {
+          "source_id": "dev_105",
+          "review_id": "f303b07b7387648c",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 62
+        },
+        {
+          "source_id": "dev_195",
+          "review_id": "1b7e9ef22f807a09",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 41
+        },
+        {
+          "source_id": "dev_372",
+          "review_id": "12ddf1787e97c634",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 47
+        },
+        {
+          "source_id": "dev_449",
+          "review_id": "308e253e477a4933",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 27
+        },
+        {
+          "source_id": "dev_57",
+          "review_id": "ca272d967af92f82",
+          "coverage": 0.25,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 19
+        },
+        {
+          "source_id": "dev_320",
+          "review_id": "f3ab8ade08e354e6",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 21
+        },
+        {
+          "source_id": "dev_348",
+          "review_id": "cd8475e00938721e",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 42
+        },
+        {
+          "source_id": "dev_49",
+          "review_id": "f91489e3d016c86c",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 58
+        },
+        {
+          "source_id": "dev_112",
+          "review_id": "9805323ff11f1f30",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_224",
+          "review_id": "f0db874f7bb208a2",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 22
+        },
+        {
+          "source_id": "dev_366",
+          "review_id": "6f83de09213a0dfe",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_97",
+          "review_id": "472d1734ffefa081",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_78",
+          "review_id": "aefc7da5c8a5ff6b",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 49
+        },
+        {
+          "source_id": "dev_278",
+          "review_id": "6c0c1bae80295fc1",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0.8333333333333334,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 24
+        },
+        {
+          "source_id": "dev_123",
+          "review_id": "47be1e26872b26b5",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_160",
+          "review_id": "1546bdb601d159db",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 68
+        },
+        {
+          "source_id": "dev_487",
+          "review_id": "ba73efaf10b0acf8",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 31
+        },
+        {
+          "source_id": "dev_114",
+          "review_id": "c58e1cb75d271577",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 22
+        },
+        {
+          "source_id": "dev_200",
+          "review_id": "7b684441eb65c52d",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 55
+        },
+        {
+          "source_id": "dev_13",
+          "review_id": "5acb32132236b0be",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 28
+        },
+        {
+          "source_id": "dev_99",
+          "review_id": "e3c4986f08fbe693",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 33
+        },
+        {
+          "source_id": "dev_220",
+          "review_id": "a575b9cd2b6a43b7",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 58
+        },
+        {
+          "source_id": "dev_74",
+          "review_id": "96d6ffb972d28feb",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 31
+        },
+        {
+          "source_id": "dev_333",
+          "review_id": "c6d5e678ccb46b00",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 56
+        },
+        {
+          "source_id": "dev_190",
+          "review_id": "04e8ddd1057fcc20",
+          "coverage": 1.0,
+          "error_free_coverage": 1.0,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 30
+        },
+        {
+          "source_id": "dev_241",
+          "review_id": "93a7a6c025f5571c",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 51
+        },
+        {
+          "source_id": "dev_303",
+          "review_id": "e96b834e60337fa2",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 34
+        },
+        {
+          "source_id": "dev_181",
+          "review_id": "b421cd80a34ac2ad",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 46
+        },
+        {
+          "source_id": "dev_102",
+          "review_id": "6c56a9714f1f18cc",
+          "coverage": 1.0,
+          "error_free_coverage": 1.0,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 34
+        },
+        {
+          "source_id": "dev_462",
+          "review_id": "872c70a47264acb3",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 25
+        },
+        {
+          "source_id": "dev_15",
+          "review_id": "bc8e42c662941426",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_442",
+          "review_id": "c17c7b2efa91a382",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 39
+        },
+        {
+          "source_id": "dev_342",
+          "review_id": "fc2b69cb5e457c57",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 44
+        },
+        {
+          "source_id": "dev_339",
+          "review_id": "5d33fc40a1c0f197",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 42
+        },
+        {
+          "source_id": "dev_274",
+          "review_id": "65c87c631e00aab1",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 42
+        },
+        {
+          "source_id": "dev_71",
+          "review_id": "253ce5d9acd78ce0",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 68
+        },
+        {
+          "source_id": "dev_287",
+          "review_id": "0c0dc28090a935ef",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 23
+        },
+        {
+          "source_id": "dev_398",
+          "review_id": "aea5eae5e71f5543",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_199",
+          "review_id": "92b624ab7e74c8fb",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 38
+        },
+        {
+          "source_id": "dev_329",
+          "review_id": "f6bdb53f2f650b3e",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0.3333333333333333,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 22
+        },
+        {
+          "source_id": "dev_451",
+          "review_id": "38318d1e6d4b05a6",
+          "coverage": 0.75,
+          "error_free_coverage": 0.75,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 29
+        },
+        {
+          "source_id": "dev_7",
+          "review_id": "df8af78024d97f8d",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 40
+        },
+        {
+          "source_id": "dev_223",
+          "review_id": "83c1f6ba49c7d08a",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 60
+        },
+        {
+          "source_id": "dev_250",
+          "review_id": "673c9ea801f85741",
+          "coverage": 0.16666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 51
+        },
+        {
+          "source_id": "dev_412",
+          "review_id": "3d495e65400df88e",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 57
+        },
+        {
+          "source_id": "dev_396",
+          "review_id": "ebb5d7b3c91835c9",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 44
+        },
+        {
+          "source_id": "dev_325",
+          "review_id": "f3341e4e3a9747dc",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_177",
+          "review_id": "58bc2ce3c8bb13b6",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 47
+        },
+        {
+          "source_id": "dev_17",
+          "review_id": "46b6765505b88ccf",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 35
+        },
+        {
+          "source_id": "dev_10",
+          "review_id": "9bbc3f03a65f7f31",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 35
+        },
+        {
+          "source_id": "dev_157",
+          "review_id": "a4f3d4fdf3ba33aa",
+          "coverage": 0.6666666666666666,
+          "error_free_coverage": 0.6666666666666666,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 34
+        },
+        {
+          "source_id": "dev_35",
+          "review_id": "d5901cbedf63c494",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 33
+        },
+        {
+          "source_id": "dev_292",
+          "review_id": "e5a38024c6fb5eee",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 33
+        },
+        {
+          "source_id": "dev_458",
+          "review_id": "9b20242e37a263f5",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 26
+        },
+        {
+          "source_id": "dev_482",
+          "review_id": "f599868bfe46f9a5",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 65
+        },
+        {
+          "source_id": "dev_63",
+          "review_id": "c898008cf3a06d26",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 47
+        },
+        {
+          "source_id": "dev_437",
+          "review_id": "3b1c5336f7f25b5b",
+          "coverage": 0.5,
+          "error_free_coverage": 0.5,
+          "clear_error": false,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 36
+        },
+        {
+          "source_id": "dev_420",
+          "review_id": "945cd65e7ddb8f38",
+          "coverage": 0.3333333333333333,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 65
+        },
+        {
+          "source_id": "dev_474",
+          "review_id": "f18c1c9f45566925",
+          "coverage": 0.5,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": false,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 55
+        },
+        {
+          "source_id": "dev_375",
+          "review_id": "e57061ffb11d8141",
+          "coverage": 0.8333333333333334,
+          "error_free_coverage": 0,
+          "clear_error": true,
+          "uncertain": false,
+          "other_factual_error": true,
+          "format_failure": false,
+          "summary_cap": false,
+          "summary_words": 98
+        }
+      ]
+    }
+  },
+  "examples": [
+    {
+      "id": "dev_346",
+      "dialogue": "#Person1#: I saw a beautiful fish in the market the other day, it was orange and blue. I'm thinking of buying some next Sunday.\n#Person2#: Where would you keep them?\n#Person1#: In that round bottle over there.\n#Person2#: It's a bit small, isn't it?\n#Person1#: So are the fish.\n#Person2#: I think you should get a tank if you want to keep fish.\n#Person1#: Really?\n#Person2#: Yes, you should never keep fish in a small round bottle. They don't get enough air. I suggest we go shopping together and look for a nice tank.\n#Person1#: That might be quite expensive.\n#Person2#: Check the prices before you buy one and you ought to put a few large rocks in the tank. Fish love swimming around the rocks and through holes in them.\n#Person1#: Is there anything else that I ought to get?\n#Person2#: Yes, you need to get some underwater plants, for one thing they keep the water clean, also they make the tank look much prettier.",
+      "summaries": {
+        "original-v4": "#Person1# wants to buy an orange and blue fish but #Person2# suggests getting a tank instead because fish can't get enough air in a small round bottle. #Person2# thinks keeping fish needs a lot of money so they check the price first. #Person2# tells #Person1# to put some rocks and underwater plants in the tank.",
+        "curated-v5": "#Person1# sees an orange-and-blue fish at the market; #Person2# suggests keeping it in a tank rather than a bottle, recommending large rocks and plants for cleanliness and aesthetics. #Person1# is concerned about cost but agrees to shop with #Person2#."
+      }
+    },
+    {
+      "id": "dev_38",
+      "dialogue": "#Person1#: Sound and Vision, Administrative Department, Eve Wheeler speaking. Can I help you?\n#Person2#: Good afternoon, madam. This is John Cruise. I wish to register a complaint about my video recorder.\n#Person1#: I see. I hope I can be of some help. Can you explain what the problem is, please?\n#Person2#: Well, the recorder has severely damaged two quite valuable tapes of mine. And you guaranteed that this machine is the best there. I hope you understand that a simple repair is just not enough. I demand compensation for the lost tapes as well.\n#Person1#: I'm sorry. That's all very unfortunate. I'm sure something can be done. I will put you through to our legal consulant, Mrs. Schroder. One moment, please. (dialing sound...) Hello, Mr. Cruise? Thank you for waiting. I'm awfully sorry, but Mrs. Schroder is having a meeting right now. Could she call you back later this afternoon?\n#Person2#: I hope you're not trying to get rid of me.\n#Person1#: Not at all, sir. I have noted your complaint and I will urge Mrs. Schroder to call you back as soon as possible. Could I have your phone number, please?\n#Person2#: Yes. It's [phone number omitted].\n#Person1#: Thank you very much. Goodbye.",
+      "summaries": {
+        "original-v4": "John wants to complain about his video recorder because it damages two valuable tapes. The administrative department tells him they'll try their best to solve the problem.",
+        "curated-v5": "John Cruise registers a complaint with Sound and Vision over his damaged video recorder. The company promises repairs but demands compensation for lost tapes. Legal consultant Mrs. Schroder cannot return the call due to an emergency. Cruise provides his contact information; he hopes they'll call him back."
+      }
+    }
+  ]
+}

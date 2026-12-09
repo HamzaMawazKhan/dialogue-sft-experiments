@@ -1,0 +1,142 @@
+[
+  {
+    "id": "dev_473",
+    "dialogue": "#Person1#: Did you enjoy your weekend at the highland hotel? I heard it's and excellent place to stay and has good facilities.\n#Person2#: I had a wonderful time. The rooms are not very big, but they are well furnished. The restaurant is excellent and reasonably priced. There's a sauna and a Jacuzzi.\n#Person1#: Do they have a swimming pool?\n#Person2#: No, they don't. they have a beauty parlor, but I didn't go there.\n#Person1#: What's the service like?\n#Person2#: It's very good. Check in and check out at the reception only took a few minutes. The wait staff is very good. A waiter recommended their baked fish, which tasted wonderful. The hotel was quite full, so I'd suggest making a reservation if you intend to go there. The hotel offers a discount at the weekends.\n#Person1#: It sounds perfect. Did you have any complaints at all?\n#Person2#: There was a problem with the internet access, so I couldn't check my email, but I didn't complain about it to the management.\n#Person1#: I suppose you were happy to forget about the outside world.\n#Person2#: Yes, I was. Here's their business card.\n#Person1#: Thanks. Was there a mina bar in the room?\n#Person2#: No, there wasn't. There is a bar on the ground floor and of course you can buy drinks in the restaurant to go with your meal.\n#Person1#: One of the things I dislike about hotels is that everyone expects tips.\n#Person2#: I know. At the inland hotel, they have an interesting policy. When you check out, you put some money in a special box at reception. Each evening, the money in the box is shared equally by the hotel staff.",
+    "summary": "#Person2# enjoys #Person2#'s weekend at the highland hotel because of the hotel's excellent and reasonably priced restaurant and good service. #Person2# introduces the hotel's facilities, weekend discount, and its interesting tip policy and suggests #Person1# make a reservation in advance.",
+    "topic": "experience in hotel",
+    "source_index": 473
+  },
+  {
+    "id": "dev_132",
+    "dialogue": "#Person1#: Right, well, in the studio this morning, for our interview spot is Peter Wilson. Peter works for Green Peace. So, Peter, welcome.\n#Person2#: Thanks a lot. It's good to be here.\n#Person1#: Great! Now, Peter, perhaps you can tell us something about Green Peace and your job there.\n#Person2#: Sure. Well, I'll start by telling you roughly what Green Peace is all about. I actually work in London for the Green Peace organization. We've been going for a few decades and we're a non-violent, non-political organization. We're involved in anti-nuclear activity, conservation and protection of animals and protection and support of our eco-system. I'm the action organizer and arrange any protests.\n#Person1#: Right! A pretty important role, Peter. What sort of protest would you organize?\n#Person2#: Well, recently we've been involved in anti-nuclear campaigns. I've personally arranged for the demonstration against radioactive waste dumping in the Atlantic Ocean. We've got a few small Green Peace boats that we harass the dumping ship with.\n#Person1#: Say? Hold on, Peter. I thought you said your organization was non-violent. What do you mean by 'harass'?\n#Person2#: Well, we circle round and round the ships and get in the way when they try to dump the drums of nuclear waste in the sea. We talk to the men and try to change, you know, yell at them to stop. We generally make ourselves as much of a nuisance as possible. \n#Person1#: Well, people may think differently of your methods, but there's no doubt you're doing a great job. Keep it up and good luck. And thanks for talking with us.",
+    "summary": "#Person1# interviews Peter Wilson who is the action organizer of Green Peace organization. #Person1# asks Peter to introduce to the audience what Green Peace is and what work it does. Peter also introduces detailed anti-nuclear campaigns.",
+    "topic": "in the studio",
+    "source_index": 132
+  },
+  {
+    "id": "dev_472",
+    "dialogue": "#Person1#: Mary, do you remember when we met?\n#Person2#: I won't ever forget it! I was sitting in the cafeteria all by myself. . .\n#Person1#: And I came up and asked to sit by you. . .\n#Person2#: Oh, it seems like it was just yesterday.",
+    "summary": "Mary and #Person1# recall the first time they met.",
+    "topic": "recall something",
+    "source_index": 472
+  },
+  {
+    "id": "dev_46",
+    "dialogue": "#Person1#: What's wrong with you, Lucy?\n#Person2#: Our dog Rusty is lost. Someone left the backyard gate open and he got out. My daughter is so upset right now.\n#Person1#: Have you called the local dog shelters?\n#Person2#: Well, they haven't seen him. They said they would call me if they find our dog, but I don't expect miracles. It's 2 days and...\n#Person1#: We can always look for miracles. Does he have any identification on him?\n#Person2#: He's wearing his sweater. He's brown with white spots and... Sorry, 'm not thinking straight. You know, he's a big part of our family. We got him when he was a little puppy. I'm just worried he was stolen or is injured somewhere.\n#Person1#: I understand. I used to pet dogs, too. Let's walk around the neighborhood. Hey, look! There he is.\n#Person2#: Rusty! Come here boy! Oh, Glenn, I can't thank you enough. I owe you a big favor.",
+    "summary": "Lucy's dog Rusty was lost. Glenn asks Lucy about Rusty's identification and helps Lucy find Rusty when they walk around the neighborhood.",
+    "topic": "find a dog",
+    "source_index": 46
+  },
+  {
+    "id": "dev_40",
+    "dialogue": "#Person1#: Adam, could you show me around the school? \n#Person2#: No problem. \n#Person1#: What's the tallest building? \n#Person2#: You mean the white building near the playground? \n#Person1#: Yes. \n#Person2#: That is the library. And it has more than 1, 000, 000 books. \n#Person1#: What's the building to the south of the library? \n#Person2#: You know, our school is divided into two parts, the junior high school and the senior high school. That is the new classroom building for our senior high school. \n#Person1#: Is there a swimming pool in your school? \n#Person2#: Yes. There is a large swimming pool, but it is only available in summer. \n#Person1#: I do envy you. And I hope I can enter your school one day. \n#Person2#: I believe that you can make your dream come true. ",
+    "summary": "#Person1# asks Adam to show #Person1# around the school. #Person1# envies Adam and hopes to enter Adam's school one day.",
+    "topic": "show around school",
+    "source_index": 40
+  },
+  {
+    "id": "dev_232",
+    "dialogue": "#Person1#: Hi, Sally.\n#Person2#: Hello, Tom. How are you?\n#Person1#: I'm fine. Where are you going?\n#Person2#: Oh, I'm on my way home from work.\n#Person1#: I didn't know you had a job.\n#Person2#: Yeh. I work part-time at a supermarket.\n#Person1#: What do you do there?\n#Person2#: I work in the produce section. Trimming and wrapping fresh fruit and vegetables. I also stock shelves. Sometimes when it really gets busy, work at the check-out counter. Have you got a job, Tom?\n#Person1#: Yeh. I do yard work for people. You know, cutting grass, raking leaves. pulling weeds, things like that.\n#Person2#: I'd like doing that. It must be nice to work outdoors.\n#Person1#: Sometimes it is. Except when it rains or snows or gets too hot or too cold or...\n#Person2#: Ha. Ha. I think every job has its shortcomings. There are times when get pretty tired of carrying things around at my job. But a job's a job Gotta earn money for school.\n#Person1#: Me, too. Tuition is sure high, isn't it? Well, I'd better get going. I've got to plant some trees for my neighbours this afternoon.\n#Person2#: Well, don't work too hard. Holding down a job, going to class, studying. Sometimes it can become too much for one person. Take it easy.\n#Person1#: You, too. It was great seeing you. Sally!",
+    "summary": "Sally and Tom talk about their job. Sally works part-time in a supermarket, while Tom does yard work for people. They both agree that every job has its shortcomings but they need to work to earn money for school.",
+    "topic": "job",
+    "source_index": 232
+  },
+  {
+    "id": "dev_45",
+    "dialogue": "#Person1#: Good morning, I'm Daniel. I'm applying for the positon of manager. \n#Person2#: Yes. Sit down, please. How did you learn about our company? \n#Person1#: I got to know your company through such famous brands as LUX, LIPTON and WALLS. After making a customer survey, I was glad to find out how your products are appreciated by millions of Chinese. \n#Person2#: Why would you like to work with us? \n#Person1#: It's the job I'm interested in. And your company is the best-known. Although I don't have much experience as a manager, the job description you sent to me was very interesting. It's a job I've been dreaming of and I feel suited to fill it. \n#Person2#: Oh, really? Would you transfer to another company if it is not what you expected? \n#Person1#: I don't think so. As the saying goes, A great oak needs deep roots. I'm really interested in this job. \n#Person2#: That's fine. Thanks for coming to see us. I hope to be able to let you know about the job within the week. ",
+    "summary": "Daniel applies for the position of manager, and #Person2# interviews Daniel. Daniel talks about how he learned about the company and why he'd like to work here.",
+    "topic": "job interview",
+    "source_index": 45
+  },
+  {
+    "id": "dev_428",
+    "dialogue": "#Person1#: Hi, Wendy.\n#Person2#: Oh, Johnny. How are you doing, busy?\n#Person1#: No, not at all. I've been a couch potato lately, killing time by watching TV. Oh, by the way, did you hear the news?\n#Person2#: No. What is it?\n#Person1#: They are going to turn the city square into an amusement park.\n#Person2#: Wonderful! I'm glad that big ugly things will be gone.\n#Person1#: You really are? In my opinion, the square is 100 times better than an amusement park.\n#Person2#: I don't see why.\n#Person1#: The square is a symbol of our city and it is a nice place to have a walk for everybody.\n#Person2#: Well, I don't know if that huge and boring thing can be our symbol, but I know for sure the city has tens of parks where you can take a nice walk.\n#Person1#: I know what you mean, but don't you think that we will no longer have peace and quiet once the amusement park opens?\n#Person2#: Does that matter? To me, more importantly, the amusement park means employment.\n#Person1#: So what?\n#Person2#: Income. If you have income, you have money to spend, and in turn, it'll create more jobs.",
+    "summary": "Johnny tells Wendy the city square will be turned into an amusement park. Johnny thinks they will lose their city's symbol and a quiet place for a walk, but Wendy thinks the park will create more income and jobs.",
+    "topic": "Municipal construction",
+    "source_index": 428
+  },
+  {
+    "id": "dev_326",
+    "dialogue": "#Person1#: Can I help you, sir?\n#Person2#: Yes, what sort of warranty comes with this stereo?\n#Person1#: Well, our store offers a 90 - Day return policy and the manufacturer offers a one-year warranty on any factory defects.\n#Person2#: What conditions are there on the store policy?\n#Person1#: We'll give you your money back as long as the stereo is returned in the original packaging and with a receipt.\n#Person2#: O. K. How do I get the manufacturer's warranty?\n#Person1#: Just send in the warranty card with a copy of your receipt.\n#Person2#: All right, those sound good. I'll take it.\n#Person1#: Very well, I can ring you up over here, sir.",
+    "summary": "#Person2# asks #Person1# about the stereo warranty, the store return policy, and the manufacturer warranty. #Person1# explains them and #Person2# decides to buy the stereo.",
+    "topic": "stereo warranty",
+    "source_index": 326
+  },
+  {
+    "id": "dev_159",
+    "dialogue": "#Person1#: Well, Mike, nowadays there's much talk about nanometer. But what on earth is it?\n#Person2#: Nanometer is a length scale. It's one billionth of a meter, roughly ten times the size of an individual atom.\n#Person1#: Hmm. . . it's hard to figure out the exact size, I'm afraid.\n#Person2#: Well, let's make it this way. For comparison, 10 NM is 1000 times smaller than the diameter of a human hair. There are as many nanometers in an inch as there are inches in 400 miles.\n#Person1#: I see. Thank you.",
+    "summary": "Mike explains the concept of nanometer to #Person1#. #Person1# understands it.",
+    "topic": "explanation of nanometer",
+    "source_index": 159
+  },
+  {
+    "id": "dev_291",
+    "dialogue": "#Person1#: Oh, man. Nobody can stand this kind of burning heat.\n#Person2#: Tell me about it. You can't even stay in the sun for 5 minutes.\n#Person1#: You'll be dried up like a dried plant.\n#Person2#: I like your humor, Mark. Anyway I guess this afternoon, there is nothing we can do but stay home.\n#Person1#: I guess so. I don't want to be taken to the hospital.\n#Person2#: You want my advice? Drink a lot of liquids and avoid the worst heat.\n#Person1#: Yeah, you're right. Go to drink a lot of fluids. Do you have any beer?\n#Person2#: Yes, do you want Coors Light or Corona?\n#Person1#: Corona, please.",
+    "summary": "Mark complains about the burning heat. #Person2# suggests drinking lots of liquids, so they will drink beer.",
+    "topic": "burning heat",
+    "source_index": 291
+  },
+  {
+    "id": "dev_235",
+    "dialogue": "#Person1#: Ghost will be on at six thirty. It's already six fifteen now. Hurry up. \n#Person2#: You'd been hanging around before left home. Well, now, you are urging me for the movie. This has been fun! \n#Person1#: Don't be upset. I am just afraid of missing the movie. It is your favorite. \n#Person2#: In short, you become more and more impatient with me after wedding. \n#Person1#: Why do you think so?? \n#Person2#: Every time I complain about the domestic chores with you, you just don't listen. \n#Person1#: Nothing of the sort! \n#Person2#: Don't interrupt me! In addition, every time I need your advice, you just say, it's up to you. \n#Person1#: Maybe I was busy with my work at that time, so I felt a little bored. \n#Person2#: You mean, I am not busy with my work? \n#Person1#: Honey, don't get me wrong. I don't know how to explain. But I really have eyes only for you and our children. \n#Person2#: Do you still love me? \n#Person1#: Honey, maybe sometimes I seem careless, but I take great care to cooking breakfast every morning. That shows how much I love you. \n#Person2#: Oh, honey, that's enough. Our love story is more touching than the Ghost. \n#Person1#: Let's go to see the movie. It's time to begin. ",
+    "summary": "#Person2# thinks #Person1# is impatient and might not love #Person2# anymore, but #Person1# reassures #Person2# and they will watch the movie together.",
+    "topic": "couple quarrel",
+    "source_index": 235
+  },
+  {
+    "id": "dev_453",
+    "dialogue": "#Person1#: Do you remember what the ratings of movies stand for?\n#Person2#: Yes, G stands for General Audiences, PG means Parental Guidance suggested, R is restricted to audiences under 18 and X means explicit content.\n#Person1#: Does anyone pay any attention to those ratings anymore?\n#Person2#: Remember when we were kids? Theaters wouldn't let kids in to PG moves without a parent.\n#Person1#: I remember that I never saw an X moves even displayed.\n#Person2#: Now with video rentals it's all a personal matter.\n#Person1#: Yea, I never see theaters turn people away for their age anymore either.\n#Person2#: Now we have to make a choice about what we will see and what we won't.",
+    "summary": "#Person1# and #Person2# agree that no theater pays attention to the ratings of movies anymore. Now with video rentals, it's all a personal matter.",
+    "topic": "ratings of movies",
+    "source_index": 453
+  },
+  {
+    "id": "dev_107",
+    "dialogue": "#Person1#: Will you be joining Billy and I at the Bar?\n#Person2#: Which one will you be going to?\n#Person1#: We are going to try the new one that opened up on 17th Street.\n#Person2#: Sure, I've been meaning to visit that place myself.\n#Person1#: I want to stop off at my apartment to get changed so I should be there by 9 pm.\n#Person2#: OK, can I bring a date with me?\n#Person1#: Certainly. But if there are going to be four of us, I had better make reservations.\n#Person2#: Yes. that is a very good idea. It would be a shame if we could not find a place to sit.\n#Person1#: Then I'II make reservations for 9 pm for a party of four.\n#Person2#: I'll be there. Oh, is there a cover charge at the bar?\n#Person1#: Not that I know of. Why do you ask?\n#Person2#: I want to make sure I bring enough money for my date and I.\n#Person1#: I hear the drinks and food there are moderately priced. You should be fine.\n#Person2#: One last question. Is there a dress code there?\n#Person1#: No, its very casual there. Leave your jacket and tie at home.\n#Person2#: Perfect. I wanted to have a casual evening tonight.\n#Person1#: I'll see you there at 9pm.\n#Person2#: Okay. See you then.",
+    "summary": "#Person1# invites #Person2# to the bar. #Person2# concerns about the available seat, cover charge, and dressing code. #Person1# explains to #Person2#.",
+    "topic": "a bar",
+    "source_index": 107
+  },
+  {
+    "id": "dev_367",
+    "dialogue": "#Person1#: Good morning. May I help you, sir?\n#Person2#: Yes. I want to make a remittance to New Delhi.\n#Person1#: Do you want an international money order or a banker's draft?\n#Person2#: I'd like a banker's draft please. It's not really urgent.",
+    "summary": "#Person2# makes a remittance to New Delhi by banker's draft with #Person1#'s assistance.",
+    "topic": "bank service",
+    "source_index": 367
+  },
+  {
+    "id": "dev_115",
+    "dialogue": "#Person1#: Susan, Is the manager in this office?\n#Person2#: Yes. But he is meeting a client.\n#Person1#: Oh, that's too bad. I just got a phone call saying that my wife is now in the hospital. She is going to deliver a baby. I must take the day off to go to the hospital. May I talk to him to ask for leave?\n#Person2#: I am afraid not, but I think I could convey your leave to him after the client goes.\n#Person1#: Oh, that's very kind of you. Thank you very much. I've got to go.",
+    "summary": "#Person1# has to ask for leave because #Person1#'s wife is in the hospital. Susan will convey #Person1#'s leave to the manager.",
+    "topic": "ask for leave",
+    "source_index": 115
+  },
+  {
+    "id": "dev_280",
+    "dialogue": "#Person1#: I like chess better than xiangqi. And you?\n#Person2#: For my part, xiangqi. Maybe it's because my girlfriend is Chinese.\n#Person1#: I think chess is more reasonable. You see, each side has eight pawns, a larger number than that of the soldiers in xiangqi. A true battle should be like that. Soldiers should outnumber the commanders.\n#Person2#: Quite right. And unlike the soldiers in xiangqi, the pawns in chess can promote once they reach the furthest rank. It is very agreeable to grant merits to people with good performance.\n#Person1#: Correct! Another contrast is the rules for the general and the king. It seems the general or marshal in xiangqi is much too incompetent. They are required to stay in the palace, waiting to be checked and fleeing for life under the cover of the guards. Look at the king in chess, he is much more capable.\n#Person2#: Yeah, and though the king in chess doesn't have bodyguards, he has a queen who is the most powerful piece. I think this demonstrates the relatively higher social status of aristocratic women in medieval Europe than in China.\n#Person1#: There's another distinctive contrast. Both board games use a total of 32 pieces, but xiangqi is played on a 9 - by - 9 board, bigger than the 8 - by - 8 board used in chess.\n#Person2#: You mean, xiangqi pieces are allowed a larger space in which to move around?\n#Person1#: Sure. On a chessboard, fire is much more intensive. It has a smaller board, while those bigger pieces-chariots, horses and bishops-can cover longer distances.",
+    "summary": "#Person1# and #Person2# discuss the differences between chess and xiangqi. Both of them think chess is more reasonable than xiangqi in certain rules, but #Person1# think xiangqi has a larger space in which to move around.",
+    "topic": "chess and xiangqi",
+    "source_index": 280
+  },
+  {
+    "id": "dev_357",
+    "dialogue": "#Person1#: Adam. I'm sorry.\n#Person2#: Where have you been, Alice, you're over an hour late.\n#Person1#: Yes, But I couldn't help it. I was late getting off work for a start and then I miss the bus. The bus I did catch that stuck in the traffic jam. It was one thing after another.\n#Person2#: why ere you getting off work so late? The office close at six, doesn't it?\n#Person1#: Yes. But those are the rush in that moment. And my boss ask me to do some urgent letters.\n#Person2#: Didn't you tell him you have an appointment?\n#Person1#: Well, no. I thought I ' Ve finish in five minutes. and I didn't want to be difficult about just few minutes, if I hadn't been missing the bus and in the traffic I wouldn't have been so late. I'm sorry.\n#Person2#: Well. You're here.",
+    "summary": "Alice is over an hour late for the appointment with Adam. She explains the reason for her lateness and apologizes.",
+    "topic": "late for appointment",
+    "source_index": 357
+  },
+  {
+    "id": "dev_185",
+    "dialogue": "#Person1#: Hi young lady. How may I help you?\n#Person2#: Well, ... yeah. I'm looking for a Father's Day gift.\n#Person1#: Okay. How about getting your father a new wallet?\n#Person2#: Hmm. How much is that wallet?\n#Person1#: Huh ... which one?\n#Person2#: The black one.\n#Person1#: Oh. It's only $40.95.\n#Person2#: Huh? That's too expensive for me. Do you have a cheaper one?\n#Person1#: Hmm. How about this brown leather one?\n#Person2#: Umm... I don't think my father will like the design on the outside, and it doesn't have a place to put pictures. How much is it anyway?\n#Person1#: It's $25.99.\n#Person2#: Humm. I don't have that much money.\n#Person1#: Okay. How much money do you have to spend?\n#Person2#: I'm not sure [money falling on the table]. Probably about ten dollars or so. I've been helping my mom around the house for the past week to earn some money. This is all I have.\n#Person1#: Hmm. How about this tie?\n#Person2#: That's real pretty, but the price tag says $13.99, and I know I don't have that much money.\n#Person1#: Well, let's just say the tie went on sale. How about $5.00. What do you say?\n#Person2#: Oh, thanks. I'll take it.",
+    "summary": "#Person2# is looking for a Father's Day gift, but she only has $10 or so even though she has been helping with housework for the past week to earn money. #Person1# sells a tie worth $13.99 to her at the price of $5.",
+    "topic": "Father's Day gift",
+    "source_index": 185
+  },
+  {
+    "id": "dev_327",
+    "dialogue": "#Person1#: I have to do some shopping.\n#Person2#: What are you going to look for?\n#Person1#: I'm trying to buy a new bedroom set.\n#Person2#: What store are you going to?\n#Person1#: I'm not sure.\n#Person2#: You don't know?\n#Person1#: I have no idea where to find one.\n#Person2#: Would you like me to tell you where I got mine.\n#Person1#: I would appreciate that.\n#Person2#: I went to get mine from IKEA.\n#Person1#: Is the furniture at IKEA cheap?\n#Person2#: They're not cheap, but neither is their furniture.",
+    "summary": "#Person1# wants to buy a new bedroom set but doesn't know where to buy. #Person2# recommends IKEA.",
+    "topic": "buying bedroom set",
+    "source_index": 327
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-12-09T10:41:24.644629+00:00",
+  "reason": "Three0.5B curation rounds failed the validation improvement gate and increased other factual errors. Round3 best34 speaker errors/64 other versus previous35/47. Test larger capacity with a matched control.",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "intervention": "Retain200 sources. Enrich next20 fixed-order sources21–40 after full source review, inheriting other180 targets fromv3. Both original-v4 andcurated-v4 use400 paired original/swapped views. Control targets are original source summaries; curated targets use source-checked rewrites.",
+  "training": "Both fresh1.5B,50updates,save/eval5,lr5e-5,r16,alpha32,dropout.05,batch1,accum16,seed42,cosine,eager,completiononly,max2048.",
+  "selection": "Screen10 checkpoints perarm on25,top3perarm onfull100,plus retainedprevious0.5Bbest. Same ranking and5ppprimarygain/fewer speakererrors/coveragegate versus strongestbaseline; no increase in otherfactualerrors. Best model only evaluated onunusedtest afterfrozen selection.",
+  "interpretation": "Withinround isolates targetcuration with pairedviews/size/settingsmatched; crossround changes model capacity plus20targetrevisions. Equalupdates are not equaltokens/compute.",
+  "limitations": "Adaptive repeatedvalidation selection, singletrainingseed andsingleAIreviewer. Freshholdout remains untouched."
+}
